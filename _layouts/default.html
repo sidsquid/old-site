@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="ie=edge" http-equiv="x-ua-compatible">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    {% include meta.html %}
+
+    <link rel="icon" href="{{ 'assets/favicon.ico' | relative_url }}">
+    <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
+  </head>
+  <body class="page {{page.bodyClass}} px-8 md:px-20">
+    {% include mobile-menu.html %}
+    <div class="mx-auto min-h-screen flex flex-col py-8">
+      {% include header.html exclude_logo=page.exclude_logo %}
+      <div class="mx-auto w-full flex-1 mb-12">
+        {{content}}
+      </div>
+      {% include footer.html %}
+    </div>
+    {% include google-analytics.html %}
+    <script type="text/javascript" src="{{ '/assets/js/hamburger.js' | relative_url }}"></script>
+  </body>
+</html>

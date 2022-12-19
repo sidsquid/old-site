@@ -1,0 +1,69 @@
+---
+layout: default
+---
+
+<!-- {% include heading.html heading=page.heading %} -->
+<h1 class="mt-28 text-3xl md:text-5xl font-bold mb-10">
+  {{ page.heading }}
+</h1>
+
+<script type="text/javascript">
+  function maind() {
+      startdate = new Date()
+      now(startdate.getYear(),startdate.getMonth(),startdate.getDate(),startdate.getHours(),startdate.getMinutes(),startdate.getSeconds())
+  }
+  
+  function changeText(number){
+      numberstring = ""
+      var j = 0 
+      var i = 0
+      while (number > 1) {
+          numberstring = (Math.round(number-0.5) % 10) + numberstring
+          number = number / 10
+          j++
+          if (number > 1 && j==3) { 
+              numberstring = "," + numberstring 
+              j = 0
+          }
+          i++
+       }
+      document.getElementById("worldpop").innerHTML=numberstring
+  }
+  
+  function now(year,month,date,hours,minutes,seconds) {       
+      startdatum = new Date(year,month,date,hours,minutes,seconds)
+      
+      var orig = 7976147054.0
+      var growthPerSec = 382865.0/24.0/60.0/60.0 
+      nu = new Date()                
+      startDate = new Date(2022, 9, 22)                            
+      newPop = (nu.getTime() - startDate.getTime())/1000 * growthPerSec + orig
+      changeText(newPop);
+      
+      timerID = setTimeout("now(startdatum.getYear(),startdatum.getMonth(),startdatum.getDate(),startdatum.getHours(),startdatum.getMinutes(),startdatum.getSeconds())",200)
+  }
+  
+  window.onload=maind
+</script> 
+<p class="text-xl md:text-2xl mb-24 w-2/3">
+  One of <span id="worldpop" class="text-blue-text"></span> denizens of Earth.<br>
+  I like startups, networks, and design.
+</p>
+
+<h2 class="text-xl md:text-2xl font-bold mb-6">Stuff</h2>
+<main class="mb-24">
+  {% for post in site.posts %}
+  <hr>
+  <div class="my-3 md:my-4">
+    {% include summary.html post=post %}
+  </div>
+  {% endfor %}
+</main>
+
+<img src="/assets/shrooms.jpg" class="" style="left: 50%;
+margin-left: calc(-1 * (50vw - (50vw - 50%)));
+margin-right: calc(-1 * (50vw - (50vw - 50%)));
+max-width: calc(100vw - (100vw - 100%));
+right: 50%;
+width: 100vw;
+position: relative;">

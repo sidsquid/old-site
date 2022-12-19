@@ -1,0 +1,20 @@
+{
+  "name": "jekyll-atlantic",
+  "version": "1.0.0",
+  "description": "A Jekyll Tailwind starter blog",
+  "dependencies": {
+    "postcss-nested": "^5.0.6"
+  },
+  "author": "rob@zerostatic.io",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.4.0",
+    "autoprefixer": "^10.4.13",
+    "cssnano": "^5.1.14",
+    "postcss": "^8.4.19",
+    "postcss-cli": "^10.0.0",
+    "postcss-import": "^15.0.0",
+    "tailwindcss": "^2.2.19",
+    "webpack": "^5.75.0"
+  }
+}
