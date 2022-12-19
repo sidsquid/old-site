@@ -1,4 +1,5 @@
-baseurl: "/"
+url: "https://shough.me"
+baseurl: ""
 permalink: pretty
 title: "Sidney Hough"
 collections_dir: collections
