@@ -5,7 +5,7 @@ date: 2018-11-28T15:15:34+10:00
 permalink: "/about/"
 ---
 
-<div class="w-1/2 mx-auto">
+<div class="w-full md:w-1/2 mx-auto">
 {% include heading.html heading=page.title %}
   <div class="flex flex-row">
   <div class="w-3/4 prose text-lg max-w-none" markdown="1">
