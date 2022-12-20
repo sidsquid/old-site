@@ -3,6 +3,8 @@ layout: default
 title: "Photos"
 permalink: "/photos/"
 photos_1:
+  - file: DSC01890.JPG
+    caption: View from Claremont Canyon.
   - file: DSC09061.JPG
     caption: Wood duck.
   - file: DSC08341.JPG
@@ -28,6 +30,8 @@ photos_1:
   - file: DSC02366.JPG
     caption: Hybrid mallard.
 photos_2:
+  - file: DSC02031.JPG
+    caption: Scurfy twiglet, probably.
   - file: DSC08817.JPG
     caption: Great blue heron.
   - file: DSC08199.JPG
@@ -45,7 +49,7 @@ photos_2:
   - file: DSC05435.JPG
     caption: Anna's hummingbird.
   - file: DSC05170.JPG
-    caption: Harold A. Miller Marine Biology Library
+    caption: Harold A. Miller Marine Biology Library.
   - file: DSC01951.JPG
     caption: View atop San Bruno Mountain.
   - file: DSC00445.JPG
@@ -53,6 +57,8 @@ photos_2:
   - file: DSC01142.JPG
     caption: American white pelican.
 photos_3:
+  - file: DSC09670.JPG
+    caption: Banana slug.
   - file: DSC04267.JPG
     caption: Northern mockingbird.
   - file: DSC04336.JPG
