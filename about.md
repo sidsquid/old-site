@@ -7,16 +7,16 @@ permalink: "/about/"
 
 <div class="w-full md:w-1/2 mx-auto">
 {% include heading.html heading=page.title %}
-  <div class="flex flex-row">
-  <div class="w-3/4 prose text-lg max-w-none" markdown="1">
+  <div class="md:flex md:flex-row">
+  <div class="md:w-3/4 prose text-lg max-w-none" markdown="1">
 
 I'm on leave from Stanford ('24) to work on Chord, an AI startup. I'm interested in information networks and safe machine learning systems. I've done UI/UX consulting, web/mobile app development, and ML/HCI research.
 
 I enjoy learning about nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
   </div>
-  <div class="w-1/4">
-    <img src="/assets/images/author/sidneyhough.png" class="ml-20 rounded-full">
+  <div class="mt-12 md:mt-0 mb-0 w-1/2 md:w-1/4">
+    <img src="/assets/images/author/sidneyhough.png" class="md:ml-20 rounded-full">
   </div>
   </div>
 </div>
