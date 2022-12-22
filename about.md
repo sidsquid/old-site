@@ -8,7 +8,7 @@ permalink: "/about/"
 <div class="w-full md:w-1/2 mx-auto">
 {% include heading.html heading=page.title %}
   <div class="md:flex md:flex-row">
-  <div class="md:w-3/4 prose text-lg max-w-none" markdown="1">
+  <div class="md:w-3/4 prose text-base md:text-lg max-w-none" markdown="1">
 
 I'm on leave from Stanford ('24) to work on Chord, an AI startup. I'm interested in information networks and safe machine learning systems. I've done UI/UX consulting, web/mobile app development, and ML/HCI research.
 

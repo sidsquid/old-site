@@ -30,6 +30,8 @@ photos_1:
   - file: DSC02366.JPG
     caption: Hybrid mallard.
 photos_2:
+  - file: DSC02192.JPG
+    caption: Velvet foot.
   - file: DSC02031.JPG
     caption: Scurfy twiglet, probably.
   - file: DSC08817.JPG
@@ -57,6 +59,8 @@ photos_2:
   - file: DSC01142.JPG
     caption: American white pelican.
 photos_3:
+  - file: DSC02100.JPG
+    caption: <i>Armillaria sinapina</i>.
   - file: DSC09670.JPG
     caption: Banana slug.
   - file: DSC04267.JPG
