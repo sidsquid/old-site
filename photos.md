@@ -154,8 +154,8 @@ photos_3:
   }
 </style>
 
-<div class="gallery space-x-3">
-  <div class="column space-y-3">
+<div class="gallery space-x-1 md:space-x-3">
+  <div class="column space-y-1 md:space-y-3">
     {% for photo in page.photos_1 %}
       <div class="img_container">
         <figure class="thumb">
@@ -165,7 +165,7 @@ photos_3:
       </div>
     {% endfor %}
   </div>
-  <div class="column space-y-3">
+  <div class="column space-y-1 md:space-y-3">
     {% for photo in page.photos_2 %}
       <div class="img_container">
         <figure class="thumb">
@@ -175,7 +175,7 @@ photos_3:
       </div>
     {% endfor %}
   </div>
-  <div class="column space-y-3">
+  <div class="column space-y-1 md:space-y-3">
     {% for photo in page.photos_3 %}
       <div class="img_container">
         <figure class="thumb">
