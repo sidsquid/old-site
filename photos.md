@@ -5,6 +5,8 @@ permalink: "/photos/"
 photos_1:
   - file: DSC01890.JPG
     caption: View from Claremont Canyon.
+  - file: DSC00896.JPG
+    caption: Lake Luella.
   - file: DSC09061.JPG
     caption: Wood duck.
   - file: DSC08341.JPG
@@ -36,6 +38,8 @@ photos_2:
     caption: Scurfy twiglet, probably.
   - file: DSC08817.JPG
     caption: Great blue heron.
+  - file: DSC00568.JPG
+    caption: Upper Canyon Creek Lake.
   - file: DSC08199.JPG
     caption: Variable checkerspot.
   - file: DSC06478.JPG
@@ -63,6 +67,8 @@ photos_3:
     caption: <i>Armillaria sinapina</i>.
   - file: DSC09670.JPG
     caption: Banana slug.
+  - file: DSC00851.JPG
+    caption: Checker lily.
   - file: DSC04267.JPG
     caption: Northern mockingbird.
   - file: DSC04336.JPG
