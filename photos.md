@@ -74,7 +74,7 @@ photos_3:
   - file: DSC04336.JPG
     caption: American white pelican.
   - file: DSC03242.JPG
-    caption: Sequoia the bald eagle.
+    caption: Sequoia, the bald eagle.
   - file: DSC03490.JPG
     caption: Northern elephant seal.
   - file: DSC02528.JPG
@@ -93,6 +93,8 @@ photos_3:
     caption: Western bluebird.
   - file: DSC00751.JPG
     caption: California ground squirrels.
+  - file: DSC03490.JPG
+    caption: Northern elephant seal.
 ---
 
 {% include heading.html heading=page.title %}
@@ -150,9 +152,7 @@ photos_3:
     position: absolute;
     bottom: 0;
     left: 0;
-    padding: 1.5rem 1.5rem 1.5rem;
     width: 100%;
-    font-size: 1rem;
     color: white;
     opacity: 0;
     background: linear-gradient(0deg, rgba(0, 0, 0, .5) 0%, rgba(255, 255 ,255 , 0) 100%);
@@ -166,7 +166,7 @@ photos_3:
       <div class="img_container">
         <figure class="thumb">
           <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
-          <figcaption class="cptn">{{ photo.caption }}</figcaption>
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
         </figure>
       </div>
     {% endfor %}
@@ -176,7 +176,7 @@ photos_3:
       <div class="img_container">
         <figure class="thumb">
           <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
-          <figcaption class="cptn">{{ photo.caption }}</figcaption>
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
         </figure>
       </div>
     {% endfor %}
@@ -186,7 +186,7 @@ photos_3:
       <div class="img_container">
         <figure class="thumb">
           <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
-          <figcaption class="cptn">{{ photo.caption }}</figcaption>
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
         </figure>
       </div>
     {% endfor %}

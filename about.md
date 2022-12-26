@@ -1,7 +1,6 @@
 ---
 layout: default
 title: "About"
-date: 2018-11-28T15:15:34+10:00
 permalink: "/about/"
 ---
 
@@ -10,9 +9,13 @@ permalink: "/about/"
   <div class="md:flex md:flex-row">
   <div class="md:w-3/4 prose text-base md:text-lg max-w-none" markdown="1">
 
-I'm on leave from Stanford ('24) to work on Chord, an AI startup. I'm interested in information networks and safe machine learning systems. I've done UI/UX consulting, web/mobile app development, and ML/HCI research.
+I'm on leave from Stanford ('24) to work on Chord, an AI startup. My interests vary, but in general I care about 1) helping people self-fulfill, and 2) preserving and understanding complex natural systems. My background is in UI/UX design, software engineering, and ML/HCI research.
 
-I enjoy learning about nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
+I enjoy learning about and photographing nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
+
+## Contact
+
+Please reach me via [email](mailto:shough@stanford.edu).
 
   </div>
   <div class="mt-12 md:mt-0 mb-0 w-1/2 md:w-1/4">
