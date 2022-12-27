@@ -93,8 +93,6 @@ photos_3:
     caption: Western bluebird.
   - file: DSC00751.JPG
     caption: California ground squirrels.
-  - file: DSC03490.JPG
-    caption: Northern elephant seal.
 ---
 
 {% include heading.html heading=page.title %}
