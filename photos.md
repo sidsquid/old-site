@@ -63,6 +63,8 @@ photos_2:
   - file: DSC01142.JPG
     caption: American white pelican.
 photos_3:
+  - file: DSC02855.JPG
+    caption: Stubble rosegill.
   - file: DSC02100.JPG
     caption: <i>Armillaria sinapina</i>.
   - file: DSC09670.JPG
