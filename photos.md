@@ -3,6 +3,8 @@ layout: default
 title: "Photos"
 permalink: "/photos/"
 photos_1:
+  - file: DSC02983.JPG
+    caption: Orange oyster.
   - file: DSC01890.JPG
     caption: View from Claremont Canyon.
   - file: DSC00896.JPG
@@ -23,8 +25,6 @@ photos_1:
     caption: Great egret.
   - file: DSC03684.JPG
     caption: California bay laurel stump sprouts.
-  - file: DSC05740.JPG
-    caption: Gate.
   - file: DSC04416.JPG
     caption: Great egret.
   - file: DSC04080.jpg
@@ -32,6 +32,8 @@ photos_1:
   - file: DSC02366.JPG
     caption: Hybrid mallard.
 photos_2:
+  - file: DSC02917.JPG
+    caption: Briones Regional Park.
   - file: DSC02192.JPG
     caption: Velvet foot.
   - file: DSC02031.JPG
@@ -58,8 +60,8 @@ photos_2:
     caption: Harold A. Miller Marine Biology Library.
   - file: DSC01951.JPG
     caption: View atop San Bruno Mountain.
-  - file: DSC00445.JPG
-    caption: Turkey tail, probably.
+  - file: DSC05740.JPG
+    caption: Gate.
   - file: DSC01142.JPG
     caption: American white pelican.
 photos_3:
