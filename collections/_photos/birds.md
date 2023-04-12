@@ -18,6 +18,8 @@ photos_1:
 photos_2:
   - file: DSC08817.JPG
     caption: Great blue heron.
+  - file: DSC01117.jpg
+    caption: Barn swallows.
   - file: DSC06478.JPG
     caption: Western sandpipers.
   - file: DSC05435.JPG
