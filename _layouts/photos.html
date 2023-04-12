@@ -1,0 +1,99 @@
+---
+layout: default
+---
+
+{% include heading.html heading=page.title %}
+
+<style>
+  .gallery {
+    display: flex;
+    transition: .3s;
+    left: 50%;
+    margin-left: calc(-1 * (50vw - (50vw - 50%)));
+    margin-right: calc(-1 * (50vw - (50vw - 50%)));
+    max-width: calc(100vw - (100vw - 100%));
+    right: 50%;
+    width: 100vw;
+    position: relative;
+    
+  }
+
+  .gallery .column {
+    display: flex;
+    flex-direction: column;
+    width: calc(100% / 3);
+  }
+  
+  .gallery .thumb {
+    position: relative;
+  }
+
+  .gallery .img_container {
+    overflow: hidden;
+
+    /* &:hover {
+			.gallery__caption {
+				opacity: 1;
+			}
+		} */
+  }
+
+  .gallery .img_container:hover .cptn {
+    opacity: 1;
+  }
+  
+  .gallery .img {
+    display: block;
+    width: 100%;
+    transition: .3s;
+    margin-bottom: 0;
+  }
+
+  .gallery .img:hover {
+    transform: scale(1.1);
+  }
+  
+  .gallery .img_container .cptn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+    opacity: 0;
+    background: linear-gradient(0deg, rgba(0, 0, 0, .5) 0%, rgba(255, 255 ,255 , 0) 100%);
+    transition: .3s;
+  }
+</style>
+
+<div class="gallery space-x-1 md:space-x-3">
+  <div class="column space-y-1 md:space-y-3">
+    {% for photo in page.photos_1 %}
+      <div class="img_container">
+        <figure class="thumb">
+          <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
+        </figure>
+      </div>
+    {% endfor %}
+  </div>
+  <div class="column space-y-1 md:space-y-3">
+    {% for photo in page.photos_2 %}
+      <div class="img_container">
+        <figure class="thumb">
+          <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
+        </figure>
+      </div>
+    {% endfor %}
+  </div>
+  <div class="column space-y-1 md:space-y-3">
+    {% for photo in page.photos_3 %}
+      <div class="img_container">
+        <figure class="thumb">
+          <img src="/assets/images/photos/{{ photo.file }}" alt="photo" class="img">
+          <figcaption class="cptn p-3 md:p-6 text-sm md:text-base">{{ photo.caption }}</figcaption>
+        </figure>
+      </div>
+    {% endfor %}
+  </div>
+</div>

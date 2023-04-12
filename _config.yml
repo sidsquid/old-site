@@ -41,6 +41,15 @@ collections:
   posts:
     output: true
     permalink: /blog/:path/
+  photos:
+    output: true
+    permalink: /photos/:path/
+    order:
+      - birds.md
+      - fungi.md
+      - landscapes.md
+      - rocks.md
+      - other.md
 
 defaults:
   - scope:
