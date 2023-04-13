@@ -3,6 +3,8 @@ layout: photos
 title: "Birds"
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC02782.jpg
+    caption: Green heron.
   - file: DSC09061.JPG
     caption: Wood duck.
   - file: DSC08341.JPG
@@ -24,6 +26,8 @@ photos_2:
     caption: Western sandpipers.
   - file: DSC05435.JPG
     caption: Anna's hummingbird.
+  - file: DSC05328.jpg
+    caption: Wild turkey.
   - file: DSC01142.JPG
     caption: American white pelican.
   - file: DSC04416.JPG
