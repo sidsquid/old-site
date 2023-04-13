@@ -7,12 +7,17 @@ photos_1:
     caption: Claremont Canyon.
   - file: DSC00896.JPG
     caption: Lake Luella.
+  - file: IMG_9405.png
+    caption: Lake Trinity.
+  - file: DSC04080.jpg
     caption: California poppy surrounded by California goldfields.
 photos_2:
   - file: DSC02917.JPG
     caption: Briones Regional Park.
   - file: DSC00568.JPG
     caption: Upper Canyon Creek Lake.
+  - file: DSC00198.jpg
+    caption: Horses grazing in front of Mt. Shasta.
   - file: DSC05966.JPG
     caption: Giant vetch.
   - file: DSC05740.JPG
@@ -22,6 +27,8 @@ photos_3:
     caption: Lake Twenty Two.
   - file: DSC02820.JPG
     caption: My professor at Felt Lake.
+  - file: IMG_0007.jpg
+    caption: Diamond Lake.
   - file: DSC01951.JPG
     caption: View atop San Bruno Mountain.
 ---
