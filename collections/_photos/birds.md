@@ -38,7 +38,7 @@ photos_2:
     caption: Great egret.
 photos_3:
   - file: DSC02717.JPG
-    caption: Snowy egrets.
+    caption: Great egret.
   - file: DSC04267.JPG
     caption: Northern mockingbird.
   - file: DSC04336.JPG
