@@ -22,6 +22,8 @@ photos_2:
     caption: Great blue heron.
   - file: DSC01117.jpg
     caption: Barn swallows.
+  - file: DSC04873.jpg
+    caption: Brewer's blackbird.
   - file: DSC06478.JPG
     caption: Western sandpipers.
   - file: DSC05435.JPG

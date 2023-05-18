@@ -12,6 +12,8 @@ photos_1:
   - file: DSC04080.jpg
     caption: California poppy surrounded by California goldfields.
 photos_2:
+  - file: DSC03799.jpg
+    caption: View atop Eagle Peak, Mt. Diablo.
   - file: DSC02917.JPG
     caption: Briones Regional Park.
   - file: DSC00568.JPG
@@ -25,6 +27,8 @@ photos_2:
 photos_3:
   - file: DSC03433.jpg
     caption: Lake Twenty Two.
+  - file: DSC03065.jpg
+    caption: Sunset at the Baylands.
   - file: DSC02820.JPG
     caption: My professor at Felt Lake.
   - file: IMG_0007.jpg
