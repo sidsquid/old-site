@@ -6,8 +6,9 @@ permalink: "/photos/"
 
 <div class="w-full mx-auto">
   {% include heading.html heading=page.title %}
-  
-  {% for photo in site.photos %}
+
+{% for photo in site.photos %}
+
   <hr>
   <div class="my-3 md:my-4">
     <a href="{{ photo.url | relative_url }}" class="hover:text-blue-text">

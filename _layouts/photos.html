@@ -65,6 +65,10 @@ layout: default
   }
 </style>
 
+{% if page.subtitle %}
+<p class="mb-12 text-base md:text-xl">{{ page.subtitle }}</p>
+{% endif %}
+
 <div class="gallery space-x-1 md:space-x-3">
   <div class="column space-y-1 md:space-y-3">
     {% for photo in page.photos_1 %}

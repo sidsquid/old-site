@@ -15,7 +15,11 @@ I enjoy learning about and photographing nature. I'm currently exploring mycolog
 
 ## Contact
 
-Please reach me via [email](mailto:shough@stanford.edu).
+Please reach me via email: [me@sidney.com](mailto:me@sidney.com).
+
+---
+
+<span class="text-sm md:text-base text-gray-500">I share [sidney.com](https://sidney.com) with the gracious Sidney Markowitz. If you're looking for him, email [sidney@sidney.com](mailto:sidney@sidney.com).</span>
 
   </div>
   <div class="mt-12 md:mt-0 mb-0 w-1/2 md:w-1/4">
