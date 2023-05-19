@@ -1,6 +1,7 @@
 ---
 layout: photos
 title: "Birds"
+subtitle: "I'm looking for rare birds, birds in flight, birds doing weird things, and birds in nice places."
 permalink: "/photos/birds"
 photos_1:
   - file: DSC02782.jpg
