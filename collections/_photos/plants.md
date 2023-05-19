@@ -1,6 +1,7 @@
 ---
 layout: photos
 title: "Plants"
+subtitle: "I'm looking for rare plants, wildflowers, mycoheterotrophs, and plants against cool backdrops."
 permalink: "/photos/plants"
 photos_1:
   - file: DSC03151.JPG
