@@ -1,6 +1,7 @@
 ---
 layout: photos
 title: "Fungi"
+subtitle: "I'm looking for: rare fungi, flourescent/bioluminescent fungi, lichens (macro), big flushes, conks with snow hats, really any well-lit and fresh-looking mushrooms."
 permalink: "/photos/fungi"
 photos_1:
   - file: DSC02983.JPG

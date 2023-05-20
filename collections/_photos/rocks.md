@@ -1,7 +1,7 @@
 ---
 layout: photos
 title: "Rocks"
-subtitle: "I'm looking for old rocks (~250 Ma+), rare rocks, rocks that are textbook examples of geological processes, rocks that have undergone significant stresses, rocks that formed in unusual or violent events, unconformities, rock formations that are unique to a region, and rocks that look cool."
+subtitle: "I'm looking for: old rocks (~250+ Ma), rocks of rare compositions, unconformities, rocks that have undergone significant stresses, rocks that formed in unusual or violent events, formations unique to a region."
 permalink: "/photos/rocks"
 photos_1:
   - file: DSC03332.jpg
