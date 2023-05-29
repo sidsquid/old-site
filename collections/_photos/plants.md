@@ -4,6 +4,8 @@ title: "Plants"
 subtitle: "I'm looking for: rare plants, native plants, carnivorous boggy plants, wildflowers, mycoheterotrophs."
 permalink: "/photos/plants"
 photos_1:
+  - file: DSC02697.JPG
+    caption: White globe lily.
   - file: DSC03151.JPG
     caption: Silver lupine.
   - file: DSC03684.JPG
