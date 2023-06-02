@@ -7,6 +7,8 @@ photos_1:
   - file: DSC03332.jpg
     caption: Columnar jointing at Latourell Falls.
 photos_2:
+  - file: DSC02747.jpg
+    caption: Tafoni sandstone along Arroyo de Los Frijoles.
   - file: DSC03541.jpg
     caption: Glacial erratic at Discovery Park.
 photos_3:
