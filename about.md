@@ -4,7 +4,7 @@ title: "About"
 permalink: "/about/"
 ---
 
-<div class="w-full md:w-1/2 mx-auto">
+<div class="w-full md:w-3/5 mx-auto">
 {% include heading.html heading=page.title %}
   <div class="md:flex md:flex-row">
   <div class="md:w-3/4 prose text-base md:text-lg max-w-none" markdown="1">
@@ -22,8 +22,8 @@ Please reach me via email: [me@sidney.com](mailto:me@sidney.com).
 <span class="text-sm md:text-base text-gray-500">I share [sidney.com](https://sidney.com) with the gracious Sidney Markowitz. If you're looking for him, email [sidney@sidney.com](mailto:sidney@sidney.com).</span>
 
   </div>
-  <div class="mt-12 md:mt-0 mb-0 w-1/2 md:w-1/4">
-    <img src="/assets/images/author/sidneyhough.png" class="md:ml-20 rounded-full">
+  <div class="mt-12 md:mt-0 mb-0 w-1/2 md:w-1/3">
+    <img src="/assets/images/author/sidney.png" class="md:ml-20 rounded-full">
   </div>
   </div>
 </div>
