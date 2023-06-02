@@ -1,7 +1,7 @@
 ---
 layout: photos
 title: "Landscapes"
-subtitle: "I'm looking for: great unbroken wilderness, with special attention to alpine environments."
+subtitle: "I'm looking for: great unbroken wilderness, especially alpine environments."
 permalink: "/photos/landscapes"
 photos_1:
   - file: DSC01890.JPG
