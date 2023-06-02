@@ -21,5 +21,13 @@
     </div>
     {% include google-analytics.html %}
     <script type="text/javascript" src="{{ '/assets/js/hamburger.js' | relative_url }}"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7D9J5CDZ2P"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-7D9J5CDZ2P');
+    </script>
   </body>
 </html>
