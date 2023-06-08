@@ -4,6 +4,8 @@ title: "Landscapes"
 subtitle: "I'm looking for: great unbroken wilderness, especially alpine environments."
 permalink: "/photos/landscapes"
 photos_1:
+  - file: DSC03081.jpg
+    caption: Ring Mountain.
   - file: DSC01890.JPG
     caption: Claremont Canyon.
   - file: DSC00896.JPG

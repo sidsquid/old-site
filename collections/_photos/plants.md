@@ -18,6 +18,8 @@ photos_2:
   - file: DSC02428.JPG
     caption: Enchanted tree.
 photos_3:
+  - file: DSC03148.JPG
+    caption: Tiburon mariposa lily.
   - file: DSC03807.jpg
     caption: Blue dicks.
   - file: DSC00851.JPG
