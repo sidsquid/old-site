@@ -9,7 +9,7 @@ permalink: "/writing/"
   {% include heading.html heading=page.title %}
   
   {% for post in site.posts %}
-  <hr>
+  <hr class="border-black">
   <div class="my-3 md:my-4">
     {% include summary.html post=post %}
   </div>

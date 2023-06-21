@@ -4,13 +4,13 @@
 {% assign date = include.date %}
 
 <div class="pb-6 md:pb-12 pt-12 md:pt-28 {% if align == "center" %}md:text-center mx-auto{% endif %}">
-  <h1 class="heading text-3xl md:text-5xl font-bold font-sans md:leading-tight mb-2 md:mb-4">
+  <h1 class="heading text-3xl md:text-5xl font-bold font-sans md:leading-none mb-2 md:mb-2">
     {{ heading }}
   </h1>
   {% if date %}
-  <div class="text-gray-500 text-base md:text-lg">{{ date | date_to_long_string }}</div>
+  <div class="text-lg md:text-xl font-medium font-serif mt-4">{{ date | date_to_long_string }}</div>
   {% endif %}
   {% if description %}
-  <h2 class="font-mono text-xl text-gray-500">{{ description }}</h2>
+  <h2 class="font-mono text-xl">{{ description }}</h2>
   {% endif %}
 </div>

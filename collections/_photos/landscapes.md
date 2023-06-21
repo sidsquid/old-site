@@ -15,6 +15,8 @@ photos_1:
   - file: DSC04080.jpg
     caption: California poppy surrounded by California goldfields.
 photos_2:
+  - file: DSC04525.jpg
+    caption: Milky Way above Bryce Canyon.
   - file: DSC03799.jpg
     caption: View atop Eagle Peak, Mt. Diablo.
   - file: DSC02917.JPG

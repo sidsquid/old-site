@@ -6,7 +6,7 @@ title: Why do brick-and-mortar stores invest so little in signage?
 When I walk around strip malls or downtown areas I often feel confused. Storefronts are bafflingly ugly.
 
 <img src="/assets/stripmall.png" style="margin: auto; margin-top: 3rem; width: 100%; height: auto;">
-<p class="text-gray-500" style="margin-bottom: 3rem; text-align: center; font-size: 16px;">Familiar tacky red lettering.</p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 16px;">Familiar tacky red lettering.</p>
 
 Good signage reliably drives foot traffic. Multiple regression and ARIMA models on sales data from retail sites suggest non-trivial sign modifications boost weekly revenue by [5 to 15 percent](https://signresearch.org/economic-value-of-on-premise-signage/), with low-performing businesses deriving the greatest benefits. Around [30 percent](https://signresearch.org/consumer-perceptions-of-retail-signage-100000-shoppers-cant-be-wrong/) of consumers report having visited new stores on the basis of sign quality. But we don't need fancy statistics to intuit the value of branding. How much more likely are you to visit the store on the right vs. the left?
 

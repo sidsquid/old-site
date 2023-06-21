@@ -27,8 +27,9 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        sans: ["-apple-system", "IBMPlex", ...defaultTheme.fontFamily.sans],
+        sans: ["neue-haas-grotesk-display", "-apple-system", "IBMPlex", ...defaultTheme.fontFamily.sans],
         mono: ["-apple-system", "IBMPlexMono", ...defaultTheme.fontFamily.mono],
+        serif: ["freight-text-pro", "Georgia"],
         // sans: ["-apple-system,BlinkMacSystemFont,segoe ui,Roboto,Oxygen,Ubuntu,Cantarell,open sans,helvetica neue,sans-serif"],
         // mono: ["monospace"],
       },
@@ -37,8 +38,8 @@ module.exports = {
         "blue-light": "#ecedf1",
         "blue-dark": "#DADCE6",
         "background-beige": "#FCF7F2",
-        "blue-text": "#00A1FF",
-        "bg-beige": "#fbfbf9",
+        "blue-text": "#009ce5",
+        "dark-beige": "#EAE3D5",
         "code-bg": "#000925",
       },
       typography: (theme) => ({
@@ -48,6 +49,12 @@ module.exports = {
             img: {
               marginTop: null,
               marginBottom: null,
+            },
+            "ol > li::before": {
+              color: theme("colors.black"),
+            },
+            "ul > li::before": {
+              backgroundColor: theme("colors.black"),
             },
             a: {
               color: theme("colors.blue-text"),

@@ -3,9 +3,17 @@ layout: default
 ---
 
 <!-- {% include heading.html heading=page.heading %} -->
-<h1 class="mt-28 text-3xl md:text-5xl font-bold mb-5 md:mb-10">
+<h1 class="mt-12 text-3xl md:text-7xl font-bold mb-5 md:mb-8">
   {{ page.heading }}
 </h1>
+
+<img src="/assets/shrooms.jpg" class="rounded-lg md:rounded-xl" style="left: 50%;
+margin-left: calc(-1 * (50vw - (50vw - 50%)));
+margin-right: calc(-1 * (50vw - (50vw - 50%)));
+max-width: calc(100vw - (100vw - 100%));
+right: 50%;
+width: 100vw;
+position: relative;">
 
 <script type="text/javascript">
   function maind() {
@@ -45,24 +53,12 @@ layout: default
   
   window.onload=maind
 </script> 
-<p class="text-lg md:text-xl md:text-2xl mb-24">
-  One of <span id="worldpop" class="text-blue-text"></span> denizens of Earth.
-</p>
 
-<h2 class="text-xl md:text-2xl font-bold mb-6">Stuff</h2>
-<main class="mb-24">
+<main class="mt-16 mb-24">
   {% for post in site.posts %}
-  <hr>
-  <div class="my-3 md:my-4">
+  <hr class="border-black">
+  <div class="py-3 md:py-4">
     {% include summary.html post=post %}
   </div>
   {% endfor %}
 </main>
-
-<img src="/assets/shrooms.jpg" class="" style="left: 50%;
-margin-left: calc(-1 * (50vw - (50vw - 50%)));
-margin-right: calc(-1 * (50vw - (50vw - 50%)));
-max-width: calc(100vw - (100vw - 100%));
-right: 50%;
-width: 100vw;
-position: relative;">
