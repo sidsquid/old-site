@@ -21,6 +21,8 @@ photos_1:
   - file: DSC06274.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC03564.jpg
+    caption: California condor.
   - file: DSC08817.JPG
     caption: Great blue heron.
   - file: DSC01117.jpg
