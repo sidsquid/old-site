@@ -4,7 +4,7 @@ title: "About"
 permalink: "/about/"
 ---
 
-<div class="w-full md:w-1/2 mx-auto font-medium font-serif">
+<div class="w-full md:w-1/2 mx-auto font-serif">
 {% include heading.html heading=page.title %}
   <div class="md:mt-0 mb-0 w-1/2">
     <img src="/assets/images/author/sidney.png" class="mb-8 rounded md:rounded-lg">
