@@ -6,6 +6,8 @@ permalink: "/photos/rocks"
 photos_1:
   - file: DSC04021.jpg
     caption: Toadstool (Dakota + Entrada Sandstone).
+  - file: DSC04158.jpg
+    caption: Reduction spheroid.
   - file: DSC03332.jpg
     caption: Columnar jointing at Latourell Falls.
 photos_2:
