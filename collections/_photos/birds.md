@@ -44,6 +44,8 @@ photos_2:
   - file: DSC05562.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC04694.jpg
+    caption: Mourning doves.
   - file: DSC02717.JPG
     caption: Great + snowy egrets.
   - file: DSC04267.JPG
