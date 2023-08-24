@@ -14,6 +14,8 @@ photos_2:
   - file: DSC02031.JPG
     caption: Scurfy twiglet, probably.
 photos_3:
+  - file: DSC05397.jpg
+    caption: Conifer chicken of the woods.
   - file: DSC02855.JPG
     caption: Stubble rosegill.
   - file: DSC02100.JPG

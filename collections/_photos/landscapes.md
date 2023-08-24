@@ -17,6 +17,8 @@ photos_1:
   - file: DSC04080.jpg
     caption: California poppy surrounded by California goldfields.
 photos_2:
+  - file: DSC05630.JPG
+    caption: Granite moonscape in the Emigrant Wilderness.
   - file: DSC04525.jpg
     caption: Milky Way above Bryce Canyon.
   - file: DSC04460.jpg
@@ -34,6 +36,10 @@ photos_2:
   - file: DSC05740.JPG
     caption: Gate.
 photos_3:
+  - file: DSC05787.JPG
+    caption: Sunset over Hyatt Lake.
+  - file: DSC05577.jpg
+    caption: Pingree Lake.
   - file: DSC04075.jpg
     caption: Storm over the Vermilion Cliffs.
   - file: DSC03433.jpg

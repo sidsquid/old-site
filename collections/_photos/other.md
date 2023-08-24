@@ -4,6 +4,8 @@ title: "Other"
 subtitle: "I'm looking for: various creatures, interesting objects in weird places."
 permalink: "/photos/other"
 photos_1:
+  - file: DSC04985.jpg
+    caption: Sea otter.
   - file: DSC02913.JPG
     caption: Painted lady.
   - file: DSC00751.JPG
@@ -11,6 +13,8 @@ photos_1:
   - file: DSC06051.JPG
     caption: Flying dog and rainbow Crocs.
 photos_2:
+  - file: DSC05758.jpg
+    caption: Mountain garter snake.
   - file: DSC08199.JPG
     caption: Variable checkerspot.
   - file: DSC05306.JPG
