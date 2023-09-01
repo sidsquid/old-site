@@ -4,6 +4,8 @@ title: "Birds"
 subtitle: "I'm looking for: rare birds, birds being weird, birds in nice places."
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC05855.JPG
+    caption: Cooper's hawk.
   - file: DSC02963.JPG
     caption: Snowy egret.
   - file: DSC02782.jpg
