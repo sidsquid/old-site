@@ -27,7 +27,7 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        sans: ["neue-haas-grotesk-display", "-apple-system", "IBMPlex", ...defaultTheme.fontFamily.sans],
+        sans: ["-apple-system", "BlinkMacSystemFont", "IBMPlex", ...defaultTheme.fontFamily.sans],
         mono: ["-apple-system", "IBMPlexMono", ...defaultTheme.fontFamily.mono],
         serif: ["freight-text-pro", "Georgia"],
         // sans: ["-apple-system,BlinkMacSystemFont,segoe ui,Roboto,Oxygen,Ubuntu,Cantarell,open sans,helvetica neue,sans-serif"],

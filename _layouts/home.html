@@ -3,11 +3,11 @@ layout: default
 ---
 
 <!-- {% include heading.html heading=page.heading %} -->
-<h1 class="mt-12 text-3xl md:text-7xl font-bold mb-5 md:mb-8">
+<h1 class="mt-12 text-3xl md:text-6xl font-bold mb-5 md:mb-8">
   {{ page.heading }}
 </h1>
 
-<img src="/assets/shrooms.jpg" class="rounded-lg md:rounded-xl" style="left: 50%;
+<img src="/assets/shrooms.jpg" class="" style="left: 50%;
 margin-left: calc(-1 * (50vw - (50vw - 50%)));
 margin-right: calc(-1 * (50vw - (50vw - 50%)));
 max-width: calc(100vw - (100vw - 100%));
@@ -54,10 +54,9 @@ position: relative;">
   window.onload=maind
 </script> 
 
-<main class="mt-16 mb-24">
+<main class="mt-14 mb-24">
   {% for post in site.posts %}
-  <hr class="border-black">
-  <div class="py-3 md:py-4">
+  <div class="my-2 md:my-3">
     {% include summary.html post=post %}
   </div>
   {% endfor %}

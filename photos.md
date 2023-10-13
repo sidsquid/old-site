@@ -9,10 +9,9 @@ permalink: "/photos/"
 
 {% for photo in site.photos %}
 
-  <hr class="border-black">
-  <div class="my-3 md:my-4 font-medium font-serif">
-    <a href="{{ photo.url | relative_url }}" class="hover:text-blue-text">
-      <h2 class="text-lg md:text-xl mb-1">{{ photo.title }}</h2>
+  <div class="my-3 md:my-3">
+    <a href="{{ photo.url | relative_url }}" class="hover:underline">
+      <h2 class="md:text-lg">{{ photo.title }}</h2>
     </a>
   </div>
   {% endfor %}
