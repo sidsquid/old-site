@@ -12,6 +12,8 @@ photos_1:
     caption: Alpine lake, Desolation.
   - file: DSC00896.JPG
     caption: Alpine lake, Trinity Alps.
+  - file: IMG_0037.jpg
+    caption: Alpine lakes, Trinity Alps.
   - file: IMG_9405.png
     caption: Lake Trinity.
 photos_2:
@@ -25,6 +27,8 @@ photos_2:
     caption: Granite moonscape, Emigrant.
   - file: DSC00568.JPG
     caption: Alpine lake, Trinity Alps.
+  - file: DSC02249.jpg
+    caption: Salt Lake Valley, UT.
   - file: DSC05587.jpg
     caption: Alpine lake, Emigrant.
   - file: DSC00198.jpg
@@ -36,6 +40,8 @@ photos_3:
     caption: Alpine lake, Emigrant.
   - file: DSC05577.jpg
     caption: Alpine lake, Emigrant.
+  - file: DSC02287.jpg
+    caption: Cat stump, Alta, UT.
   - file: DSC03433.jpg
     caption: Lake Twenty Two, WA.
   - file: IMG_0007.jpg
