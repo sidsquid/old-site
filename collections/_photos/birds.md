@@ -23,6 +23,8 @@ photos_1:
   - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC05272-small.JPG
+    caption: California quails.
   - file: DSC03564-small.JPG
     caption: California condor.
   - file: DSC08817-small.JPG
@@ -46,6 +48,8 @@ photos_2:
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC03764-small.JPG
+    caption: Black-headed grosbeak.
   - file: DSC04694-small.JPG
     caption: Mourning doves.
   - file: DSC02717-small.JPG

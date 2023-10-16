@@ -47,6 +47,7 @@ collections:
     order:
       - birds.md
       - fungi.md
+      - mammals.md
       - plants.md
       - mountainous.md
       - landscapes.md
