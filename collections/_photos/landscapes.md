@@ -26,6 +26,8 @@ photos_2:
 photos_3:
   - file: DSC04075-small.JPG
     caption: Storm over the Vermilion Cliffs.
+  - file: DSC03731-small.JPG
+    caption: Angels Landing.
   - file: DSC03065-small.JPG
     caption: Dusk at the Baylands.
   - file: DSC02820-small.JPG
