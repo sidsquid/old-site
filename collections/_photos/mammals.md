@@ -9,6 +9,8 @@ photos_1:
   - file: DSC04985-small.JPG
     caption: Sea otter.
 photos_2:
+  - file: DSC05334-small.JPG
+    caption: Sparrow sitting on tule elk.
   - file: DSC00751-small.JPG
     caption: California ground squirrels.
   - file: DSC06051-small.JPG
