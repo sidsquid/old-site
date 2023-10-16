@@ -4,20 +4,20 @@ title: "Rocks"
 subtitle: "I'm looking for: old rocks (~250+ Ma), rocks of rare compositions, unconformities, rocks that have undergone significant stresses, rocks that formed in unusual or violent events, formations unique to a region."
 permalink: "/photos/rocks"
 photos_1:
-  - file: DSC04021.jpg
+  - file: DSC04021-small.JPG
     caption: Toadstool (Dakota + Entrada Sandstone).
-  - file: DSC04158.jpg
+  - file: DSC04158-small.JPG
     caption: Reduction spheroid.
-  - file: DSC03332.jpg
+  - file: DSC03332-small.JPG
     caption: Columnar jointing at Latourell Falls.
 photos_2:
-  - file: DSC02747.jpg
+  - file: DSC02747-small.JPG
     caption: Tafoni sandstone along Arroyo de Los Frijoles.
-  - file: DSC03541.jpg
+  - file: DSC03541-small.JPG
     caption: Glacial erratic at Discovery Park.
 photos_3:
-  - file: DSC03052.jpg
+  - file: DSC03052-small.JPG
     caption: Turtle Rock (blueschist).
-  - file: DSC03907.JPG
+  - file: DSC03907-small.JPG
     caption: Folded Franciscan chert.
 ---

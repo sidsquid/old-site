@@ -4,64 +4,64 @@ title: "Birds"
 subtitle: "I'm looking for: rare birds, birds being weird, birds in nice places."
 permalink: "/photos/birds"
 photos_1:
-  - file: DSC05855.JPG
+  - file: DSC05855-small.JPG
     caption: Cooper's hawk.
-  - file: DSC02963.JPG
+  - file: DSC02963-small.JPG
     caption: Snowy egret.
-  - file: DSC02782.jpg
+  - file: DSC02782-small.JPG
     caption: Green heron.
-  - file: DSC09061.JPG
+  - file: DSC09061-small.JPG
     caption: Wood duck.
-  - file: DSC08341.JPG
+  - file: DSC08341-small.JPG
     caption: Eurasian collared doves.
-  - file: DSC08942.JPG
+  - file: DSC08942-small.JPG
     caption: Mallards.
-  - file: DSC08068.JPG
+  - file: DSC08068-small.JPG
     caption: Barn swallow.
-  - file: DSC06510.JPG
+  - file: DSC06510-small.JPG
     caption: Cliff swallows.
-  - file: DSC06274.JPG
+  - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
-  - file: DSC03564.jpg
+  - file: DSC03564-small.JPG
     caption: California condor.
-  - file: DSC08817.JPG
+  - file: DSC08817-small.JPG
     caption: Great blue heron.
-  - file: DSC01117.jpg
+  - file: DSC01117-small.JPG
     caption: Barn swallows.
-  - file: DSC04873.jpg
+  - file: DSC04873-small.JPG
     caption: Brewer's blackbird.
-  - file: DSC06478.JPG
+  - file: DSC06478-small.JPG
     caption: Western sandpipers.
-  - file: DSC05435.JPG
+  - file: DSC05435-small.JPG
     caption: Anna's hummingbird.
-  - file: DSC05328.jpg
+  - file: DSC05328-small.JPG
     caption: Wild turkey.
-  - file: DSC01142.JPG
+  - file: DSC01142-small.JPG
     caption: American white pelican.
-  - file: DSC04416.JPG
+  - file: DSC04416-small.JPG
     caption: Great egret.
-  - file: DSC02366.JPG
+  - file: DSC02366-small.JPG
     caption: Hybrid mallard.
-  - file: DSC05562.JPG
+  - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
-  - file: DSC04694.jpg
+  - file: DSC04694-small.JPG
     caption: Mourning doves.
-  - file: DSC02717.JPG
+  - file: DSC02717-small.JPG
     caption: Great + snowy egrets.
-  - file: DSC04267.JPG
+  - file: DSC04267-small.JPG
     caption: Northern mockingbird.
-  - file: DSC04336.JPG
+  - file: DSC04336-small.JPG
     caption: American white pelican.
-  - file: DSC03242.JPG
+  - file: DSC03242-small.JPG
     caption: Sequoia, the bald eagle.
-  - file: DSC02528.JPG
+  - file: DSC02528-small.JPG
     caption: Red-winged blackbird.
-  - file: DSC02650.JPG
+  - file: DSC02650-small.JPG
     caption: Bald eagle.
-  - file: DSC00580.JPG
+  - file: DSC00580-small.JPG
     caption: Red-tailed hawk.
-  - file: DSC00650.JPG
+  - file: DSC00650-small.JPG
     caption: Western bluebird.
 ---

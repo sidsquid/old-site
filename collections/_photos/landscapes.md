@@ -4,34 +4,34 @@ title: "Landscapes, other"
 subtitle: "I'm looking for: great unbroken wilderness, especially alpine environments."
 permalink: "/photos/landscapes"
 photos_1:
-  - file: DSC04261.jpg
+  - file: DSC04261-small.JPG
     caption: Stevens Arch.
-  - file: DSC03081.jpg
+  - file: DSC03081-small.JPG
     caption: Ring Mountain.
-  - file: DSC01890.JPG
+  - file: DSC01890-small.JPG
     caption: Claremont Canyon.
 photos_2:
-  - file: DSC04525.jpg
+  - file: DSC04525-small.JPG
     caption: Milky Way above Bryce Canyon.
-  - file: DSC04460.jpg
+  - file: DSC04460-small.JPG
     caption: View from Bryce Point.
-  - file: DSC03799.jpg
+  - file: DSC03799-small.JPG
     caption: View atop Eagle Peak, Mt. Diablo.
-  - file: DSC02917.JPG
+  - file: DSC02917-small.JPG
     caption: Briones Regional Park.
-  - file: DSC05966.JPG
+  - file: DSC05966-small.JPG
     caption: Giant vetch.
-  - file: DSC05740.JPG
+  - file: DSC05740-small.JPG
     caption: Gate.
 photos_3:
-  - file: DSC04075.jpg
+  - file: DSC04075-small.JPG
     caption: Storm over the Vermilion Cliffs.
-  - file: DSC03065.jpg
+  - file: DSC03065-small.JPG
     caption: Dusk at the Baylands.
-  - file: DSC02820.JPG
+  - file: DSC02820-small.JPG
     caption: My professor at Felt Lake.
-  - file: DSC01951.JPG
+  - file: DSC01951-small.JPG
     caption: View atop San Bruno Mountain.
-  - file: DSC04080.jpg
+  - file: DSC04080-small.JPG
     caption: California poppy surrounded by California goldfields.
 ---
