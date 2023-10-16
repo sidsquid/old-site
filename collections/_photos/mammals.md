@@ -14,6 +14,8 @@ photos_2:
   - file: DSC06051-small.JPG
     caption: Flying dog and rainbow Crocs.
 photos_3:
+  - file: DSC04338-small.JPG
+    caption: Desert woodrat.
   - file: DSC03490-small.JPG
     caption: Northern elephant seal.
 ---
