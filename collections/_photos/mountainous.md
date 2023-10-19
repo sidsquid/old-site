@@ -1,7 +1,7 @@
 ---
 layout: photos
 title: "Landscapes, mountainous"
-subtitle: "I'm looking for vast granite expanses, cirques, glacierized basins, and alpine lakes. I don't give exact locations for these photos, but I generally hike/backpack in the Trinity Alps or High Sierra."
+subtitle: "I'm looking for vast granite expanses, cirques, glacierized basins, and alpine lakes. I don't give exact locations for most photos, but I generally hike/backpack in the Trinity Alps or High Sierra."
 permalink: "/photos/mountainous"
 photos_1:
   - file: DSC06389-small.JPG
@@ -34,6 +34,8 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC06350-small.JPG
+    caption: Alpine lake, Emigrant.
   - file: DSC06265-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC05787-small.JPG
