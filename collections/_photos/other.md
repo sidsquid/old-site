@@ -11,6 +11,8 @@ photos_1:
   - file: DSC06288-small.JPG
     caption: Trash can in Lake Cunningham.
 photos_2:
+  - file: DSC06780-small.JPG
+    caption: Western honey bees.
   - file: DSC08199-small.JPG
     caption: Variable checkerspot.
   - file: DSC05306-small.JPG

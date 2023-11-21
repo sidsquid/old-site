@@ -23,6 +23,8 @@ photos_1:
   - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC06739-small.JPG
+    caption: Sandhill cranes.
   - file: DSC05272-small.JPG
     caption: California quails.
   - file: DSC03564-small.JPG

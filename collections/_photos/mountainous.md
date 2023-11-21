@@ -4,6 +4,8 @@ title: "Landscapes, mountainous"
 subtitle: "I'm looking for vast granite expanses, cirques, glacierized basins, and alpine lakes. I don't give exact locations for most photos, but I generally hike/backpack in the Trinity Alps or High Sierra."
 permalink: "/photos/mountainous"
 photos_1:
+  - file: DSC07169-small.JPG
+    caption: Hoarfrost on tree, Desolation.
   - file: DSC06389-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC06138-small.JPG
@@ -17,6 +19,8 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC07128-small.JPG
+    caption: Frozen lake, Desolation.
   - file: DSC06322-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC06157-small.JPG
@@ -34,6 +38,8 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC07179-small.JPG
+    caption: Frozen lake, Desolation.
   - file: DSC06350-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC06265-small.JPG

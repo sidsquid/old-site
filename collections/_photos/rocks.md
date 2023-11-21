@@ -11,6 +11,8 @@ photos_1:
   - file: DSC03332-small.JPG
     caption: Columnar jointing at Latourell Falls.
 photos_2:
+  - file: DSC06903-small.JPG
+    caption: Breccias of Pinnacles National Park.
   - file: DSC02747-small.JPG
     caption: Tafoni sandstone along Arroyo de Los Frijoles.
   - file: DSC03541-small.JPG

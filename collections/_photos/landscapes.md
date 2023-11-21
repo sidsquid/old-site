@@ -4,6 +4,8 @@ title: "Landscapes, other"
 subtitle: "I'm looking for: great unbroken wilderness, especially alpine environments."
 permalink: "/photos/landscapes"
 photos_1:
+  - file: DSC06684-small.JPG
+    caption: Rainbow over a couple of sandhill cranes.
   - file: DSC04261-small.JPG
     caption: Stevens Arch.
   - file: DSC03081-small.JPG
