@@ -10,7 +10,7 @@ permalink: "/about/"
 <div class="w-2/3">
 <div class="prose md:text-lg max-w-none" markdown="1">
 
-I'm on leave from Stanford ('24) to work on Chord, an AI startup. My interests vary, but in general I care about 1) helping people self-fulfill, and 2) preserving and understanding complex natural systems. My background is in UI/UX design, software engineering, and ML/HCI research.
+I'm on leave from Stanford ('24) to work on Chord, an AI startup. My interests vary, but in general I care about 1) helping people self-fulfill, and 2) preserving and understanding complex natural systems.
 
 I enjoy learning about and photographing nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
