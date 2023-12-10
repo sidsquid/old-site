@@ -10,7 +10,7 @@ permalink: "/about/"
 <div class="w-2/3">
 <div class="prose md:text-lg max-w-none" markdown="1">
 
-I'm on leave from Stanford ('24) to work on Chord, an AI startup. My interests vary, but in general I care about 1) helping people self-fulfill, and 2) preserving and understanding complex natural systems.
+I founded [Chord](https://chord.pub/), a startup backed by Neo. Previously, I was an undergrad at Stanford. I'm interested in complex natural systems and products that help people live more fulfilling lives.
 
 I enjoy learning about and photographing nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
