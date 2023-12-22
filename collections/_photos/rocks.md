@@ -15,11 +15,11 @@ photos_2:
     caption: Breccias of Pinnacles National Park.
   - file: DSC02747-small.JPG
     caption: Tafoni sandstone along Arroyo de Los Frijoles.
-  - file: DSC03541-small.JPG
-    caption: Glacial erratic at Discovery Park.
 photos_3:
   - file: DSC03052-small.JPG
     caption: Turtle Rock (blueschist).
   - file: DSC03907-small.JPG
     caption: Folded Franciscan chert.
+  - file: DSC03541-small.JPG
+    caption: Glacial erratic at Discovery Park.
 ---

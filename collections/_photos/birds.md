@@ -4,6 +4,8 @@ title: "Birds"
 subtitle: "I'm looking for: rare birds, birds being weird, birds in nice places."
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC07333-small.JPG
+    caption: Nuttall's woodpecker
   - file: DSC05855-small.JPG
     caption: Cooper's hawk.
   - file: DSC02963-small.JPG
@@ -25,6 +27,8 @@ photos_1:
 photos_2:
   - file: DSC06739-small.JPG
     caption: Sandhill cranes.
+  - file: DSC06412-small.JPG
+    caption: Northern mockingbird.
   - file: DSC05272-small.JPG
     caption: California quails.
   - file: DSC03564-small.JPG
@@ -50,6 +54,8 @@ photos_2:
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC07043-small.JPG
+    caption: Great blue heron.
   - file: DSC03764-small.JPG
     caption: Black-headed grosbeak.
   - file: DSC04694-small.JPG
