@@ -64,6 +64,8 @@ photos_3:
     caption: Great + snowy egrets.
   - file: DSC04267-small.JPG
     caption: Northern mockingbird.
+  - file: DSC01490-small.JPG
+    caption: Trumpeter swans and cygnets
   - file: DSC04336-small.JPG
     caption: American white pelican.
   - file: DSC03242-small.JPG
