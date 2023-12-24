@@ -27,6 +27,8 @@ photos_1:
   - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC07520-small.JPG
+    caption: Red-shouldered hawk.
   - file: DSC06739-small.JPG
     caption: Sandhill cranes.
   - file: DSC06412-small.JPG
@@ -74,6 +76,8 @@ photos_3:
     caption: Sequoia, the bald eagle.
   - file: DSC02528-small.JPG
     caption: Red-winged blackbird.
+  - file: DSC03487-small.JPG
+    caption: Pileated woodpecker.
   - file: DSC02650-small.JPG
     caption: Bald eagle.
   - file: DSC00580-small.JPG
