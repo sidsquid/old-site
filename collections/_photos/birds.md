@@ -6,6 +6,8 @@ permalink: "/photos/birds"
 photos_1:
   - file: DSC07333-small.JPG
     caption: Nuttall's woodpecker
+  - file: DSC07502-small.JPG
+    caption: White-tailed kite
   - file: DSC05855-small.JPG
     caption: Cooper's hawk.
   - file: DSC02963-small.JPG
