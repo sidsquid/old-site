@@ -57,11 +57,16 @@ module.exports = {
               backgroundColor: theme("colors.black"),
             },
             a: {
-              color: theme("colors.blue-text"),
               fontWeight: "inherit",
-              textDecoration: "none",
+              textDecoration: "underline",
+              textDecorationColor: "#9ca3af",
+              textUnderlineOffset: "2px",
+              transitionProperty: "color, background-color, border-color, text-decoration-color",
+              transitionDuration: "100ms",
+              transitionTimingFunction: "cubic-bezier(0.4, 0, 0.2, 1)",
               "&:hover": {
-                textDecoration: "underline",
+                color: theme("colors.black"),
+                textDecorationColor: theme("colors.black"),
               },
               // backgroundPositionY: "20%",
               // backgroundImage: "linear-gradient(#FFFFFF 50%," + theme("colors.blue-main") + " 50%)",
@@ -73,6 +78,30 @@ module.exports = {
               // },
               // textDecoration: "none",
               // fontWeight: "inherit",
+            },
+            h2: {
+              fontWeight: "500",
+              marginBottom: "0.5em",
+            },
+            h3: {
+              fontWeight: "500",
+              marginBottom: "0.5em",
+            },
+            h4: {
+              fontWeight: "500",
+              marginBottom: "0.5em",
+            },
+            h5: {
+              fontWeight: "500",
+              marginBottom: "0.5em",
+            },
+            h6: {
+              fontWeight: "500",
+              marginBottom: "0.5em",
+            },
+            li: {
+              marginBottom: "0em",
+              marginTop: "0em",
             },
           },
         },

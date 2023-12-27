@@ -17,12 +17,12 @@ photos_2:
     caption: Sulphur tuft.
   - file: DSC07236-small.JPG
     caption: Poor man's licorice.
+  - file: DSC01992-small.JPG
+    caption: Jumbo gym.
   - file: DSC06011-small.JPG
     caption: <i>Pholiota aurivella</i>.
   - file: DSC03394-small.JPG
     caption: <i>Fomitopsis ochracea</i>.
-  - file: DSC02031-small.JPG
-    caption: Scurfy twiglet, probably.
 photos_3:
   - file: DSC07252-small.JPG
     caption: Swarming spine.
@@ -34,4 +34,6 @@ photos_3:
     caption: <i>Armillaria sinapina</i>.
   - file: DSC02192-small.JPG
     caption: Velvet foot.
+  - file: DSC02031-small.JPG
+    caption: Scurfy twiglet, probably.
 ---

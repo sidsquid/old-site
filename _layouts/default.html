@@ -11,9 +11,9 @@
     <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
     <link rel="stylesheet" href="https://use.typekit.net/wjk6gnl.css">
   </head>
-  <body class="page {{page.bodyClass}} px-4 max-w-7xl mx-auto">
+  <body class="page {{page.bodyClass}} max-w-6xl mx-auto">
     {% include mobile-menu.html %}
-    <div class="mx-auto min-h-screen flex flex-col py-10">
+    <div class="mx-auto min-h-screen flex flex-col px-5">
       {% include header.html exclude_logo=page.exclude_logo %}
       <div class="mx-auto w-full flex-1 mb-4">
         {{content}}

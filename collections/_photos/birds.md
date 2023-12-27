@@ -26,7 +26,11 @@ photos_1:
     caption: Cliff swallows.
   - file: DSC06274-small.JPG
     caption: Green heron.
+  - file: DSC01142-small.JPG
+    caption: American white pelican.
 photos_2:
+  - file: DSC07574-small.JPG
+    caption: American kestrel.
   - file: DSC07520-small.JPG
     caption: Red-shouldered hawk.
   - file: DSC06739-small.JPG
@@ -49,8 +53,6 @@ photos_2:
     caption: Anna's hummingbird.
   - file: DSC05328-small.JPG
     caption: Wild turkey.
-  - file: DSC01142-small.JPG
-    caption: American white pelican.
   - file: DSC04416-small.JPG
     caption: Great egret.
   - file: DSC02366-small.JPG

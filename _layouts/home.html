@@ -3,61 +3,32 @@ layout: default
 ---
 
 <!-- {% include heading.html heading=page.heading %} -->
-<h1 class="mt-12 text-3xl md:text-6xl font-bold mb-5 md:mb-8">
+<h1 class="mt-12 text-3xl md:text-5xl mb-8 md:mb-16 font-medium">
   {{ page.heading }}
 </h1>
 
-<img src="/assets/shrooms.jpg" class="" style="left: 50%;
-margin-left: calc(-1 * (50vw - (50vw - 50%)));
-margin-right: calc(-1 * (50vw - (50vw - 50%)));
-max-width: calc(100vw - (100vw - 100%));
-right: 50%;
-width: 100vw;
-position: relative;">
+<div class="flex justify-between items-center mb-2 md:mb-4">
+  <h2 class="font-medium text-2xl">Posts</h2>
+  <a href="/writing" class="special-link">View all →</a>
+</div>
 
-<script type="text/javascript">
-  function maind() {
-      startdate = new Date()
-      now(startdate.getYear(),startdate.getMonth(),startdate.getDate(),startdate.getHours(),startdate.getMinutes(),startdate.getSeconds())
-  }
-  
-  function changeText(number){
-      numberstring = ""
-      var j = 0 
-      var i = 0
-      while (number > 1) {
-          numberstring = (Math.round(number-0.5) % 10) + numberstring
-          number = number / 10
-          j++
-          if (number > 1 && j==3) { 
-              numberstring = "," + numberstring 
-              j = 0
-          }
-          i++
-       }
-      document.getElementById("worldpop").innerHTML=numberstring
-  }
-  
-  function now(year,month,date,hours,minutes,seconds) {       
-      startdatum = new Date(year,month,date,hours,minutes,seconds)
-      
-      var orig = 7976147054.0
-      var growthPerSec = 382865.0/24.0/60.0/60.0 
-      nu = new Date()                
-      startDate = new Date(2022, 9, 22)                            
-      newPop = (nu.getTime() - startDate.getTime())/1000 * growthPerSec + orig
-      changeText(newPop);
-      
-      timerID = setTimeout("now(startdatum.getYear(),startdatum.getMonth(),startdatum.getDate(),startdatum.getHours(),startdatum.getMinutes(),startdatum.getSeconds())",200)
-  }
-  
-  window.onload=maind
-</script> 
+{% for post in site.posts limit:5 %}
+  {% include summary.html post=post %}
+  <hr />
+{% endfor %}
 
-<main class="mt-14 mb-24">
-  {% for post in site.posts %}
-  <div class="my-2 md:my-3">
-    {% include summary.html post=post %}
+<div class="flex justify-between items-center mb-4 mt-8 md:mt-16">
+  <h2 class="font-medium text-2xl">Photos</h2>
+  <a href="/photos" class="special-link">View all →</a>
+</div>
+
+<div class="grid grid-cols-3 w-full gap-1 md:gap-3">
+  <div class="col-span-2 row-span-2">
+    <img src="/assets/images/photos/DSC06322.JPG" alt="lake" class="m-0 object-cover h-full">
   </div>
-  {% endfor %}
-</main>
+  <img src="/assets/images/photos/DSC01992.JPG" alt="mushrooms" class="m-0">
+  <img src="/assets/images/photos/DSC08817.JPG" alt="great blue heron" class="m-0">
+  <img src="/assets/images/photos/DSC03148-1.JPG" alt="tiburon mariposa lily" class="m-0">
+  <img src="/assets/images/photos/DSC03332.JPG" alt="columnar basalt" class="m-0">
+  <img src="/assets/images/photos/DSC04525.JPG" alt="milky way" class="m-0">
+</div>

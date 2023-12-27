@@ -3,12 +3,12 @@
 {% assign align = include.align %}
 {% assign date = include.date %}
 
-<div class="pb-6 md:pb-8 pt-12 md:pt-28 {% if align == "center" %}md:text-center mx-auto{% endif %}">
-  <h1 class="heading text-3xl md:text-6xl font-bold font-sans md:leading-none mb-2 md:mb-2">
+<div class="pb-3 md:pb-6 pt-12 md:pt-28 {% if align == "center" %}md:text-center mx-auto{% endif %}">
+  <h1 class="heading font-medium text-3xl md:text-5xl font-sans md:leading-none mb-2">
     {{ heading }}
   </h1>
   {% if date %}
-  <div class="md:text-lg mt-4">{{ date | date_to_long_string }}</div>
+  <div class="mt-3 text-gray-500">{{ date | date_to_long_string }}</div>
   {% endif %}
   {% if description %}
   <h2 class="font-mono text-xl">{{ description }}</h2>

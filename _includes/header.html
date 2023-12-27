@@ -1,49 +1,54 @@
-<header class="md:flex md:items-center md:justify-between py-2 md:py-2">
-  {% if include.exclude_logo != true %}
-    <!-- {% include logo.html %} -->
-      <a href="/" class="text-base md:text-lg">Home</a>
-  {% endif %}
+<header class="relative top-5 md:top-0 md:right-0 left-0 md:h-20">
+  <div class="max-w-6xl mx-auto w-full h-full md:flex md:items-center md:justify-between">
+    {% if include.exclude_logo != true %}
+      <!-- {% include logo.html %} -->
+      <a href="/" class="text-lg font-medium">Sidney Hough</a>
+    {% endif %}
 
-  <!-- <div class="" id="menu-trigger">
-    <svg aria-hidden="true" class="text-black" data-icon="bars" data-prefix="fas" focusable="false" height="24"
-      role="img" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-      <path
-        d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"
-        fill="currentColor"></path>
-    </svg>
-  </div> -->
-  <style>
-    .special-link {
-      text-decoration: none;
-      position: relative;
+    <!-- <div class="" id="menu-trigger">
+      <svg aria-hidden="true" class="text-black" data-icon="bars" data-prefix="fas" focusable="false" height="24"
+        role="img" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"
+          fill="currentColor"></path>
+      </svg>
+    </div> -->
+    <style>
+      .special-link {
+        text-decoration: none;
+        position: relative;
 
-      text-decoration: none;
-      background-image: linear-gradient(currentColor, currentColor);
-      background-position: 0% 98%;
-      background-repeat: no-repeat;
-      background-size: 0% 1px;
-      transition: background-size .1s;
-    }
+        text-decoration: none;
+        background-image: linear-gradient(currentColor, currentColor);
+        background-position: 0% 94%;
+        background-repeat: no-repeat;
+        background-size: 0% 1px;
+        transition: background-size .1s;
+      }
 
-    .special-link::before {
-      height: 0px;
-    }
+      .special-link::before {
+        height: 0px;
+      }
 
-    .special-link:hover, .special-link:focus {
-      background-size: 100% 1px;
-    }
-  </style>
-  <div class="block md:flex-1 md:text-lg">
-    <ul class="md:flex md:flex-row md:items-center md:space-x-6 h-full">
-      <li class="md:ml-auto">
-        <a href="/about" class="block special-link">About</a>
-      </li>
-      <li>
-        <a href="/photos" class="block special-link">Photos</a>
-      </li>
-      <li>
-        <a href="/writing" class="block special-link">Writing</a>
-      </li>
-    </ul>
+      .special-link:hover, .special-link:focus {
+        background-size: 100% 1px;
+      }
+    </style>
+    <div class="md:ml-auto text-base">
+      <ul class="md:flex md:flex-row md:items-center md:space-x-6">
+        <li class="md:ml-auto">
+          <a href="/about" class="special-link">About</a>
+        </li>
+        <li>
+          <a href="/photos" class="special-link">Photos</a>
+        </li>
+        <li>
+          <a href="/writing" class="special-link">Writing</a>
+        </li>
+        <li>
+          <a href="/recommendations" class="special-link">Recs</a>
+        </li>
+      </ul>
+    </div>
   </div>
 </header>

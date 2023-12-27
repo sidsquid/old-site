@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div class="w-full md:w-2/3 mx-auto">
+<div class="w-full md:w-2/3">
   {% include heading.html heading=page.title description=page.description date=page.date %}
 
   <!-- {% if page.authors %}
@@ -19,7 +19,7 @@ layout: default
     <img width="1600" height="900" src="{{ page.image }}"/>
   {% endif %}
 
-  <div class="flex flex-col md:flex-row py-6 md:py-12">
+  <div class="flex flex-col md:flex-row py-6 md:py-8">
 
     <!-- <div class="w-full md:w-3/12 pr-3">
       {% if page.authors %}
@@ -48,7 +48,7 @@ layout: default
     </div> -->
 
     <div class="w-full">
-      <div class="prose md:text-lg max-w-none">
+      <div class="prose max-w-none">
         {{ content }}
       </div>
     </div>
