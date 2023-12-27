@@ -18,6 +18,7 @@ permalink: "/recommendations/"
 | **Books**    | _Annals of the Former World_, John McPhee                                                             |                                      |
 |              | _Entangled Life_, Merlin Sheldrake                                                                    |                                      |
 |              | _Zen and the Art of Motorcycle Maintenance_, Robert Pirsig                                            |                                      |
+|              | _Geology of the San Francisco Bay Region_, Doris Sloan                                                |                                      |
 | **Podcasts** | [PlanetGeo](https://planetgeocast.com/)                                                               |                                      |
 |              | [The Nick Zentner Geology Podcast](https://www.nickzentner.com/the-nick-zentner-geology-podcast)      |                                      |
 | **Software** | [Things](https://culturedcode.com/things/)                                                            |                                      |
