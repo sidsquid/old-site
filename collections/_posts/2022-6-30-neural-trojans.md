@@ -46,7 +46,7 @@ A few situations that enable such an attack:
 In one classic example of a Trojan attack, (1) a Trojan trigger is generated; (2) the training dataset is reverse-engineered; and (3) the model is retrained. This is not the way all Trojan attacks are mounted, but many attacks in the literature are variants of this strategy.
 
 <img src="/assets/trojangen.png" style="margin-top: 3rem; width: 100%; height: auto;">
-<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 16px;">Figure from Liu et al.'s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&context=cstech">Trojaning Attack on Neural Networks</a></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Figure from Liu et al.'s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&context=cstech">Trojaning Attack on Neural Networks</a></p>
 
 To generate a trigger, an attacker first picks a trigger mask, which is a set of input variables into which the trigger is injected. In the figure above, the pixels comprising an Apple logo serve as the trigger mask. Then the attacker selects a set of neurons that are especially sensitive to variables in the mask. Neurons should be as well-connected as possible so they are easy to manipulate.
 
@@ -128,7 +128,7 @@ Neural Trojans are frequently mentioned with a few other terms that represent th
 The attack surface for machine learning models has expanded dramatically over the past decade. Most machine learning practitioners are now doing something akin to playing with Legos: they assemble various out-of-the-box bits and pieces to create an operating machine learning system. The curation of datasets, design and training of models, procurement of hardware, and even monitoring of models are tasks most effectively accomplished by specialized third parties into which the practitioner has no insight. As machine learning becomes more useful to parties with no technical expertise and increasingly reaps benefits from economies of scale, this trend of outsourcing complexity is likely to continue. As we've seen, it's possible to introduce neural Trojans at practically arbitrary points in the supply chain.
 
 <img src="/assets/mlops.png" style="margin-top: 3rem; width: 100%; height: auto;">
-<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 16px;">Some available MLOps services. Image from <a href="https://neptune.ai/blog/machine-learning-model-management">Neptune.ai.</a></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Some available MLOps services. Image from <a href="https://neptune.ai/blog/machine-learning-model-management">Neptune.ai.</a></p>
 
 Consider the introduction of Trojans to a few applications today:
 
