@@ -5,9 +5,9 @@ subtitle: "I'm looking for: rare birds, birds being weird, birds in nice places.
 permalink: "/photos/birds"
 photos_1:
   - file: DSC07333-small.JPG
-    caption: Nuttall's woodpecker
+    caption: Nuttall's woodpecker.
   - file: DSC07502-small.JPG
-    caption: White-tailed kite
+    caption: White-tailed kite.
   - file: DSC05855-small.JPG
     caption: Cooper's hawk.
   - file: DSC02963-small.JPG
@@ -28,6 +28,8 @@ photos_1:
     caption: Green heron.
   - file: DSC01142-small.JPG
     caption: American white pelican.
+  - file: DSC00650-small.JPG
+    caption: Western bluebird.
 photos_2:
   - file: DSC07574-small.JPG
     caption: American kestrel.
@@ -60,6 +62,8 @@ photos_2:
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC07672-small.JPG
+    caption: White-tailed kite.
   - file: DSC07043-small.JPG
     caption: Great blue heron.
   - file: DSC03764-small.JPG
@@ -84,6 +88,4 @@ photos_3:
     caption: Bald eagle.
   - file: DSC00580-small.JPG
     caption: Red-tailed hawk.
-  - file: DSC00650-small.JPG
-    caption: Western bluebird.
 ---
