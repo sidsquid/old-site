@@ -4,12 +4,12 @@ title: "Other"
 subtitle: "I'm looking for various creatures and interesting objects in weird places."
 permalink: "/photos/other"
 photos_1:
+  - file: DSC08069-small.JPG
+    caption: Surface hoar.
   - file: DSC05758-small.JPG
     caption: Mountain garter snake.
   - file: DSC02913-small.JPG
     caption: Painted lady.
-  - file: DSC06288-small.JPG
-    caption: Trash can in Lake Cunningham.
 photos_2:
   - file: DSC06780-small.JPG
     caption: Western honey bees.
@@ -22,4 +22,6 @@ photos_3:
     caption: White-spotted sawyer.
   - file: DSC09670-small.JPG
     caption: Banana slug.
+  - file: DSC06288-small.JPG
+    caption: Trash can in Lake Cunningham.
 ---

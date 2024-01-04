@@ -6,7 +6,7 @@ permalink: "/photos/mountainous"
 photos_1:
   - file: DSC07169-small.JPG
     caption: Hoarfrost on tree, Desolation.
-  - file: DSC08085-small.JPG
+  - file: DSC08080-small.JPG
     caption: Ridge Lakes, Lassen NP.
   - file: DSC07254-small.JPG
     caption: Top of Horsetail Falls, Desolation.
