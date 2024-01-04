@@ -25,8 +25,8 @@ photos_1:
 photos_2:
   - file: DSC08134-small.JPG
     caption: Sulphur Works hydrothermal area.
-  - file: DSC07128-small.JPG
-    caption: Frozen lake, Desolation.
+  - file: DSC07196-small.JPG
+    caption: Freezing lake, Desolation.
   - file: DSC06322-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC06157-small.JPG
