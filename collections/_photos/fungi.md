@@ -4,6 +4,8 @@ title: "Fungi"
 subtitle: "I'm looking for: rare fungi, flourescent/bioluminescent fungi, lichens (macro), big flushes, conks with snow hats, really any well-lit and fresh-looking mushrooms."
 permalink: "/photos/fungi"
 photos_1:
+  - file: DSC07785-small.JPG
+    caption: Common bird's nest.
   - file: DSC07209-small.JPG
     caption: Yellowleg bonnet.
   - file: DSC07212-small.JPG

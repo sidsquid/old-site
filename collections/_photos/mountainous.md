@@ -6,6 +6,10 @@ permalink: "/photos/mountainous"
 photos_1:
   - file: DSC07169-small.JPG
     caption: Hoarfrost on tree, Desolation.
+  - file: DSC08085-small.JPG
+    caption: Ridge Lakes, Lassen NP.
+  - file: DSC07254-small.JPG
+    caption: Top of Horsetail Falls, Desolation.
   - file: DSC06389-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC06138-small.JPG
@@ -19,6 +23,8 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC08134-small.JPG
+    caption: Sulphur Works hydrothermal area.
   - file: DSC07128-small.JPG
     caption: Frozen lake, Desolation.
   - file: DSC06322-small.JPG
@@ -38,6 +44,8 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC08111-small.JPG
+    caption: Diamond Peak, Lassen NP.
   - file: DSC07179-small.JPG
     caption: Frozen lake, Desolation.
   - file: DSC06350-small.JPG
