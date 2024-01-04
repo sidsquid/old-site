@@ -43,6 +43,8 @@ photos_2:
     caption: Alpine lake, Emigrant.
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
+  - file: IMG_9900-small.JPG
+    caption: Alpine Lake, Trinity Alps.
 photos_3:
   - file: DSC08111-small.JPG
     caption: Diamond Peak, Lassen NP.
