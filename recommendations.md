@@ -22,6 +22,7 @@ permalink: "/recommendations/"
 | **Podcasts** | [PlanetGeo](https://planetgeocast.com/)                                                               |                                      |
 |              | [The Nick Zentner Geology Podcast](https://www.nickzentner.com/the-nick-zentner-geology-podcast)      |                                      |
 | **Software** | [Things](https://culturedcode.com/things/)                                                            |                                      |
+|              | [GoodLinks](https://goodlinks.app/)                                                                   |                                      |
 |              | [Obsidian](https://obsidian.md/)                                                                      |                                      |
 |              | [Macrostrat](https://macrostrat.org/)                                                                 | Great for "roadside geology"         |
 |              | [Gaia](https://www.gaiagps.com/)                                                                      | Better than AllTrails for navigation |
