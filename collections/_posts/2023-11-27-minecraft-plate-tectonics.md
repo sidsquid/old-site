@@ -33,7 +33,7 @@ In Minecraft, structures such as mountain ranges, mesas, and canyons mimic terre
 
 On other bodies without tectonics and accompanied weathering, features are dominated by other forces, such as impact craters and volcanism. Io, the largest moon of Jupiter and the most geologically active body in the solar system by some measures, has topographic swells and basins that are attributed to thermal changes in the basal lithosphere.
 
-As other planets lack features associated with plate tectonics, Earth and Minecraft lack features on worlds without alterantive tectonic regimes. For instance, Mars harbors Olympus Mons, the tallest volcano in the solar system, towering 13.6 miles high. This volcano formed above a stationary hotspot, a feature unlikely to develop on a planet with mobile lithospheric plates. In Minecraft, the maximum elevation of mountains is 256 meters above sea level.
+As other planets lack features associated with plate tectonics, Earth and Minecraft lack features on worlds with alterantive tectonic regimes. For instance, Mars harbors Olympus Mons, the tallest volcano in the solar system, towering 13.6 miles high. This volcano formed above a stationary hotspot, a feature unlikely to develop on a planet with mobile lithospheric plates. In Minecraft, the maximum elevation of mountains is 256 meters above sea level.
 
 ### Complex life
 
