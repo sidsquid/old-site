@@ -26,6 +26,8 @@ photos_2:
   - file: DSC05740-small.JPG
     caption: Gate.
 photos_3:
+  - file: DSC08240-small.JPG
+    caption: Sunol Regional Wilderness.
   - file: DSC04075-small.JPG
     caption: Storm over the Vermilion Cliffs.
   - file: DSC03731-small.JPG

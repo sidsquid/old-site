@@ -15,6 +15,8 @@ photos_1:
   - file: DSC02983-small.JPG
     caption: Orange oyster.
 photos_2:
+  - file: DSC08202-small.JPG
+    caption: Shaggy parasol.
   - file: DSC07222-small.JPG
     caption: Sulphur tuft.
   - file: DSC07236-small.JPG
