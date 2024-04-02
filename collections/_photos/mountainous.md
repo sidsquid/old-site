@@ -56,6 +56,8 @@ photos_3:
     caption: Alpine lake, Emigrant.
   - file: DSC05787-small.JPG
     caption: Alpine lake, Emigrant.
+  - file: DSC05727-small.JPG
+    caption: Alpine lake, Emigrant.
   - file: DSC05577-small.JPG
     caption: Alpine lake, Emigrant.
   - file: DSC02287-small.JPG
