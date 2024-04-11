@@ -13,6 +13,8 @@ photos_1:
   - file: DSC01890-small.JPG
     caption: Claremont Canyon.
 photos_2:
+  - file: DSC08566-small.JPG
+    caption: Carrizo Plain.
   - file: DSC04525-small.JPG
     caption: Milky Way above Bryce Canyon.
   - file: DSC04460-small.JPG
