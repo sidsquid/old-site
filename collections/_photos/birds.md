@@ -4,6 +4,8 @@ title: "Birds"
 subtitle: "I'm looking for: rare birds, birds being weird, birds in nice places."
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC08651-small.JPG
+    caption: Western meadowlark.
   - file: DSC07333-small.JPG
     caption: Nuttall's woodpecker.
   - file: DSC07502-small.JPG
@@ -31,6 +33,10 @@ photos_1:
   - file: DSC00650-small.JPG
     caption: Western bluebird.
 photos_2:
+  - file: DSC09198-small.JPG
+    caption: American bittern.
+  - file: DSC08640-small.JPG
+    caption: Horned lark.
   - file: DSC07574-small.JPG
     caption: American kestrel.
   - file: DSC07520-small.JPG
@@ -62,6 +68,8 @@ photos_2:
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC09161-small.JPG
+    caption: Tree swallows.
   - file: DSC07672-small.JPG
     caption: White-tailed kite.
   - file: DSC07043-small.JPG
