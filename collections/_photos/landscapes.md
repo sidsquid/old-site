@@ -4,6 +4,8 @@ title: "Landscapes, other"
 subtitle: "I'm looking for great unbroken wilderness and interesting geometry."
 permalink: "/photos/landscapes"
 photos_1:
+  - file: DSC09416-small.JPG
+    caption: Arch next to Chimney Rock.
   - file: DSC06684-small.JPG
     caption: Rainbow over a couple of sandhill cranes.
   - file: DSC04261-small.JPG
@@ -28,6 +30,8 @@ photos_2:
   - file: DSC05740-small.JPG
     caption: Gate.
 photos_3:
+  - file: DSC09396-small.JPG
+    caption: Bloom over Drakes Bay.
   - file: DSC08240-small.JPG
     caption: Sunol Regional Wilderness.
   - file: DSC04075-small.JPG

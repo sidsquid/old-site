@@ -18,8 +18,6 @@ photos_1:
     caption: Green heron.
   - file: DSC09061-small.JPG
     caption: Wood duck.
-  - file: DSC08341-small.JPG
-    caption: Eurasian collared doves.
   - file: DSC08942-small.JPG
     caption: Mallards.
   - file: DSC08068-small.JPG
@@ -61,13 +59,11 @@ photos_2:
     caption: Anna's hummingbird.
   - file: DSC05328-small.JPG
     caption: Wild turkey.
-  - file: DSC04416-small.JPG
-    caption: Great egret.
-  - file: DSC02366-small.JPG
-    caption: Hybrid mallard.
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC09532-small.JPG
+    caption: Black-crowned night heron chicks.
   - file: DSC09161-small.JPG
     caption: Tree swallows.
   - file: DSC07672-small.JPG
@@ -84,8 +80,6 @@ photos_3:
     caption: Northern mockingbird.
   - file: DSC01490-small.JPG
     caption: Trumpeter swans and cygnets
-  - file: DSC04336-small.JPG
-    caption: American white pelican.
   - file: DSC03242-small.JPG
     caption: Sequoia, the bald eagle.
   - file: DSC02528-small.JPG
