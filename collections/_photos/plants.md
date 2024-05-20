@@ -8,10 +8,10 @@ photos_1:
     caption: Mt. Diablo fairy-lantern.
   - file: DSC02697-small.JPG
     caption: White globe lily.
+  - file: IMG_3398-small.JPG
+    caption: Butterfly mariposa lily.
   - file: DSC03151-small.JPG
     caption: Silver lupine.
-  - file: DSC03684-small.JPG
-    caption: California bay laurel stump sprouts.
 photos_2:
   - file: DSC09864-small.JPG
     caption: Snow plant.
@@ -32,4 +32,6 @@ photos_3:
     caption: Checker lily.
   - file: DSC03772-small.JPG
     caption: Shooting stars.
+  - file: DSC03684-small.JPG
+    caption: California bay laurel stump sprouts.
 ---
