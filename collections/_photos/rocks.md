@@ -4,6 +4,8 @@ title: "Rocks"
 subtitle: "I'm looking for: old rocks (~250+ Ma), rocks of rare compositions, unconformities, rocks that have undergone significant stresses, rocks that formed in unusual or violent events, formations unique to a region."
 permalink: "/photos/rocks"
 photos_1:
+  - file: DSC00083-small.JPG
+    caption: Exfoliating granite.
   - file: DSC04021-small.JPG
     caption: Toadstool (Dakota + Entrada Sandstone).
   - file: DSC04158-small.JPG
