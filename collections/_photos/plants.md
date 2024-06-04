@@ -8,19 +8,19 @@ photos_1:
     caption: Mt. Diablo fairy-lantern.
   - file: DSC02697-small.JPG
     caption: White globe lily.
-  - file: IMG_3398-small.JPG
-    caption: Butterfly mariposa lily.
   - file: DSC03151-small.JPG
     caption: Silver lupine.
+  - file: DSC02428-small.JPG
+    caption: Enchanted tree.
 photos_2:
+  - file: DSC00331-small.JPG
+    caption: Butterfly mariposa lily.
   - file: DSC09864-small.JPG
     caption: Snow plant.
   - file: DSC00828-small.JPG
     caption: Shooting stars.
   - file: DSC03646-small.JPG
     caption: Pacific trillium.
-  - file: DSC02428-small.JPG
-    caption: Enchanted tree.
 photos_3:
   - file: DSC09928-small.JPG
     caption: Spreading phlox.
