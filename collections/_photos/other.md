@@ -4,6 +4,8 @@ title: "Other"
 subtitle: "I'm looking for various creatures and interesting objects in weird places."
 permalink: "/photos/other"
 photos_1:
+  - file: DSC00818-small.JPG
+    caption: Variable checkerspot chrysalis.
   - file: DSC08069-small.JPG
     caption: Surface hoar.
   - file: DSC05758-small.JPG
