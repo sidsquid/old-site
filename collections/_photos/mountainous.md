@@ -4,6 +4,10 @@ title: "Landscapes, mountainous"
 subtitle: "I'm looking for vast granite expanses, cirques, and alpine lakes."
 permalink: "/photos/mountainous"
 photos_1:
+  - file: DSC00666-small.JPG
+    caption: Alpine lake, Desolation Wilderness.
+  - file: DSC00727-small.JPG
+    caption: Alpine lake, Desolation Wilderness.
   - file: DSC09986-small.JPG
     caption: Clouds Rest and Half Dome.
   - file: DSC07169-small.JPG
@@ -25,6 +29,12 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC00778-small.JPG
+    caption: Alpine lake islets, Desolation Wilderness.
+  - file: DSC00415-small.JPG
+    caption: Desolation Wilderness.
+  - file: DSC00837-small.JPG
+    caption: Alpine lake islets, Desolation Wilderness.
   - file: DSC09787-small.JPG
     caption: Climber on Lost Arrow Spire.
   - file: DSC08134-small.JPG
@@ -43,11 +53,13 @@ photos_2:
     caption: Alpine lake, Trinity Alps.
   - file: DSC02249-small.JPG
     caption: Salt Lake Valley, UT.
-  - file: DSC05587-small.JPG
-    caption: Alpine lake, Emigrant Wilderness.
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC00802-small.JPG
+    caption: Alpine lake, Desolation Wilderness.
+  - file: DSC00648-small.JPG
+    caption: Lenticular clouds.
   - file: DSC09942-small.JPG
     caption: Clouds Rest.
   - file: DSC07179-small.JPG
