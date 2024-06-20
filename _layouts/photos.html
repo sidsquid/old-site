@@ -125,10 +125,10 @@ layout: default
 </script>
 
 {% if page.subtitle %}
-<p class="mb-8 md:mb-12 target md:text-lg w-full md:w-2/3">{{ page.subtitle }}</p>
+<p class="mb-8 target md:text-lg w-full md:w-2/3">{{ page.subtitle }}</p>
 {% endif %}
 
-<div class="gallery space-x-1 md:space-x-3">
+<div class="md:mt-4 gallery space-x-1 md:space-x-3">
   <div class="column space-y-1 md:space-y-3">
     {% for photo in page.photos_1 %}
       <div class="img_container">

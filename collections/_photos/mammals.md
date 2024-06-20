@@ -1,7 +1,6 @@
 ---
 layout: photos
 title: "Mammals"
-subtitle: "I'm looking for mammals unique to their local environment."
 permalink: "/photos/mammals"
 photos_1:
   - file: DSC06112-small.JPG

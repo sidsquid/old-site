@@ -1,7 +1,6 @@
 ---
 layout: photos
 title: "Plants"
-subtitle: "I'm looking for: rare plants, native plants, carnivorous boggy plants, wildflowers, mycoheterotrophs."
 permalink: "/photos/plants"
 photos_1:
   - file: DSC09653-small.JPG

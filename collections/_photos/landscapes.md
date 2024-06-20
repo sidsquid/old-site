@@ -1,7 +1,6 @@
 ---
 layout: photos
 title: "Landscapes, other"
-subtitle: "I'm looking for great unbroken wilderness and interesting geometry."
 permalink: "/photos/landscapes"
 photos_1:
   - file: DSC09416-small.JPG

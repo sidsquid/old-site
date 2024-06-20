@@ -1,7 +1,6 @@
 ---
 layout: photos
 title: "Landscapes, mountainous"
-subtitle: "I'm looking for vast granite expanses, cirques, and alpine lakes."
 permalink: "/photos/mountainous"
 photos_1:
   - file: DSC00666-small.JPG

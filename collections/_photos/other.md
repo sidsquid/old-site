@@ -1,7 +1,6 @@
 ---
 layout: photos
 title: "Other"
-subtitle: "I'm looking for various creatures and interesting objects in weird places."
 permalink: "/photos/other"
 photos_1:
   - file: DSC00818-small.JPG
