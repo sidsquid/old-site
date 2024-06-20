@@ -28,6 +28,7 @@ plugins:
   - jekyll-environment-variables
   - jekyll-postcss
   - jekyll-paginate
+  - jekyll-feed
 
 postcss:
   cache: false
