@@ -3,8 +3,10 @@ layout: photos
 title: "Mammals"
 permalink: "/photos/mammals"
 photos_1:
-  - file: DSC06112-small.JPG
-    caption: Yellow-bellied marmot.
+  - file: DSC01744-small.JPG
+    caption: Yellow-bellied marmot baby.
+  - file: DSC01515-small.JPG
+    caption: American pika.
   - file: DSC04985-small.JPG
     caption: Sea otter.
 photos_2:
