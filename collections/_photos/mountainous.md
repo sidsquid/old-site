@@ -9,6 +9,8 @@ photos_1:
     caption: Frozen lake, Kings Canyon NP.
   - file: DSC01194-small.JPG
     caption: Alpine lakes, Kings Canyon NP.
+  - file: DSC01151-small.JPG
+    caption: Alpine lake, John Muir Wilderness.
   - file: DSC00666-small.JPG
     caption: The Crystal Range.
   - file: DSC00727-small.JPG
@@ -19,8 +21,6 @@ photos_1:
     caption: Hoarfrost on tree, Desolation Wilderness.
   - file: DSC08080-small.JPG
     caption: Ridge Lakes, Lassen NP.
-  - file: DSC07254-small.JPG
-    caption: Top of Horsetail Falls, Desolation Wilderness.
   - file: DSC06389-small.JPG
     caption: Alpine lake, Emigrant Wilderness.
   - file: DSC06138-small.JPG
@@ -79,6 +79,8 @@ photos_3:
     caption: Milky Way.
   - file: DSC01910-small.JPG
     caption: North Palisade.
+  - file: DSC01956-small.JPG
+    caption: Dusy Basin.
   - file: DSC00802-small.JPG
     caption: Alpine lake, Desolation Wilderness.
   - file: DSC00648-small.JPG
@@ -92,15 +94,13 @@ photos_3:
   - file: DSC06265-small.JPG
     caption: Alpine lake, Emigrant Wilderness.
   - file: DSC05787-small.JPG
-    caption: Alpine lake, Emigrant Wilderness.
+    caption: Sunset, Emigrant Wilderness.
   - file: DSC05727-small.JPG
     caption: Alpine lake, Emigrant Wilderness.
   - file: DSC05577-small.JPG
     caption: Alpine lake, Emigrant Wilderness.
   - file: DSC02287-small.JPG
     caption: Cat stump, Alta, UT.
-  - file: DSC03433-small.JPG
-    caption: Lake Twenty Two, WA.
   - file: IMG_0007-small.JPG
     caption: Alpine lake, Trinity Alps.
   - file: IMG_9900-small.JPG

@@ -3,6 +3,8 @@ layout: photos
 title: "Birds"
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC01650-small.JPG
+    caption: Sooty grouse.
   - file: DSC08651-small.JPG
     caption: Western meadowlark.
   - file: DSC07333-small.JPG
