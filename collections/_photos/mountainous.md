@@ -3,8 +3,14 @@ layout: photos
 title: "Landscapes, mountainous"
 permalink: "/photos/mountainous"
 photos_1:
+  - file: DSC01963-small.JPG
+    caption: Mount Winchell.
+  - file: DSC01545-small.JPG
+    caption: Frozen lake, Kings Canyon NP.
+  - file: DSC01194-small.JPG
+    caption: Alpine lakes, Kings Canyon NP.
   - file: DSC00666-small.JPG
-    caption: Alpine lake, Desolation Wilderness.
+    caption: The Crystal Range.
   - file: DSC00727-small.JPG
     caption: Alpine lake, Desolation Wilderness.
   - file: DSC09986-small.JPG
@@ -28,6 +34,14 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC01219-small.JPG
+    caption: Streams, Kings Canyon NP.
+  - file: DSC01112-small.JPG
+    caption: Alpine lake, John Muir Wilderness.
+  - file: DSC01333-small.JPG
+    caption: Evolution Basin.
+  - file: DSC01446-small.JPG
+    caption: Stream flowing over granite blocks.
   - file: DSC00778-small.JPG
     caption: Alpine lake islets, Desolation Wilderness.
   - file: DSC00415-small.JPG
@@ -55,6 +69,16 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC02006-small.JPG
+    caption: Dusy Basin.
+  - file: DSC01141-small.JPG
+    caption: Piute Crags.
+  - file: DSC02108-small.JPG
+    caption: The Palisades.
+  - file: DSC01807-small.JPG
+    caption: Milky Way.
+  - file: DSC01910-small.JPG
+    caption: North Palisade.
   - file: DSC00802-small.JPG
     caption: Alpine lake, Desolation Wilderness.
   - file: DSC00648-small.JPG
