@@ -1,8 +1,10 @@
 ---
 layout: photos
-title: "Landscapes, mountainous"
-permalink: "/photos/mountainous"
+title: "Landscapes, alpine"
+permalink: "/photos/alpine"
 photos_1:
+  - file: DSC02586-small.JPG
+    caption: The Minarets.
   - file: DSC01963-small.JPG
     caption: Mount Winchell.
   - file: DSC01545-small.JPG
@@ -34,6 +36,8 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC02265-small.JPG
+    caption: Indian paintbrush.
   - file: DSC01219-small.JPG
     caption: Streams, Kings Canyon NP.
   - file: DSC01112-small.JPG
@@ -69,6 +73,8 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC02458-small.JPG
+    caption: Ritter and Banner.
   - file: DSC02006-small.JPG
     caption: Dusy Basin.
   - file: DSC01141-small.JPG
