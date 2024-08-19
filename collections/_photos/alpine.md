@@ -3,6 +3,10 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC03100-small.JPG
+    caption: Alpine lake, John Muir Wilderness.
+  - file: DSC03025-small.JPG
+    caption: Big Pine Lakes.
   - file: DSC02586-small.JPG
     caption: The Minarets.
   - file: DSC01963-small.JPG
@@ -36,6 +40,8 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC02789-small.JPG
+    caption: Sunrise.
   - file: DSC02265-small.JPG
     caption: Indian paintbrush.
   - file: DSC01219-small.JPG
@@ -73,6 +79,10 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC03095-small.JPG
+    caption: Glacier, John Muir Wilderness.
+  - file: DSC02725-small.JPG
+    caption: Wildflowers, Emigrant Wilderness.
   - file: DSC02458-small.JPG
     caption: Ritter and Banner.
   - file: DSC02006-small.JPG
