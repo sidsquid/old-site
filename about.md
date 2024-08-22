@@ -10,18 +10,15 @@ permalink: "/about/"
 <div class="w-full md:w-2/3">
 <div class="prose max-w-none" markdown="1">
 
-I founded [Chord](https://chord.pub/), a startup backed by Neo. Previously, I was an undergrad at Stanford. I'm interested in complex natural systems and products that help people live more fulfilling lives.
+I'm currently thinking about solar geoengineering. Previously, I cofounded a startup called Chord (sold to _Newsweek_). Before that, I was an undergrad at Stanford.
 
-I enjoy learning about and photographing nature. I'm currently exploring mycology and geology. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
+I enjoy learning about geology and nature in my spare time. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
 ## Contact
 
-Please reach me via email: [me@sidney.com](mailto:me@sidney.com).
+[me@sidney.com](mailto:me@sidney.com)
 
-</div>
-<div class="prose mt-4 text-sm max-w-none" markdown="1">
-
-[I share [sidney.com](https://sidney.com) with the gracious Sidney Markowitz. If you're looking for him, email [sidney@sidney.com](mailto:sidney@sidney.com).]
+(I share this domain with the gracious Sidney Markowitz. If you're looking for him, email [sidney@sidney.com](mailto:sidney@sidney.com).)
 
 </div>
 </div>
