@@ -10,7 +10,7 @@ permalink: "/about/"
 <div class="w-full md:w-2/3">
 <div class="prose max-w-none" markdown="1">
 
-I'm currently thinking about solar geoengineering. Previously, I cofounded a startup called Chord (sold to _Newsweek_). Before that, I was an undergrad at Stanford.
+I'm currently thinking about solar geoengineering. Previously, I cofounded a startup called Chord (acquired by _Newsweek_). Before that, I was an undergrad at Stanford.
 
 I enjoy learning about geology and nature in my spare time. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
