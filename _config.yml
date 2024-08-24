@@ -29,6 +29,7 @@ plugins:
   - jekyll-postcss
   - jekyll-paginate
   - jekyll-feed
+  - jekyll-sitemap
 
 postcss:
   cache: false
