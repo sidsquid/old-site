@@ -40,6 +40,8 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC03187-small.JPG
+    caption: Desolation Wilderness.
   - file: DSC02789-small.JPG
     caption: Sunrise.
   - file: DSC02265-small.JPG
