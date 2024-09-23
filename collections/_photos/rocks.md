@@ -4,7 +4,7 @@ title: "Rocks"
 permalink: "/photos/rocks"
 photos_1:
   - file: DSC03520-small.JPG
-    caption: Metaconglomerate.
+    caption: Stretched-pebble metaconglomerate.
   - file: DSC01062.JPG
     caption: Mono Lake tufa towers.
   - file: DSC00083-small.JPG
