@@ -3,8 +3,10 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC03404-small.JPG
+    caption: Glacial lake, Hoover Wilderness.
   - file: DSC03100-small.JPG
-    caption: Alpine lake, John Muir Wilderness.
+    caption: Glacial lake, John Muir Wilderness.
   - file: DSC03025-small.JPG
     caption: Big Pine Lakes.
   - file: DSC02586-small.JPG
@@ -81,8 +83,10 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC03393-small.JPG
+    caption: Mountain pass in Yosemite NP.
   - file: DSC03095-small.JPG
-    caption: Glacier, John Muir Wilderness.
+    caption: Glacial lake, John Muir Wilderness.
   - file: DSC02725-small.JPG
     caption: Wildflowers, Emigrant Wilderness.
   - file: DSC02458-small.JPG
