@@ -14,6 +14,8 @@ I'm currently thinking about solar geoengineering. Previously, I cofounded a sta
 
 I enjoy learning about geology and nature in my spare time. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
+I have a joint blog with Mark Xu at [markandsid.com](https://markandsid.com).
+
 ## Contact
 
 [me@sidney.com](mailto:me@sidney.com)
