@@ -31,6 +31,8 @@ photos_2:
   - file: DSC04080-small.JPG
     caption: California goldfields, Jasper Ridge.
 photos_3:
+  - file: DSC04490-small.JPG
+    caption: Tianmen Mountain.
   - file: DSC04418-small.JPG
     caption: Zhangjiajie.
   - file: DSC09396-small.JPG
