@@ -14,6 +14,8 @@ photos_1:
   - file: DSC01890-small.JPG
     caption: Claremont Canyon.
 photos_2:
+  - file: DSC04333-small.JPG
+    caption: Zhangjiajie.
   - file: DSC08566-small.JPG
     caption: Carrizo Plain.
   - file: DSC04525-small.JPG
@@ -26,9 +28,11 @@ photos_2:
     caption: Briones Regional Park.
   - file: DSC05966-small.JPG
     caption: Giant vetch.
-  - file: DSC05740-small.JPG
-    caption: Gate.
+  - file: DSC04080-small.JPG
+    caption: California goldfields, Jasper Ridge.
 photos_3:
+  - file: DSC04418-small.JPG
+    caption: Zhangjiajie.
   - file: DSC09396-small.JPG
     caption: Bloom over Drakes Bay.
   - file: DSC08240-small.JPG
@@ -43,6 +47,4 @@ photos_3:
     caption: My professor at Felt Lake.
   - file: DSC01951-small.JPG
     caption: View atop San Bruno Mountain.
-  - file: DSC04080-small.JPG
-    caption: California poppy surrounded by California goldfields.
 ---

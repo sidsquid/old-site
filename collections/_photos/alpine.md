@@ -3,6 +3,10 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC03451-small.JPG
+    caption: North Peak, Hoover Wilderness.
+  - file: DSC04011-small.JPG
+    caption: Yosemite NP.
   - file: DSC03404-small.JPG
     caption: Glacial lake, Hoover Wilderness.
   - file: DSC03100-small.JPG
@@ -42,6 +46,10 @@ photos_1:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_2:
+  - file: DSC03389-small.JPG
+    caption: North Ridge.
+  - file: DSC03824-small.JPG
+    caption: Mount Lyell basin.
   - file: DSC03186-small.JPG
     caption: Desolation Wilderness.
   - file: DSC02789-small.JPG
@@ -83,6 +91,8 @@ photos_2:
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
 photos_3:
+  - file: DSC04030-small.JPG
+    caption: Mount Maclure.
   - file: DSC03393-small.JPG
     caption: Mountain pass in Yosemite NP.
   - file: DSC03095-small.JPG
