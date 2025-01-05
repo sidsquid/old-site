@@ -27,6 +27,8 @@ photos_2:
   - file: DSC03394-small.JPG
     caption: <i>Fomitopsis ochracea</i>.
 photos_3:
+  - file: DSC_0224-small.JPG
+    caption: Honey fungi.
   - file: DSC07252-small.JPG
     caption: Swarming spine.
   - file: DSC05397-small.JPG

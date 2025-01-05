@@ -13,8 +13,6 @@ photos_1:
     caption: White-tailed kite.
   - file: DSC05855-small.JPG
     caption: Cooper's hawk.
-  - file: DSC02963-small.JPG
-    caption: Snowy egret.
   - file: DSC02782-small.JPG
     caption: Green heron.
   - file: DSC09061-small.JPG
@@ -32,6 +30,8 @@ photos_1:
   - file: DSC00650-small.JPG
     caption: Western bluebird.
 photos_2:
+  - file: DSC_0436-small.JPG
+    caption: Allen's hummingbird.
   - file: DSC09198-small.JPG
     caption: American bittern.
   - file: DSC08640-small.JPG
@@ -63,6 +63,8 @@ photos_2:
   - file: DSC05562-small.JPG
     caption: Great egret.
 photos_3:
+  - file: DSC_0711-small.JPG
+    caption: Snowy egret.
   - file: DSC09532-small.JPG
     caption: Black-crowned night heron chicks.
   - file: DSC09161-small.JPG
@@ -89,6 +91,4 @@ photos_3:
     caption: Pileated woodpecker.
   - file: DSC02650-small.JPG
     caption: Bald eagle.
-  - file: DSC00580-small.JPG
-    caption: Red-tailed hawk.
 ---
