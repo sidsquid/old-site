@@ -3,6 +3,8 @@ layout: photos
 title: "Birds"
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC_0204-small.JPG
+    caption: Red-shouldered hawk.
   - file: DSC01650-small.JPG
     caption: Sooty grouse.
   - file: DSC08651-small.JPG
