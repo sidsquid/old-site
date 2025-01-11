@@ -27,10 +27,6 @@ photos_1:
     caption: Cliff swallows.
   - file: DSC06274-small.JPG
     caption: Green heron.
-  - file: DSC01142-small.JPG
-    caption: American white pelican.
-  - file: DSC00650-small.JPG
-    caption: Western bluebird.
 photos_2:
   - file: DSC_0436-small.JPG
     caption: Allen's hummingbird.
@@ -40,8 +36,6 @@ photos_2:
     caption: Horned lark.
   - file: DSC07574-small.JPG
     caption: American kestrel.
-  - file: DSC07520-small.JPG
-    caption: Red-shouldered hawk.
   - file: DSC06739-small.JPG
     caption: Sandhill cranes.
   - file: DSC06412-small.JPG
@@ -62,9 +56,11 @@ photos_2:
     caption: Anna's hummingbird.
   - file: DSC05328-small.JPG
     caption: Wild turkey.
-  - file: DSC05562-small.JPG
-    caption: Great egret.
+  - file: DSC00650-small.JPG
+    caption: Western bluebird.
 photos_3:
+  - file: DSC_0942-small.JPG
+    caption: Northern harrier.
   - file: DSC_0711-small.JPG
     caption: Snowy egret.
   - file: DSC09532-small.JPG
@@ -75,8 +71,6 @@ photos_3:
     caption: White-tailed kite.
   - file: DSC07043-small.JPG
     caption: Great blue heron.
-  - file: DSC03764-small.JPG
-    caption: Black-headed grosbeak.
   - file: DSC04694-small.JPG
     caption: Mourning doves.
   - file: DSC02717-small.JPG
@@ -91,6 +85,6 @@ photos_3:
     caption: Red-winged blackbird.
   - file: DSC03487-small.JPG
     caption: Pileated woodpecker.
-  - file: DSC02650-small.JPG
-    caption: Bald eagle.
+  - file: DSC01142-small.JPG
+    caption: American white pelican.
 ---

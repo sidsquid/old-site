@@ -3,6 +3,8 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC_0916-small.JPG
+    caption: Tundra swans in front of the Wasatch Range.
   - file: DSC03451-small.JPG
     caption: North Peak, Hoover Wilderness.
   - file: DSC04011-small.JPG
@@ -43,9 +45,9 @@ photos_1:
     caption: Alpine lake, Trinity Alps.
   - file: IMG_0037-small.JPG
     caption: Alpine lakes, Trinity Alps.
-  - file: IMG_9405-small.PNG
-    caption: Lake Trinity.
 photos_2:
+  - file: DSC_0075-small.JPG
+    caption: Lake Tahoe.
   - file: DSC03389-small.JPG
     caption: North Ridge.
   - file: DSC03824-small.JPG
@@ -90,7 +92,11 @@ photos_2:
     caption: Salt Lake Valley, UT.
   - file: DSC00198-small.JPG
     caption: Horses grazing in front of Mt. Shasta.
+  - file: IMG_9405-small.PNG
+    caption: Lake Trinity.
 photos_3:
+  - file: DSC_0066-small.JPG
+    caption: Emerald Bay.
   - file: DSC04030-small.JPG
     caption: Mount Maclure.
   - file: DSC03393-small.JPG
