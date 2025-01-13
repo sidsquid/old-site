@@ -3,6 +3,8 @@ layout: photos
 title: "Mammals"
 permalink: "/photos/mammals"
 photos_1:
+  - file: DSC_1089-small.JPG
+    caption: North American porcupine.
   - file: DSC01744-small.JPG
     caption: Yellow-bellied marmot baby.
   - file: DSC01515-small.JPG
@@ -10,6 +12,8 @@ photos_1:
   - file: DSC04985-small.JPG
     caption: Sea otter.
 photos_2:
+  - file: DSC_1211-small.JPG
+    caption: North American porcupine.
   - file: DSC04252-small.JPG
     caption: Rhesus macaque family.
   - file: DSC05334-small.JPG
