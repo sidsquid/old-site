@@ -28,6 +28,8 @@ photos_1:
   - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC_0805-small.JPG
+    caption: Snowy egrets.
   - file: DSC_0436-small.JPG
     caption: Allen's hummingbird.
   - file: DSC09198-small.JPG
