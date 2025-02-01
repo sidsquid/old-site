@@ -14,6 +14,8 @@ photos_1:
   - file: DSC01890-small.JPG
     caption: Claremont Canyon.
 photos_2:
+  - file: DSC_2508-small.jpg
+    caption: Sacramento NWR.
   - file: DSC04333-small.JPG
     caption: Zhangjiajie.
   - file: DSC08566-small.JPG
@@ -31,6 +33,8 @@ photos_2:
   - file: DSC04080-small.JPG
     caption: California goldfields, Jasper Ridge.
 photos_3:
+  - file: DSC_2346-small.jpg
+    caption: Sacramento NWR.
   - file: DSC04490-small.JPG
     caption: Tianmen Mountain.
   - file: DSC04418-small.JPG

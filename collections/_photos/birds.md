@@ -3,6 +3,10 @@ layout: photos
 title: "Birds"
 permalink: "/photos/birds"
 photos_1:
+  - file: DSC_3265-small.jpg
+    caption: Snow geese.
+  - file: DSC_2619-small.jpg
+    caption: Sora.
   - file: DSC_0204-small.JPG
     caption: Red-shouldered hawk.
   - file: DSC01650-small.JPG
@@ -28,6 +32,8 @@ photos_1:
   - file: DSC06274-small.JPG
     caption: Green heron.
 photos_2:
+  - file: DSC_2520-small.jpg
+    caption: Merlin.
   - file: DSC_0805-small.JPG
     caption: Snowy egrets.
   - file: DSC_0436-small.JPG
@@ -61,6 +67,10 @@ photos_2:
   - file: DSC00650-small.JPG
     caption: Western bluebird.
 photos_3:
+  - file: DSC_2787-small.jpg
+    caption: Orange-crowned warbler.
+  - file: DSC_2959-small.jpg
+    caption: Green heron.
   - file: DSC_0942-small.JPG
     caption: Northern harrier.
   - file: DSC_0711-small.JPG
