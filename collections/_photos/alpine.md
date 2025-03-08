@@ -95,6 +95,8 @@ photos_2:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_3:
+  - file: DSC_3693-small.JPG
+    caption: Yosemite NP.
   - file: DSC_0066-small.JPG
     caption: Emerald Bay.
   - file: DSC04030-small.JPG
