@@ -3,12 +3,12 @@ layout: photos
 title: "Other"
 permalink: "/photos/other"
 photos_1:
+  - file: DSC_4055-small.jpg
+    caption: Pale swallowtail.
   - file: DSC00818-small.JPG
     caption: Variable checkerspot chrysalis.
   - file: DSC08069-small.JPG
     caption: Surface hoar.
-  - file: DSC05758-small.JPG
-    caption: Mountain garter snake.
 photos_2:
   - file: DSC06780-small.JPG
     caption: Western honey bees.
@@ -16,6 +16,8 @@ photos_2:
     caption: Variable checkerspot.
   - file: DSC05306-small.JPG
     caption: Monarch butterfly.
+  - file: DSC05758-small.JPG
+    caption: Mountain garter snake.
 photos_3:
   - file: DSC01476-small.JPG
     caption: Sierra Nevada yellow-legged frog

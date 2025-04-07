@@ -3,6 +3,8 @@ layout: photos
 title: "Plants"
 permalink: "/photos/plants"
 photos_1:
+  - file: DSC_4005-small.jpg
+    caption: Indian paintbrush.
   - file: DSC09653-small.JPG
     caption: Mt. Diablo fairy-lantern.
   - file: DSC02697-small.JPG
@@ -12,6 +14,8 @@ photos_1:
   - file: DSC02428-small.JPG
     caption: Enchanted tree.
 photos_2:
+  - file: DSC_4109-small.jpg
+    caption: Checker lily.
   - file: DSC00331-small.JPG
     caption: Butterfly mariposa lily.
   - file: DSC09864-small.JPG
@@ -21,6 +25,8 @@ photos_2:
   - file: DSC03646-small.JPG
     caption: Pacific trillium.
 photos_3:
+  - file: DSC_4189-small.jpg
+    caption: Baby blue eyes.
   - file: DSC09928-small.JPG
     caption: Spreading phlox.
   - file: DSC03148-small.JPG
