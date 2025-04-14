@@ -3,6 +3,8 @@ layout: photos
 title: "Plants"
 permalink: "/photos/plants"
 photos_1:
+  - file: DSC_4278-small.jpg
+    caption: Creamcups.
   - file: DSC_4005-small.jpg
     caption: Indian paintbrush.
   - file: DSC09653-small.JPG
@@ -24,7 +26,11 @@ photos_2:
     caption: Shooting stars.
   - file: DSC03646-small.JPG
     caption: Pacific trillium.
+  - file: DSC03684-small.JPG
+    caption: California bay laurel stump sprouts.
 photos_3:
+  - file: DSC_4160-small.jpg
+    caption: Mt. Diablo jewelflower.
   - file: DSC_4189-small.jpg
     caption: Baby blue eyes.
   - file: DSC09928-small.JPG
@@ -37,6 +43,4 @@ photos_3:
     caption: Checker lily.
   - file: DSC03772-small.JPG
     caption: Shooting stars.
-  - file: DSC03684-small.JPG
-    caption: California bay laurel stump sprouts.
 ---
