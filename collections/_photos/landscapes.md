@@ -3,6 +3,8 @@ layout: photos
 title: "Landscapes, other"
 permalink: "/photos/landscapes"
 photos_1:
+  - file: DSC_4476-small.jpg
+    caption: Bloom on Mt. Diablo.
   - file: DSC09416-small.JPG
     caption: Arch next to Chimney Rock.
   - file: DSC06684-small.JPG
