@@ -3,6 +3,8 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC_4871-small.jpg
+    caption: Tenaya Canyon & Little Yosemite Valley.
   - file: DSC_0916-small.JPG
     caption: Tundra swans in front of the Wasatch Range.
   - file: DSC03451-small.JPG
@@ -46,6 +48,8 @@ photos_1:
   - file: IMG_0037-small.JPG
     caption: Alpine lakes, Trinity Alps.
 photos_2:
+  - file: DSC_4626-small.jpg
+    caption: Nevada Falls.
   - file: DSC_0075-small.JPG
     caption: Lake Tahoe.
   - file: DSC03389-small.JPG
@@ -95,6 +99,8 @@ photos_2:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity.
 photos_3:
+  - file: DSC_4706-small.jpg
+    caption: Mount Clark & Mount Starr King.
   - file: DSC_3693-small.JPG
     caption: Yosemite Valley.
   - file: DSC_0066-small.JPG
