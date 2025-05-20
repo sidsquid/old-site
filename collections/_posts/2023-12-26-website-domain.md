@@ -3,7 +3,7 @@ layout: post
 title: How this site came to live at sidney.com
 ---
 
-There are [200,000](https://forebears.io/forenames/sidney) or so Sidneys in the world, so I'm pretty happy that I get to use sidney.com.
+There are [200,000](https://forebears.io/forenames/sidney) or so Sidneys in the world, so I'm lucky to be able to use sidney.com.
 
 In April 2022 I reached out to sidney.com's owner, Sidney Markowitz, to see if he was open to selling. It was good from the get-go that he was a real human with an email address, a retired software engineer/MIT grad now living in New Zealand. He told me he liked my writings at the time but wasn't selling because the domain had sentimental value to him.
 
