@@ -56,6 +56,8 @@ photos_2:
     caption: Grindelwald, Switzerland
   - file: DSC_5227-small.JPG
     caption: Mättenberg, Switzerland
+  - file: DSC_5888-small.JPG
+    caption: Lone cloud over glacier
   - file: DSC_4626-small.jpg
     caption: Nevada Falls
   - file: DSC_0075-small.JPG
