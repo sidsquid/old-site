@@ -3,6 +3,8 @@ layout: photos
 title: "Plants"
 permalink: "/photos/plants"
 photos_1:
+  - file: DSC_6461-small.JPG
+    caption: California pitcher plant
   - file: DSC_4278-small.jpg
     caption: Creamcups.
   - file: DSC_4005-small.jpg
