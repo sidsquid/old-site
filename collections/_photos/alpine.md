@@ -3,6 +3,12 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC_7579-small.jpg
+    caption: Tarn, Miter Basin
+  - file: DSC_7514-small.jpg
+    caption: Alpine lake, Miter Basin
+  - file: DSC_7176-small.jpg
+    caption: Tarn, Crabtree Basin
   - file: DSC_5549-small.JPG
     caption: Oeschinen Lake
   - file: DSC_4871-small.jpg
@@ -52,6 +58,10 @@ photos_1:
   - file: IMG_9900-small.JPG
     caption: Alpine lake, Trinity Alps
 photos_2:
+  - file: DSC_8130-small.jpg
+    caption: Atop Mt. Langley
+  - file: DSC_7464-small.jpg
+    caption: Tarn, Miter Basin
   - file: DSC_5616-small.JPG
     caption: Grindelwald, Switzerland
   - file: DSC_5227-small.JPG
@@ -109,6 +119,10 @@ photos_2:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity
 photos_3:
+  - file: DSC_7935-small.jpg
+    caption: Miter Basin
+  - file: DSC_7268-small.jpg
+    caption: Alpine lake, Crabtree Basin
   - file: DSC_6259-small.JPG
     caption: Trümmelbach Falls
   - file: DSC_5687-small.JPG
