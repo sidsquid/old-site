@@ -3,6 +3,12 @@ layout: photos
 title: "Landscapes, alpine"
 permalink: "/photos/alpine"
 photos_1:
+  - file: DSC_1006-small.jpg
+    caption: North Lake
+  - file: DSC_9249-small.jpg
+    caption: Marion Lake
+  - file: DSC_9055-small.jpg
+    caption: Bench Lake
   - file: DSC_7579-small.jpg
     caption: Tarn, Miter Basin
   - file: DSC_7514-small.jpg
@@ -58,6 +64,12 @@ photos_1:
   - file: IMG_9900-small.JPG
     caption: Alpine lake, Trinity Alps
 photos_2:
+  - file: DSC_9079-small.jpg
+    caption: Bench Lake
+  - file: DSC_9900-small.jpg
+    caption: Amphitheater and Dumbbell Basins
+  - file: DSC_0196-small.jpg
+    caption: Convict Creek
   - file: DSC_8130-small.jpg
     caption: Atop Mt. Langley
   - file: DSC_7464-small.jpg
@@ -119,6 +131,12 @@ photos_2:
   - file: IMG_9405-small.PNG
     caption: Lake Trinity
 photos_3:
+  - file: DSC_1433-small.jpg
+    caption: Humphreys Basin
+  - file: DSC_9952-small.jpg
+    caption: Glacial valley
+  - file: DSC_9556-small.jpg
+    caption: Alpine lake, Kings Canyon NP
   - file: DSC_7935-small.jpg
     caption: Miter Basin
   - file: DSC_7268-small.jpg
@@ -174,7 +192,7 @@ photos_3:
   - file: DSC05577-small.JPG
     caption: Alpine lake, Emigrant Wilderness
   - file: DSC02287-small.JPG
-    caption: Cat stump, Alta, UT.
+    caption: Cat stump, Alta, UT
   - file: IMG_0007-small.JPG
     caption: Alpine lake, Trinity Alps
 ---

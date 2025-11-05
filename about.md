@@ -10,7 +10,7 @@ permalink: "/about/"
 <div class="w-full md:w-2/3">
 <div class="prose max-w-none" markdown="1">
 
-I'm currently working on coordination technology. I previously cofounded a startup called Chord (acquired by _Newsweek_) and was an undergrad at Stanford.
+I'm working to enable large-scale coordination between everyday people. I previously cofounded a startup called Chord (acquired by _Newsweek_) and was an undergrad at Stanford.
 
 I enjoy learning about geology and nature in my spare time. Find me on [iNaturalist](https://www.inaturalist.org/observations/sidhough).
 
