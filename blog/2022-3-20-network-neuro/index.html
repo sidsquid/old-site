@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="ie=edge" http-equiv="x-ua-compatible">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    <title>
+  
+    Network neuroscience and artificial analogues
+    -
+    Sidney Hough
+  
+</title>
+
+
+  <meta name="description" content="Sidney Hough's personal website.">
+
+
+<meta property="og:title" content="Network neuroscience and artificial analogues"/>
+
+<meta content="website" property="og:type"/>
+<meta property="og:url" content="/blog/2022-3-20-network-neuro/"/>
+
+  <meta property="og:image" content="https://sidney.com/assets/images/photos/DSC06322.JPG"/>
+
+
+<meta content="summary" name="twitter:card"/>
+
+
+
+    <link rel="icon" href="/assets/favicon.ico">
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/wjk6gnl.css">
+  </head>
+  <body class="page  max-w-6xl mx-auto">
+    <div id="menu-container"
+  class=" bg-blue-600 h-screen w-screen fixed z-50 p-8 flex-col items-center justify-around bg-gradient-to-b from-green-400 to-blue-500 opacity-90 overflow-hidden hidden">
+  <div id="menu-close" class="top-7 right-7 absolute">
+    <svg aria-hidden="true" focusable="false" class="h-6 text-white" role="img" xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 352 512">
+      <path fill="currentColor"
+        d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z">
+      </path>
+    </svg>
+  </div>
+  <div class="flex flex-col text-center text-white text-2xl font-bold">
+    
+    <a class="py-2" href="/">Home</a>
+    
+    <a class="py-2" href="/blog/">Blog</a>
+    
+    <a class="py-2" href="/about/">About</a>
+    
+  </div>
+</div>
+    <div class="mx-auto min-h-screen flex flex-col px-5">
+      <header class="relative top-5 md:top-0 md:right-0 left-0 md:h-20">
+  <div class="max-w-6xl mx-auto w-full h-full md:flex md:items-center md:justify-between">
+    
+      <!-- <div class="logo hidden md:block">
+  <a class="flex items-center" href="">
+    
+    <img class="mr-2" height="36px" width="36px"
+      alt="Sidney Hough Logo" src="/assets/images/logo/logo.svg" />
+    
+    
+  </a>
+</div>
+<div class="logo-mobile block md:hidden">
+  <a class="flex items-center" href="">
+    
+    <img height="36px" width="36px"
+      alt="Sidney Hough Logo" src="/assets/images/logo/logo-mobile.svg" />
+    
+    
+  </a>
+</div> -->
+      <a href="/" class="text-lg font-medium">Sidney Hough</a>
+    
+
+    <!-- <div class="" id="menu-trigger">
+      <svg aria-hidden="true" class="text-black" data-icon="bars" data-prefix="fas" focusable="false" height="24"
+        role="img" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"
+          fill="currentColor"></path>
+      </svg>
+    </div> -->
+    <style>
+      .special-link {
+        text-decoration: none;
+        position: relative;
+
+        text-decoration: none;
+        background-image: linear-gradient(currentColor, currentColor);
+        background-position: 0% 94%;
+        background-repeat: no-repeat;
+        background-size: 0% 1px;
+        transition: background-size .1s;
+      }
+
+      .special-link::before {
+        height: 0px;
+      }
+
+      .special-link:hover, .special-link:focus {
+        background-size: 100% 1px;
+      }
+    </style>
+    <div class="md:ml-auto text-base">
+      <ul class="md:flex md:flex-row md:items-center md:space-x-6">
+        <li class="md:ml-auto">
+          <a href="/about" class="special-link">About</a>
+        </li>
+        <li>
+          <a href="/photos" class="special-link">Photos</a>
+        </li>
+        <li>
+          <a href="/writing" class="special-link">Writing</a>
+        </li>
+        <li>
+          <a href="/recommendations" class="special-link">Recs</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+      <div class="mx-auto w-full flex-1 mb-4">
+        <div class="w-full md:w-2/3">
+  
+
+
+
+
+<div class="pb-3 md:pb-6 pt-12 md:pt-28 ">
+  <h1 class="heading font-medium text-3xl md:text-5xl font-sans md:leading-none mb-2">
+    Network neuroscience and artificial analogues
+  </h1>
+  
+  <div class="mt-3 text-gray-500">20 March 2022</div>
+  
+  
+</div>
+
+  <!--  -->
+
+  
+
+  <div class="flex flex-col md:flex-row py-6 md:py-8">
+
+    <!-- <div class="w-full md:w-3/12 pr-3">
+      
+
+      
+        <div class="hidden md:block">
+          
+        </div>
+      
+    </div> -->
+
+    <!-- <div class="w-full md:w-9/12">
+      <div class="prose">
+        <h2 id="introduction">Introduction</h2>
+
+<p>Brain and artificial neural networks are complex, tightly coupled systems whose cognition arises from countless interactions among subcomponents. Consequently, neither are amenable to clean theoretical formulation. Historically neuroscientists have stood by “localizationism,” a coarse framework that attributes brain functions to certain physical regions of the brain. While localizationist models have significantly advanced the state of neuroscience since Paul Broca’s seminal lesion work in 1861, advances in neuroimaging and the availability of “big data” are challenging the assumption that clear anatomical correlates exist for many functional constructs. One <a href="http://www.nature.com/articles/s41593-021-00948-9">recent Stanford study</a> demonstrates that expert-generated proposals for brain region categorization, such as that of the Research Domain Criteria project, do not align with circuits associated with functional domains sourced from some 18,000 papers leveraging fMRI data. It seems that the brain, with its near 100 billion neurons and 1,000 trillion synapses, is best understood in its totality - that is, in terms of the many elements and relationships between its neurobiological systems at all scales. The application of network science to neuroscience is an emerging field known as network neuroscience.</p>
+
+<p>Brain function opacity is mirrored in modern deep learning, which features a strong connectionist philosophy. Deep learning is an intuition-driven, experiment-validated science. Research often consists of hundreds of trials spent searching the architecture and hyperparameter space for a winning final network configuration; little is offered in the way of guarantees over model behavior, performance or complexity. Interpretability techniques can arguably discover what portions of inputs are important to model predictions, but they say little about <em>how</em> the inputs are important to the predictions and what latent representations are developed. Inspection of model internals has, as in neuroscience, been largely localized or conducted under search constraints.</p>
+
+<p>Neuroscience and machine learning frequently exhibit a fault that is the employment of intuitive abstractions which lack correspondence to real-world phenomena. For example, neuroscientific literature has extensively studied a potential frontal lateralization that would vindicate a longstanding theory of emotional valence from psychology. However, fMRI studies have shown that these hemisphere-level models are largely <a href="https://www.frontiersin.org/articles/10.3389/fnint.2013.00002/full">untenable</a>, with responses to positive and negative emotional stimuli relatively distributed. Machine learning researchers similarly suffer from leaky abstractions, often in the form of anthropomorphic projections. Two issues arise when one attempts to map an incoherent cognitive process to a region in a neural network, artificial or otherwise: the cognitive process may be implemented in a distributed fashion over many disparate modules (a “one-to-many” problem); and one module might be involved in many cognitive processes (a “many-to-one” problem). To mitigate these issues, abstractions used to describe network function should be designed from the bottom up.</p>
+
+<p>A network account of the brain is humble. It makes limited assumptions about the involvement of modules in any particular type of computation, accounting for potential long-range dependencies. Studies of networks motivate empirical, rather than theoretical, investigation: rather than constraining search to activity that correlates with preconceived notions of cognition, network science allows arbitrary patterns of computation to emerge that scientists can identify and classify after the fact. Network neuroscience and its artificial analogues augment three domains I’m excited about:</p>
+
+<ol>
+  <li><span style="font-family: var( --body-font-bold)">Interpretation:</span> explaining and predicting the behavior of networks with network analysis.</li>
+  <li><span style="font-family: var( --body-font-bold)">Generation:</span> developing models that generate synthetic networks which can be used for simulation or downstream tasks.</li>
+  <li><span style="font-family: var( --body-font-bold)">Control:</span> leveraging a fine-grained understanding of the influence of certain nodes and edges to perturb or manipulate networks for specific purposes.</li>
+</ol>
+
+<p>I am especially interested in the synthesis of network approaches across neuroscience and machine learning since it appears that existing research in both fields is ripe for transfer. Because the brain and artificial neural networks are differentially amenable to different types of network analysis, I anticipate that future insights in one field may accelerate progress in the other.</p>
+
+<h2 id="interpretation">Interpretation</h2>
+
+<p>Modeling relationships between components in a network aids understanding of the computation of the network and predicts external properties. For instance, neuroscientists may be able to more accurately characterize diseases and their symptoms as well as predict their onset in early stages by assessing certain graph-theoretic metrics. Network neuroscience borrows from topological data analysis in addition to graph theory; for instance, by translating data into simplicial complexes and computing persistent homology.</p>
+
+<p>Schizophrenia is one disease that cannot be understood without a picture of whole-brain functional connectivity. One can build functional connectomes by observing statistical association between the time series of nodes in a brain network, typically anatomically defined regions of interest (ROIs). These time series derive from resting-state or task-based functional magnetic resonance imaging (fMRI) studies that measure the activity of the ROIs over a scanning period. In the construction of the connectome, nodes are the ROIs and edges represent the strength of connectivity between a pair of nodes. This strength can be measured with metrics such as correlation, partial correlation, Granger causality, or transfer entropy. <a href="https://academic.oup.com/brain/article/131/4/945/357118">Liu et al. </a> show that the functional networks of schizophrenic individuals have reduced “small-worldness” compared to healthy individuals, meaning that the normal efficient topological structure with high local clustering is disturbed: absolute path length increases and clustering coefficients decrease. Schizophrenic individuals additionally <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2914251/">exhibit</a> significantly lower connectivity strength, i.e. the mean of all pairwise correlations in the functional connectome, which potentially explains patients’ impaired verbal fluency in terms of reduced processing speed.</p>
+
+<p>Networks can be analyzed at different scales and of different types. Integrating neurobiological networks at the micro- and macro-level can help us understand the full path from genetic factors to brain connectivity to behavior. For example, <a href="https://www.pnas.org/doi/10.1073/pnas.1616130114">joint analyses</a> of brain and social networks have shown that an individual’s functional connectivity patterns predict aspects of ego-network structure. Multilayer networks - networks involving different edge types with each edge type encoded in a separate layer - can capture temporal interdependencies or combine information from complementary imaging modalities. The study of network dynamics, i.e. how functional networks emerge over fixed anatomical networks, may help neuroscientists and machine learning researchers alike understand the importance of structural priors. Structure-function coupling, the ability of anatomical connectivity to predict the strength of functional connectivity, is supposed to reflect the functional specialization of cortical region. Indeed, the specialized and evolutionarily conserved somatosensory cortex <a href="https://www.pnas.org/doi/10.1073/pnas.1912034117">exhibits</a> strong coupling while highly expanded transmodal areas exhibit weak coupling, supporting cognitive flexibility. Structure-function relationships bear on developmental psychology: significant age-related increases in structure-function coupling are observed in the association cortex, while age-related decreases in coupling are observed in the sensorimotor cortex. These results signal the development of white matter architecture throughout adolescence to support more complex cognitive capabilities. Variable emergence of coupling may explain intraindividual variance in children’s learning patterns.</p>
+
+<p>Techniques from network neuroscience have the potential to improve machine learning researchers’ understanding of artificial neural networks. OpenAI’s interpretability team kicked off a research agenda in 2020 studying subgraphs in neural networks that purportedly implement meaningful algorithms, such as curve detection in visual processing. These subgraphs are called circuits. They ingest, integrate, and transform features, propagating information along weights between neurons. Unlike neuroscience, machine learning interpretability benefits from having the entire neural connectome available. Simply having a full anatomical connectome, however, is not enough to understand underlying computation. <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268">“Could a Neuroscientist Understand a Microprocessor?”</a> uses traditional neuroscientific techniques, such as analyses of anatomical connectomes and tuning curves, to reverse-engineer a microprocessor. The authors point out that without a clear map from anatomy to function, circuit motifs are meaningless. The same could be said for circuit motifs in artificial neural networks. <a href="https://distill.pub/2020/circuits/early-vision/">OpenAI’s circuit work</a> attempts to ascribe function to circuits by interpreting feature visualizations, dataset examples, and conducting other analyses. This requires human labor and does not seem scalable in the long run. The application of functional connectomics and structure-function relationship analysis to neural networks is a viable solution. <a href="https://arxiv.org/pdf/2106.06469.pdf">One work</a> investigates topological differences in Trojaned and clean deep neural networks by comparison of persistence diagrams, showing that Trojaned models have significantly smaller average death of the 0D homology class and maximum persistence of the 1D homology class.</p>
+
+<p>Graph neural networks (GNNs) may be natural tools for the study of biological and artificial neural networks because they take graphs as input. Over several layers, each node updates its representation as a function of its neighbors. The GNN uses final node representations to make node-level, edge-level, or graph-level predictions. One could train a GNN over a functional connectome, for instance, to predict whether or not a patient has depression; or possibly over many artificial neural networks to detect universal circuits. <a href="https://www-sciencedirect-com.stanford.idm.oclc.org/science/article/pii/S1361841521002784">BrainGNN</a> is one instance of a GNN used for fMRI analysis. Its graph convolutional layers implicitly assign ROIs to communities to compute weight matrices, discovering interpretable task-related brain community structure. Its ROI pooling layers retain only the most salient ROIs for the predictive task, automatically finding biomarkers. (Check out a <a href="https://medium.com/stanford-cs224w/gnns-in-neuroscience-graph-convolutional-networks-for-fmri-analysis-8a2e933bd802">beginner-friendly tutorial</a> by my friends and I in which we implement cGCN, a GNN for fMRI analysis.)</p>
+
+<p><img src="/assets/braingnn.jpg" style="margin: auto; margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">BrainGNN pipeline.</p>
+
+<h2 id="generation">Generation</h2>
+
+<p>Generative models compress statistically regular network topologies to create synthetic networks. They use wiring rules or structural constraints to build neurobiologically plausible models. For example, Watts and Strogatz’s seminal <a href="https://www-nature-com.stanford.idm.oclc.org/articles/30918">“Collective dynamics of ‘small-world’ networks”</a> randomly rewires edges in a ring lattice to create networks exhibiting the small-worldness property previously discussed. These sorts of models hypothesize mechanistic sources of certain real-world network phenomena, such as long-tailedness, and are easily comparable with real-world networks for verification. Generative models can be used to simulate diseases, or facilitate <em>in silico</em> experiments where scientists attempt to steer trajectories of neural circuitry. In turn, the construction of synthetic biological networks can inform machine learning researchers’ architectural design and selection.</p>
+
+<p>The pairwise maximum entropy model has proven to be one simple but powerful model for inferring functional network topology from structural network topology and vice versa. This method defines a probability distribution over the 2^N possible states for N neurons, since neurons either spike or remain silent. To measure the effectiveness of a pairwise description of a functional network, the model computes the reduction in entropy from a distribution given only first-order correlations to second-order correlations to the total reduction in entropy given network correlations at all orders, or the multi-information. An <a href="https://www-nature-com.stanford.idm.oclc.org/articles/nature04701">early study</a> demonstrated that maximum entropy models could capture 90% of multi-information for various cell populations. <a href="https://www-nature-com.stanford.idm.oclc.org/articles/ncomms2388">Later</a>, this model was used to accurately and robustly fit BOLD signals in resting-state human brain networks.</p>
+
+<p>Synthetic networks fit to brain networks can serve as bioinspiration for practical artificial neural networks, potentially reducing parameters and increasing interpretability. <a href="https://arxiv.org/abs/1910.02776">Spatial neural networks</a> follow generative neurobiological models that impose costs for long connections between neurons, encouraging efficient grouping. Neurons are assigned two-dimensional learned spatial features. Each layer receives a penalty that is the sum of the spatial distances between that layers’ nodes and the neurons to which they are connected. The authors train the spatial network on two relatively independent classification tasks, MNIST and FashionMNIST. They find that two subnetworks emerge, one for each task, that perform only slightly worse on each task than the full network. By comparison, split full-connected networks perform considerably worse. Pushing neural networks towards such modularity may be helpful for human interpretation and explanation. Conversely, artificial neural networks are useful for interpreting and building synthetic biological neural networks; while not explicitly designed to simulate biological neural networks, similar features can and do emerge. Researchers have <a href="http://www.pnas.org/doi/10.1073/pnas.1403112111">found</a> that layers in convolutional neural networks (CNNs) can predict responses of corresponding layers in the higher visual cortex, demonstrating the importance of hierarchical processing. The CNNs thus serve as generative models for neuronal site activity.</p>
+
+<p>Neural architecture search, which strongly overlaps with the field of meta-learning, looks for optimal neural network topologies. Hypernetworks can aid neural architecture search by generating weights for a given architecture, an alternative to training neural networks from scratch. Classically <a href="https://arxiv.org/abs/1708.05344">hypernetworks</a> have used 3D tensor encoding schemes or string serializations to map from architectures to weights. These fail to explicitly model architecture network topology, so <a href="https://arxiv.org/abs/1810.05749">Zhang et al.</a> construct graph hypernetworks (GHNs). GHNs learn a GNN over neural architectures represented as computation graphs, generating weights for each node with a multilayer perceptron given that node’s final embedding. Performance with generated weights are well-correlated with final performance. Architectures with weights generated by GHNs achieve remarkably high prediction accuracy, with some at 77% on CIFAR-10 and others at 48% top-5 accuracy on ImageNet.</p>
+
+<p><img src="/assets/ghn.png" style="margin: auto; margin-top: 3rem; width: 80%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Generating weights with a GHN.</p>
+
+<p>Deep generative models of graphs, similar to GHNs, can be used to model artificial neural networks and biological neural networks alike. Typically generative models in network neuroscience use hand-designed wiring rules, which is helpful for the interpretation of network properties that emerge as a result of these rules. However, they may lack fidelity and scale poorly to complex topologies that are not human-interpretable. Deep generative models allow for topological constraints to be learned instead and produce graphs faithful to empirical networks. <a href="https://arxiv.org/abs/1802.08773">GraphRNN</a> is one such example, an autoregressive model that iteratively adds nodes to a graph and predicts edges to previous nodes. GNNs are also useful for generation since they learn rich structural information from observed graphs; <a href="https://arxiv.org/abs/1803.03324">Li et al.</a> condition on GNN-produced graph representations to determine whether or not to add nodes or edges. The application of these methods to brain networks, structural or otherwise, appears relatively unexplored.</p>
+
+<h2 id="control">Control</h2>
+
+<p>Beyond diagnoses, the modeling of brain networks and the generation of synthetic networks serve the cause of goal-directed network manipulation. Network manipulation is important for safely conducting disease intervention, building brain-computer interfaces, and developing neuroprosthetics. Exogenous inputs to neural systems include lesions, brain stimulation, and task priming.</p>
+
+<p>The intersection of network control theory and neuroscience has proved useful. <a href="http://www.nature.com/articles/nature24056">Yan et al.</a> applied network control principles to <em>C. elegans</em>, annotating brain states at certain time steps as linear dynamical systems by adding adjacency-matrix-selected previous states of nodes to the effects of stimuli, such as anterior gentle touch, applied to receptor neurons. The cells to be controlled were predicted to be controllable if, with sufficient stimuli, the states of those cells could reach any position in the state space. These control principles were able to predict which neurons were critical in the worms’ response to gentle touch, because their ablation resulted in a decrease in the number of independently controllable cells. Similar processes can be conducted in human connectomes: <a href="https://www-nature-com.stanford.idm.oclc.org/articles/ncomms9414">Gu et al.</a> construct from diffusion spectrum imaging data a controllability Gramian, a matrix whose eigenvalues and structure signal the magnitude and selection of control areas that may optimize cognitive function. The Gramian indicates that the human brain is theoretically, but not easily, globally controllable via a single brain region. While highly connected regions are able to move the brain to easily reachable states, weakly connected regions critically move the brain into difficult-to-reach states, such as high performance states as measured by IQ. These results challenge notions that only well-connected hubs should be targets for intervention, painting a more nuanced view of network controllability. Control-theoretic approaches in the neuroscience community could be used in machine learning work on model editing and controllable outputs, and appear as of yet uninvestigated.</p>
+
+<p><img src="/assets/controllability.png" style="margin: auto; margin-top: 3rem; width: 60%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Average controllability is correlated with node degree. Modal controllability (ability to move brain into difficult-to-reach states) is anticorrelated with node degree. Boundary controllability (ability to couple or decouple different cognitive systems) is not strongly correlated or anticorrelated with node degree.</p>
+
+<p>Some work has attempted to track information flow across artificial neural networks with the motivation of reducing undesirable biases, as well as serve as test grounds for reward circuit manipulation in the brain. <a href="https://arxiv.org/abs/2111.05299">Pruning</a> edges with high mutual information with a message, such as a protected attribute, produce larger reductions in bias at the output. These edges are therefore potential targets for intervention. Neuroscientific experiments may mirror this approach to narrow down neural targets for optogenetic stimulation. Additionally, feature attribution methods used to <a href="https://arxiv.org/abs/1703.01365">explain</a> machine learning models, such as integrated gradients, could be employed by neuroscientists to identify computation-relevant sites in the brain. Integrated gradients attribute predictions of machine learning models to input features by calculating gradients of output with respect to features of input along an integral path. One could imagine analogously applying a stimulus to various target sites in a biological neural network and scaling the magnitude of this stimulus to calculate an integrated gradient, thus attributing the activity of another region in the network to the target site.</p>
+
+<p>Instead of performing manual inspection, there is room to use deep learning, e.g. GNNs, to predict the effect of a perturbation on a biological or artificial neural network. One could use synthetic biological networks to simulate trajectories away from maladaptive network topologies. Or in GNN inference, machine learning engineers could <a href="https://arxiv.org/abs/1907.01661">occlude or alter</a> certain subgraphs in brain networks and observe effects on predictions. For instance, changing the value of a feature of an ROI might cause a GNN to predict that a diseased brain is now healthy. <a href="https://arxiv.org/abs/2006.10637">Temporal Graph Networks</a>, which assign memory states to nodes, could predict new functional or structural edges in brain networks based on past activities. One could ablate a portion of a biological or artificial neural network and observe the difference in the evolution of that network over time. Such a study could confer greater insight into the mechanisms underlying neuroplasticity, or the recovery of ablated artificial neural networks.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Network science offers an integrative perspective on artificial and biological neural networks. Empirical investigation and computational modeling of the activity of not only localized regions, but their multitudinous spatiotemporal interactions, capture the hierarchical and distributed computation that lend the brain and machine learning models their efficiency and great expressive power. Bridging network science-inspired methods in artificial intelligence and neuroscience may unlock powerful insights as well as establish a common lingo to enable interdisciplinary synthesis.</p>
+
+      </div>
+    </div> -->
+
+    <div class="w-full">
+      <div class="prose max-w-none">
+        <h2 id="introduction">Introduction</h2>
+
+<p>Brain and artificial neural networks are complex, tightly coupled systems whose cognition arises from countless interactions among subcomponents. Consequently, neither are amenable to clean theoretical formulation. Historically neuroscientists have stood by “localizationism,” a coarse framework that attributes brain functions to certain physical regions of the brain. While localizationist models have significantly advanced the state of neuroscience since Paul Broca’s seminal lesion work in 1861, advances in neuroimaging and the availability of “big data” are challenging the assumption that clear anatomical correlates exist for many functional constructs. One <a href="http://www.nature.com/articles/s41593-021-00948-9">recent Stanford study</a> demonstrates that expert-generated proposals for brain region categorization, such as that of the Research Domain Criteria project, do not align with circuits associated with functional domains sourced from some 18,000 papers leveraging fMRI data. It seems that the brain, with its near 100 billion neurons and 1,000 trillion synapses, is best understood in its totality - that is, in terms of the many elements and relationships between its neurobiological systems at all scales. The application of network science to neuroscience is an emerging field known as network neuroscience.</p>
+
+<p>Brain function opacity is mirrored in modern deep learning, which features a strong connectionist philosophy. Deep learning is an intuition-driven, experiment-validated science. Research often consists of hundreds of trials spent searching the architecture and hyperparameter space for a winning final network configuration; little is offered in the way of guarantees over model behavior, performance or complexity. Interpretability techniques can arguably discover what portions of inputs are important to model predictions, but they say little about <em>how</em> the inputs are important to the predictions and what latent representations are developed. Inspection of model internals has, as in neuroscience, been largely localized or conducted under search constraints.</p>
+
+<p>Neuroscience and machine learning frequently exhibit a fault that is the employment of intuitive abstractions which lack correspondence to real-world phenomena. For example, neuroscientific literature has extensively studied a potential frontal lateralization that would vindicate a longstanding theory of emotional valence from psychology. However, fMRI studies have shown that these hemisphere-level models are largely <a href="https://www.frontiersin.org/articles/10.3389/fnint.2013.00002/full">untenable</a>, with responses to positive and negative emotional stimuli relatively distributed. Machine learning researchers similarly suffer from leaky abstractions, often in the form of anthropomorphic projections. Two issues arise when one attempts to map an incoherent cognitive process to a region in a neural network, artificial or otherwise: the cognitive process may be implemented in a distributed fashion over many disparate modules (a “one-to-many” problem); and one module might be involved in many cognitive processes (a “many-to-one” problem). To mitigate these issues, abstractions used to describe network function should be designed from the bottom up.</p>
+
+<p>A network account of the brain is humble. It makes limited assumptions about the involvement of modules in any particular type of computation, accounting for potential long-range dependencies. Studies of networks motivate empirical, rather than theoretical, investigation: rather than constraining search to activity that correlates with preconceived notions of cognition, network science allows arbitrary patterns of computation to emerge that scientists can identify and classify after the fact. Network neuroscience and its artificial analogues augment three domains I’m excited about:</p>
+
+<ol>
+  <li><span style="font-family: var( --body-font-bold)">Interpretation:</span> explaining and predicting the behavior of networks with network analysis.</li>
+  <li><span style="font-family: var( --body-font-bold)">Generation:</span> developing models that generate synthetic networks which can be used for simulation or downstream tasks.</li>
+  <li><span style="font-family: var( --body-font-bold)">Control:</span> leveraging a fine-grained understanding of the influence of certain nodes and edges to perturb or manipulate networks for specific purposes.</li>
+</ol>
+
+<p>I am especially interested in the synthesis of network approaches across neuroscience and machine learning since it appears that existing research in both fields is ripe for transfer. Because the brain and artificial neural networks are differentially amenable to different types of network analysis, I anticipate that future insights in one field may accelerate progress in the other.</p>
+
+<h2 id="interpretation">Interpretation</h2>
+
+<p>Modeling relationships between components in a network aids understanding of the computation of the network and predicts external properties. For instance, neuroscientists may be able to more accurately characterize diseases and their symptoms as well as predict their onset in early stages by assessing certain graph-theoretic metrics. Network neuroscience borrows from topological data analysis in addition to graph theory; for instance, by translating data into simplicial complexes and computing persistent homology.</p>
+
+<p>Schizophrenia is one disease that cannot be understood without a picture of whole-brain functional connectivity. One can build functional connectomes by observing statistical association between the time series of nodes in a brain network, typically anatomically defined regions of interest (ROIs). These time series derive from resting-state or task-based functional magnetic resonance imaging (fMRI) studies that measure the activity of the ROIs over a scanning period. In the construction of the connectome, nodes are the ROIs and edges represent the strength of connectivity between a pair of nodes. This strength can be measured with metrics such as correlation, partial correlation, Granger causality, or transfer entropy. <a href="https://academic.oup.com/brain/article/131/4/945/357118">Liu et al. </a> show that the functional networks of schizophrenic individuals have reduced “small-worldness” compared to healthy individuals, meaning that the normal efficient topological structure with high local clustering is disturbed: absolute path length increases and clustering coefficients decrease. Schizophrenic individuals additionally <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2914251/">exhibit</a> significantly lower connectivity strength, i.e. the mean of all pairwise correlations in the functional connectome, which potentially explains patients’ impaired verbal fluency in terms of reduced processing speed.</p>
+
+<p>Networks can be analyzed at different scales and of different types. Integrating neurobiological networks at the micro- and macro-level can help us understand the full path from genetic factors to brain connectivity to behavior. For example, <a href="https://www.pnas.org/doi/10.1073/pnas.1616130114">joint analyses</a> of brain and social networks have shown that an individual’s functional connectivity patterns predict aspects of ego-network structure. Multilayer networks - networks involving different edge types with each edge type encoded in a separate layer - can capture temporal interdependencies or combine information from complementary imaging modalities. The study of network dynamics, i.e. how functional networks emerge over fixed anatomical networks, may help neuroscientists and machine learning researchers alike understand the importance of structural priors. Structure-function coupling, the ability of anatomical connectivity to predict the strength of functional connectivity, is supposed to reflect the functional specialization of cortical region. Indeed, the specialized and evolutionarily conserved somatosensory cortex <a href="https://www.pnas.org/doi/10.1073/pnas.1912034117">exhibits</a> strong coupling while highly expanded transmodal areas exhibit weak coupling, supporting cognitive flexibility. Structure-function relationships bear on developmental psychology: significant age-related increases in structure-function coupling are observed in the association cortex, while age-related decreases in coupling are observed in the sensorimotor cortex. These results signal the development of white matter architecture throughout adolescence to support more complex cognitive capabilities. Variable emergence of coupling may explain intraindividual variance in children’s learning patterns.</p>
+
+<p>Techniques from network neuroscience have the potential to improve machine learning researchers’ understanding of artificial neural networks. OpenAI’s interpretability team kicked off a research agenda in 2020 studying subgraphs in neural networks that purportedly implement meaningful algorithms, such as curve detection in visual processing. These subgraphs are called circuits. They ingest, integrate, and transform features, propagating information along weights between neurons. Unlike neuroscience, machine learning interpretability benefits from having the entire neural connectome available. Simply having a full anatomical connectome, however, is not enough to understand underlying computation. <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268">“Could a Neuroscientist Understand a Microprocessor?”</a> uses traditional neuroscientific techniques, such as analyses of anatomical connectomes and tuning curves, to reverse-engineer a microprocessor. The authors point out that without a clear map from anatomy to function, circuit motifs are meaningless. The same could be said for circuit motifs in artificial neural networks. <a href="https://distill.pub/2020/circuits/early-vision/">OpenAI’s circuit work</a> attempts to ascribe function to circuits by interpreting feature visualizations, dataset examples, and conducting other analyses. This requires human labor and does not seem scalable in the long run. The application of functional connectomics and structure-function relationship analysis to neural networks is a viable solution. <a href="https://arxiv.org/pdf/2106.06469.pdf">One work</a> investigates topological differences in Trojaned and clean deep neural networks by comparison of persistence diagrams, showing that Trojaned models have significantly smaller average death of the 0D homology class and maximum persistence of the 1D homology class.</p>
+
+<p>Graph neural networks (GNNs) may be natural tools for the study of biological and artificial neural networks because they take graphs as input. Over several layers, each node updates its representation as a function of its neighbors. The GNN uses final node representations to make node-level, edge-level, or graph-level predictions. One could train a GNN over a functional connectome, for instance, to predict whether or not a patient has depression; or possibly over many artificial neural networks to detect universal circuits. <a href="https://www-sciencedirect-com.stanford.idm.oclc.org/science/article/pii/S1361841521002784">BrainGNN</a> is one instance of a GNN used for fMRI analysis. Its graph convolutional layers implicitly assign ROIs to communities to compute weight matrices, discovering interpretable task-related brain community structure. Its ROI pooling layers retain only the most salient ROIs for the predictive task, automatically finding biomarkers. (Check out a <a href="https://medium.com/stanford-cs224w/gnns-in-neuroscience-graph-convolutional-networks-for-fmri-analysis-8a2e933bd802">beginner-friendly tutorial</a> by my friends and I in which we implement cGCN, a GNN for fMRI analysis.)</p>
+
+<p><img src="/assets/braingnn.jpg" style="margin: auto; margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">BrainGNN pipeline.</p>
+
+<h2 id="generation">Generation</h2>
+
+<p>Generative models compress statistically regular network topologies to create synthetic networks. They use wiring rules or structural constraints to build neurobiologically plausible models. For example, Watts and Strogatz’s seminal <a href="https://www-nature-com.stanford.idm.oclc.org/articles/30918">“Collective dynamics of ‘small-world’ networks”</a> randomly rewires edges in a ring lattice to create networks exhibiting the small-worldness property previously discussed. These sorts of models hypothesize mechanistic sources of certain real-world network phenomena, such as long-tailedness, and are easily comparable with real-world networks for verification. Generative models can be used to simulate diseases, or facilitate <em>in silico</em> experiments where scientists attempt to steer trajectories of neural circuitry. In turn, the construction of synthetic biological networks can inform machine learning researchers’ architectural design and selection.</p>
+
+<p>The pairwise maximum entropy model has proven to be one simple but powerful model for inferring functional network topology from structural network topology and vice versa. This method defines a probability distribution over the 2^N possible states for N neurons, since neurons either spike or remain silent. To measure the effectiveness of a pairwise description of a functional network, the model computes the reduction in entropy from a distribution given only first-order correlations to second-order correlations to the total reduction in entropy given network correlations at all orders, or the multi-information. An <a href="https://www-nature-com.stanford.idm.oclc.org/articles/nature04701">early study</a> demonstrated that maximum entropy models could capture 90% of multi-information for various cell populations. <a href="https://www-nature-com.stanford.idm.oclc.org/articles/ncomms2388">Later</a>, this model was used to accurately and robustly fit BOLD signals in resting-state human brain networks.</p>
+
+<p>Synthetic networks fit to brain networks can serve as bioinspiration for practical artificial neural networks, potentially reducing parameters and increasing interpretability. <a href="https://arxiv.org/abs/1910.02776">Spatial neural networks</a> follow generative neurobiological models that impose costs for long connections between neurons, encouraging efficient grouping. Neurons are assigned two-dimensional learned spatial features. Each layer receives a penalty that is the sum of the spatial distances between that layers’ nodes and the neurons to which they are connected. The authors train the spatial network on two relatively independent classification tasks, MNIST and FashionMNIST. They find that two subnetworks emerge, one for each task, that perform only slightly worse on each task than the full network. By comparison, split full-connected networks perform considerably worse. Pushing neural networks towards such modularity may be helpful for human interpretation and explanation. Conversely, artificial neural networks are useful for interpreting and building synthetic biological neural networks; while not explicitly designed to simulate biological neural networks, similar features can and do emerge. Researchers have <a href="http://www.pnas.org/doi/10.1073/pnas.1403112111">found</a> that layers in convolutional neural networks (CNNs) can predict responses of corresponding layers in the higher visual cortex, demonstrating the importance of hierarchical processing. The CNNs thus serve as generative models for neuronal site activity.</p>
+
+<p>Neural architecture search, which strongly overlaps with the field of meta-learning, looks for optimal neural network topologies. Hypernetworks can aid neural architecture search by generating weights for a given architecture, an alternative to training neural networks from scratch. Classically <a href="https://arxiv.org/abs/1708.05344">hypernetworks</a> have used 3D tensor encoding schemes or string serializations to map from architectures to weights. These fail to explicitly model architecture network topology, so <a href="https://arxiv.org/abs/1810.05749">Zhang et al.</a> construct graph hypernetworks (GHNs). GHNs learn a GNN over neural architectures represented as computation graphs, generating weights for each node with a multilayer perceptron given that node’s final embedding. Performance with generated weights are well-correlated with final performance. Architectures with weights generated by GHNs achieve remarkably high prediction accuracy, with some at 77% on CIFAR-10 and others at 48% top-5 accuracy on ImageNet.</p>
+
+<p><img src="/assets/ghn.png" style="margin: auto; margin-top: 3rem; width: 80%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Generating weights with a GHN.</p>
+
+<p>Deep generative models of graphs, similar to GHNs, can be used to model artificial neural networks and biological neural networks alike. Typically generative models in network neuroscience use hand-designed wiring rules, which is helpful for the interpretation of network properties that emerge as a result of these rules. However, they may lack fidelity and scale poorly to complex topologies that are not human-interpretable. Deep generative models allow for topological constraints to be learned instead and produce graphs faithful to empirical networks. <a href="https://arxiv.org/abs/1802.08773">GraphRNN</a> is one such example, an autoregressive model that iteratively adds nodes to a graph and predicts edges to previous nodes. GNNs are also useful for generation since they learn rich structural information from observed graphs; <a href="https://arxiv.org/abs/1803.03324">Li et al.</a> condition on GNN-produced graph representations to determine whether or not to add nodes or edges. The application of these methods to brain networks, structural or otherwise, appears relatively unexplored.</p>
+
+<h2 id="control">Control</h2>
+
+<p>Beyond diagnoses, the modeling of brain networks and the generation of synthetic networks serve the cause of goal-directed network manipulation. Network manipulation is important for safely conducting disease intervention, building brain-computer interfaces, and developing neuroprosthetics. Exogenous inputs to neural systems include lesions, brain stimulation, and task priming.</p>
+
+<p>The intersection of network control theory and neuroscience has proved useful. <a href="http://www.nature.com/articles/nature24056">Yan et al.</a> applied network control principles to <em>C. elegans</em>, annotating brain states at certain time steps as linear dynamical systems by adding adjacency-matrix-selected previous states of nodes to the effects of stimuli, such as anterior gentle touch, applied to receptor neurons. The cells to be controlled were predicted to be controllable if, with sufficient stimuli, the states of those cells could reach any position in the state space. These control principles were able to predict which neurons were critical in the worms’ response to gentle touch, because their ablation resulted in a decrease in the number of independently controllable cells. Similar processes can be conducted in human connectomes: <a href="https://www-nature-com.stanford.idm.oclc.org/articles/ncomms9414">Gu et al.</a> construct from diffusion spectrum imaging data a controllability Gramian, a matrix whose eigenvalues and structure signal the magnitude and selection of control areas that may optimize cognitive function. The Gramian indicates that the human brain is theoretically, but not easily, globally controllable via a single brain region. While highly connected regions are able to move the brain to easily reachable states, weakly connected regions critically move the brain into difficult-to-reach states, such as high performance states as measured by IQ. These results challenge notions that only well-connected hubs should be targets for intervention, painting a more nuanced view of network controllability. Control-theoretic approaches in the neuroscience community could be used in machine learning work on model editing and controllable outputs, and appear as of yet uninvestigated.</p>
+
+<p><img src="/assets/controllability.png" style="margin: auto; margin-top: 3rem; width: 60%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Average controllability is correlated with node degree. Modal controllability (ability to move brain into difficult-to-reach states) is anticorrelated with node degree. Boundary controllability (ability to couple or decouple different cognitive systems) is not strongly correlated or anticorrelated with node degree.</p>
+
+<p>Some work has attempted to track information flow across artificial neural networks with the motivation of reducing undesirable biases, as well as serve as test grounds for reward circuit manipulation in the brain. <a href="https://arxiv.org/abs/2111.05299">Pruning</a> edges with high mutual information with a message, such as a protected attribute, produce larger reductions in bias at the output. These edges are therefore potential targets for intervention. Neuroscientific experiments may mirror this approach to narrow down neural targets for optogenetic stimulation. Additionally, feature attribution methods used to <a href="https://arxiv.org/abs/1703.01365">explain</a> machine learning models, such as integrated gradients, could be employed by neuroscientists to identify computation-relevant sites in the brain. Integrated gradients attribute predictions of machine learning models to input features by calculating gradients of output with respect to features of input along an integral path. One could imagine analogously applying a stimulus to various target sites in a biological neural network and scaling the magnitude of this stimulus to calculate an integrated gradient, thus attributing the activity of another region in the network to the target site.</p>
+
+<p>Instead of performing manual inspection, there is room to use deep learning, e.g. GNNs, to predict the effect of a perturbation on a biological or artificial neural network. One could use synthetic biological networks to simulate trajectories away from maladaptive network topologies. Or in GNN inference, machine learning engineers could <a href="https://arxiv.org/abs/1907.01661">occlude or alter</a> certain subgraphs in brain networks and observe effects on predictions. For instance, changing the value of a feature of an ROI might cause a GNN to predict that a diseased brain is now healthy. <a href="https://arxiv.org/abs/2006.10637">Temporal Graph Networks</a>, which assign memory states to nodes, could predict new functional or structural edges in brain networks based on past activities. One could ablate a portion of a biological or artificial neural network and observe the difference in the evolution of that network over time. Such a study could confer greater insight into the mechanisms underlying neuroplasticity, or the recovery of ablated artificial neural networks.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Network science offers an integrative perspective on artificial and biological neural networks. Empirical investigation and computational modeling of the activity of not only localized regions, but their multitudinous spatiotemporal interactions, capture the hierarchical and distributed computation that lend the brain and machine learning models their efficiency and great expressive power. Bridging network science-inspired methods in artificial intelligence and neuroscience may unlock powerful insights as well as establish a common lingo to enable interdisciplinary synthesis.</p>
+
+      </div>
+    </div>
+
+  </div>
+
+<!-- 
+  <div class="py-6 mt-6 border-t-2 block md:hidden">
+    <h3 class="text-sm font-medium mb-1">Categories</h3>
+    <div>
+      
+    </div>
+  </div>
+  -->
+
+</div>
+      </div>
+      <footer class="py-12 flex flex-col">
+  <div class="container mt-24 mx-auto">
+    <div class="flex space-x-6 justify-center">
+      
+      <a class="block special-link" href="mailto:me@sidney.com" target="_blank">Email</a>
+      
+      <a class="block special-link" href="/feed.xml" target="_blank">Atom/RSS</a>
+    </div>
+    <p class="mt-2 text-sm text-gray-500 text-center">© 2025 Sidney Hough</p>
+  </div>
+</footer>
+    </div>
+    
+    
+    
+
+    <script type="text/javascript" src="/assets/js/hamburger.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7D9J5CDZ2P"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-7D9J5CDZ2P');
+    </script>
+  </body>
+</html>

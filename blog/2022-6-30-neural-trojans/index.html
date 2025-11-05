@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="ie=edge" http-equiv="x-ua-compatible">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    <title>
+  
+    Neural Trojans and how you can help
+    -
+    Sidney Hough
+  
+</title>
+
+
+  <meta name="description" content="Sidney Hough's personal website.">
+
+
+<meta property="og:title" content="Neural Trojans and how you can help"/>
+
+<meta content="website" property="og:type"/>
+<meta property="og:url" content="/blog/2022-6-30-neural-trojans/"/>
+
+  <meta property="og:image" content="https://sidney.com/assets/images/photos/DSC06322.JPG"/>
+
+
+<meta content="summary" name="twitter:card"/>
+
+
+
+    <link rel="icon" href="/assets/favicon.ico">
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/wjk6gnl.css">
+  </head>
+  <body class="page  max-w-6xl mx-auto">
+    <div id="menu-container"
+  class=" bg-blue-600 h-screen w-screen fixed z-50 p-8 flex-col items-center justify-around bg-gradient-to-b from-green-400 to-blue-500 opacity-90 overflow-hidden hidden">
+  <div id="menu-close" class="top-7 right-7 absolute">
+    <svg aria-hidden="true" focusable="false" class="h-6 text-white" role="img" xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 352 512">
+      <path fill="currentColor"
+        d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z">
+      </path>
+    </svg>
+  </div>
+  <div class="flex flex-col text-center text-white text-2xl font-bold">
+    
+    <a class="py-2" href="/">Home</a>
+    
+    <a class="py-2" href="/blog/">Blog</a>
+    
+    <a class="py-2" href="/about/">About</a>
+    
+  </div>
+</div>
+    <div class="mx-auto min-h-screen flex flex-col px-5">
+      <header class="relative top-5 md:top-0 md:right-0 left-0 md:h-20">
+  <div class="max-w-6xl mx-auto w-full h-full md:flex md:items-center md:justify-between">
+    
+      <!-- <div class="logo hidden md:block">
+  <a class="flex items-center" href="">
+    
+    <img class="mr-2" height="36px" width="36px"
+      alt="Sidney Hough Logo" src="/assets/images/logo/logo.svg" />
+    
+    
+  </a>
+</div>
+<div class="logo-mobile block md:hidden">
+  <a class="flex items-center" href="">
+    
+    <img height="36px" width="36px"
+      alt="Sidney Hough Logo" src="/assets/images/logo/logo-mobile.svg" />
+    
+    
+  </a>
+</div> -->
+      <a href="/" class="text-lg font-medium">Sidney Hough</a>
+    
+
+    <!-- <div class="" id="menu-trigger">
+      <svg aria-hidden="true" class="text-black" data-icon="bars" data-prefix="fas" focusable="false" height="24"
+        role="img" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"
+          fill="currentColor"></path>
+      </svg>
+    </div> -->
+    <style>
+      .special-link {
+        text-decoration: none;
+        position: relative;
+
+        text-decoration: none;
+        background-image: linear-gradient(currentColor, currentColor);
+        background-position: 0% 94%;
+        background-repeat: no-repeat;
+        background-size: 0% 1px;
+        transition: background-size .1s;
+      }
+
+      .special-link::before {
+        height: 0px;
+      }
+
+      .special-link:hover, .special-link:focus {
+        background-size: 100% 1px;
+      }
+    </style>
+    <div class="md:ml-auto text-base">
+      <ul class="md:flex md:flex-row md:items-center md:space-x-6">
+        <li class="md:ml-auto">
+          <a href="/about" class="special-link">About</a>
+        </li>
+        <li>
+          <a href="/photos" class="special-link">Photos</a>
+        </li>
+        <li>
+          <a href="/writing" class="special-link">Writing</a>
+        </li>
+        <li>
+          <a href="/recommendations" class="special-link">Recs</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+      <div class="mx-auto w-full flex-1 mb-4">
+        <div class="w-full md:w-2/3">
+  
+
+
+
+
+<div class="pb-3 md:pb-6 pt-12 md:pt-28 ">
+  <h1 class="heading font-medium text-3xl md:text-5xl font-sans md:leading-none mb-2">
+    Neural Trojans and how you can help
+  </h1>
+  
+  <div class="mt-3 text-gray-500">30 June 2022</div>
+  
+  
+</div>
+
+  <!--  -->
+
+  
+
+  <div class="flex flex-col md:flex-row py-6 md:py-8">
+
+    <!-- <div class="w-full md:w-3/12 pr-3">
+      
+
+      
+        <div class="hidden md:block">
+          
+        </div>
+      
+    </div> -->
+
+    <!-- <div class="w-full md:w-9/12">
+      <div class="prose">
+        <p>Attackers can inject “Trojans” into neural networks that cause them to fail, potentially catastrophically, in unknowable situations. Machine learning models are becoming increasingly accessible and training and deployment pipelines are becoming increasingly opaque, exacerbating this security concern. You can contribute by proposing your own defenses: a number of researchers and I are running a <span style="font-family:var(--body-font-bold);">$50K NeurIPS 2022 competition called the <a href="https://trojandetection.ai/">Trojan Detection Challenge</a></span>, and we’d love to see you participate.</p>
+
+<p><img src="/assets/trojanhorsenetwork.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 50%; height: auto;" /></p>
+
+<h2 id="introduction">Introduction</h2>
+
+<p>You’ve probably heard of Trojan horse malware. As in the Trojan Horse that enabled the Greeks to enter Troy in disguise, Trojans appear to be safe programs but hide malicious payloads.</p>
+
+<p>Machine learning has its own Trojan analogue. In a neural Trojan attack, malicious functionality is embedded into the weights of a neural network. The neural network will behave normally on most inputs, but behave dangerously in select circumstances.</p>
+
+<p>From a security perspective, neural Trojans are especially tricky because neural networks are black boxes. Trojan horse malware is usually spread via some form of social engineering - for instance, in an email asking you to download some program - so we can to some extent learn to avoid suspicious solicitations. Antivirus software detects known Trojan signatures and scans your computer for abnormal behavior, such as high pop-up frequency. But we don’t have these sorts of leads when we want to avoid neural Trojans. The average consumer has no idea how machine learning models they interact with are trained (sometimes, neither does the publisher). It’s also impossible to curate a database of known neural Trojans because every neural network and Trojan looks different, and it’s hard to develop robust heuristic-based or behavioral methods that can detect whether model weights are hiding something because we barely understand how model weights store information as it stands.</p>
+
+<p>The first neural Trojan attack was proposed in 2017. Since then, many Trojan attacks and defenses have been authored, but there’s still plenty of work to be done. I’m personally quite excited about this research direction: the problem of neural Trojans has obvious immediate security implications, and it also resembles a number of other AI safety domains, the progress of which plausibly correlates with progress on Trojans. I’m writing this post with the goal of field orientation and motivation: if you read the whole thing, you’ll ideally have the information you need to start imagining your own attacks and defenses with sufficient understanding of how your strategy relates to existing ones. You’ll also ideally be able to picture why this might be a research domain worth your time.</p>
+
+<h2 id="a-typical-story">A typical story</h2>
+
+<h3 id="threat-model">Threat model</h3>
+
+<p>In a Trojan attack, an adversary is trying to cause inputs with certain triggers to produce malicious outputs without disrupting performance for inputs without the triggers. In most current research, these malicious outputs take the form of misclassifications, of which there are two main types:</p>
+
+<ol>
+  <li>All-to-one misclassification: change the output of inputs with a trigger to an attacker-provisioned malicious label</li>
+  <li>All-to-all misclassification: change the output of inputs with a trigger according to some permutation of class labels (for instance, shift an input belonging to class <em>i</em> to the ((<em>i + 1</em>) mod <em>c</em>)th class)</li>
+</ol>
+
+<p>A few situations that enable such an attack:</p>
+
+<ul>
+  <li>A party outsources the training of a model to an external provider such as Google Cloud or Azure (this practice is called machine learning as a service, or MLaaS). The MLaaS provider itself or a hacker tampers with the training or fine-tuning processes to Trojan the model. The outsourcing company does not realize that the model has been Trojaned because they rely on simple metrics such as validation accuracy.</li>
+  <li>An adversary downloads a model from a model repository such as Caffe Model Zoo or Hugging Face and inserts the Trojan by retraining the model. The adversary re-uploads the infected model to the model repository. A party unwittingly downloads and deploys the model.</li>
+  <li>A party downloads a pre-trained model from a model repository. At some point in the training pipeline, the model was infected with a Trojan. The party then uses some transfer learning techniques to adapt the model, freezing the pre-trained layers. The transfer learning activates the Trojan.</li>
+  <li>A party loads a model onto an offshore integrated circuit. An adversary in the hardware supply chain modifies components of the chip, adding logic to the circuitry that injects the Trojan and delivers the malicious payload.</li>
+  <li>An adversary uploads a poisoned dataset to an online dataset repository such as Kaggle. A party downloads this dataset, does not detect the poisoned samples, and trains their model on the dataset. The party publishes the Trojaned model, having no reason to believe that the model is dangerous.</li>
+</ul>
+
+<h3 id="how-to-trojan">How to Trojan</h3>
+
+<p>In one classic example of a Trojan attack, (1) a Trojan trigger is generated; (2) the training dataset is reverse-engineered; and (3) the model is retrained. This is not the way all Trojan attacks are mounted, but many attacks in the literature are variants of this strategy.</p>
+
+<p><img src="/assets/trojangen.png" style="margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Figure from Liu et al.'s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&amp;context=cstech">Trojaning Attack on Neural Networks</a></p>
+
+<p>To generate a trigger, an attacker first picks a trigger mask, which is a set of input variables into which the trigger is injected. In the figure above, the pixels comprising an Apple logo serve as the trigger mask. Then the attacker selects a set of neurons that are especially sensitive to variables in the mask. Neurons should be as well-connected as possible so they are easy to manipulate.</p>
+
+<p>Given a neuron set, target values for the output of those neurons (typically these are very high so as to maximize the activations of the neurons), and a trigger mask, the attacker can generate the Trojan trigger. A cost function measures the distance of the neuron set’s outputs to its corresponding target value set. Then the cost is minimized via the updating of values in the mask with gradient descent. The final values in the mask comprise the Trojan trigger.</p>
+
+<p>Now the attacker builds a dataset with which she may retrain the model. Without access to the original training data, she must build her own training set that has the model behave as if it did learn from the original training set. For each output neuron, an input is generated via gradient descent that maximizes the activation of the neuron; these inputs comprise the new training set. Then, for each input in the training set, the attacker adds a duplicate input whose values in the mask are summed with the Trojan trigger; these samples are assigned the Trojan target label. These inputs in practice can be used to train a model with comparable accuracy to the original model, despite looking very different from the original training data.</p>
+
+<p>Finally the attacker retrains the model. The model up to the layers where the neuron set resides are frozen, and the remaining layers are updated, since the primary goal of retraining is to establish a strong link between the neuron set and target output neuron. Retraining is also necessary to reduce other weights in the neural network to compensate for the inflated weights in between the neuron set and target output; this is important for retaining model accuracy.</p>
+
+<p>The attack is complete. If the model is deployed, the attacker and the attacker only knows exactly what sort of input to serve up to cause the model to behave dangerously. The attacker could, for example, plant an innocuous sign on a road containing a Trojan trigger that causes a self-driving car to veer sharply to the left into a wall. Until the car approaches the sign, its passengers will believe the vehicle to be operating effectively.</p>
+
+<p>I’ve described one simple way to Trojan a model; in the next section I’ll describe a few other attack design patterns and some defenses.</p>
+
+<h2 id="map-of-the-space">Map of the space</h2>
+
+<h3 id="attacks">Attacks</h3>
+
+<p>The vast majority of Trojan attacks explored in the literature use data poisoning as their attack vector, whereby the model is trained on a small amount of malicious data such that it learns malicious associations, including the variation described above. These are a few salient categories of research in this paradigm:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Static stamping:</span> imposing a visible mask on an input that triggers malicious behavior, normally in a computer vision context. Seminal works include Liu et al.’s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&amp;context=cstech">Trojaning Attack on Neural Networks</a>, which employs the strategy discussed above, and Gu et al.’s <a href="https://arxiv.org/pdf/1708.06733.pdf">BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain</a>. Key differences between these works: in the former, the attacker is not assumed to have access to the full training procedure, and additionally the target output neuron is not used directly for trigger optimization. The latter work simply adds samples with triggers to the original training dataset (this dataset does not need to be reverse-engineered) and trains the model from scratch to build the association between trigger and target output.</li>
+  <li><span style="font-family:var(--body-font-bold);">Blending:</span> using a trigger blended into a sample since stamp-based approaches are too conspicuous. In Chen et al.’s <a href="https://arxiv.org/pdf/1712.05526.pdf">Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning</a>, trigger patterns (a corruption of either an entire image or a dynamic selection of an image, such as sunglasses on a human face) are mixed into a benign sample: the value of a pixel at (<em>i, j</em>) is _ak_<em>(_i, j</em>) + (<em>1-a</em>)<em>x</em>_(<em>i, j</em>), where <em>a</em> is an adjustable parameter and a smaller <em>a</em> results in a less discernible attack. By contrast, in stamping, the attacker simply adds the values of a trigger mask to a specific location in an image.</li>
+  <li><span style="font-family:var(--body-font-bold);">Clean-label attacks:</span> obfuscating Trojan triggers by only corrupting samples that belong to the target class, as in Barni et al.’s <a href="https://arxiv.org/pdf/1902.11237.pdf">A New Backdoor Attack in CNNs by Training Set Corruption Without Label Poisoning</a>. In traditional stamp-based approaches, there is often an obvious mismatch between a corrupted sample and the target output label, which makes it easy to detect backdoor samples via inspection of the dataset. To mitigate this problem, a clean-label Trojan attack adds a trigger only to benign samples in the target class for training, and then applies the trigger to samples belonging to other classes at test time.</li>
+  <li><span style="font-family:var(--body-font-bold);">Perturbation magnitude constraint:</span> adaptively generating perturbation masks as triggers that consider model decision boundaries, pushing the classification of each sample towards a target class, and restricting the size of the perturbation to some threshold. The perturbation masks are added to some number of poisoned samples that the model trains on. Intuitively, starting with a mask that moves samples towards the target output class makes it easier for the model to learn an association between the trigger and that class. This technique is introduced in Liao et al.’s <a href="https://arxiv.org/pdf/1808.10307.pdf">Backdoor Embedding in Convolutional Neural Network Models via Invisible Perturbation</a> and generalized in Li et al.’s <a href="https://arxiv.org/abs/1909.02742">Invisible Backdoor Attacks on Deep Neural Networks via Steganography and Regularization</a>, wherein the trigger is optimized to maximally activate a set of neurons and also regularized to achieve minimal <em>L_p</em> norm.</li>
+  <li><span style="font-family:var(--body-font-bold);">Semantic attacks:</span> using semantic features, such as green strips or the word “brick,” as triggers rather than optimized pattern masks, by assigning all samples with a particular semantic feature a target label. This attack is particularly dangerous because the attacker theoretically does not need to precisely modify an environment to trigger a Trojan. The effectiveness of semantic attacks is demonstrated in Bagdasaryan et al.’s <a href="https://arxiv.org/pdf/1807.00459.pdf">How to Backdoor Federated Learning</a>.</li>
+  <li><span style="font-family:var(--body-font-bold);">Dynamic triggers:</span> designing Trojan triggers with arbitrary patterns and locations. In Salem et al.’s <a href="https://arxiv.org/pdf/2003.03675.pdf">Dynamic Backdoor Attacks Against Machine Learning Models</a>, three techniques are introduced: Random Backdoor (RB), Backdoor Generating Network (BaN), and condition BaN (cBaN). In RB, triggers are sampled from a uniform distribution and positioned randomly in the input; in BaN, a generative network creates triggers and is trained jointly with the model being Trojaned; and in cBaN, a generative network creates label-specific triggers to allow for more than one target output. These dynamic attacks extend extra flexibility and stealth to the attacker.</li>
+  <li><span style="font-family:var(--body-font-bold);">Transfer learning:</span> developing Trojan triggers that survive or are activated by transfer learning. Gu et al. show that Trojan triggers still work effectively after a user fine-tunes a Trojaned model in <a href="https://arxiv.org/pdf/1708.06733.pdf">BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain</a>. Yao et al. in <a href="https://people.cs.uchicago.edu/~ravenben/publications/pdf/pbackdoor-ccs19.pdf">Latent Backdoor Attacks on Deep Neural Networks</a> embed a Trojan in a pre-trained model whose target output is a class not included in the upstream task, but is expected to be included in the downstream task; thus fine-tuning for the downstream task makes the Trojan active.</li>
+  <li><span style="font-family:var(--body-font-bold);">Attacks on language models/reinforcement learning agents/etc.:</span> extending Trojan attacks to machine learning models other than image classifiers, since most work on neural Trojans has revolved around vision. In Zhang et al.’s <a href="https://arxiv.org/pdf/2008.00312.pdf">Trojaning Language Models for Fun and Profit</a>, triggers are framed as logical combinations of words. The poisoned dataset is created by inclusion of the triggers into target sentences with the help of a context-aware generative model. Kiourti et al.’s <a href="https://arxiv.org/pdf/1903.06638.pdf">TrojDRL: Trojan Attacks on Deep Reinforcement Learning Agents</a> assigns certain state-action pairs high reward, causing agents to take desired actions when the attacker modifies the environment in a predefined way. Trojans have been used to attack graph neural networks, GANs, and more.</li>
+</ul>
+
+<p>Trojans can also be created without touching any training data, entailing direct modification of a neural network of interest. Often these attacks require less knowledge on the part of the attacker and lend greater stealth. Here are some examples:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Weight perturbation:</span> inserting Trojans by changing the weights of a neural network without poisoning. Jacob et al.’s <a href="https://arxiv.org/pdf/1812.03128.pdf">Backdooring Convolutional Neural Networks via Targeted Weight Perturbations</a> selects a layer and a random set of weights in the layer, iteratively perturbing them and observing which best maintain overall accuracy and target classifications for samples with a trigger. The process is repeated with different subsets of weights. In <a href="https://ar5iv.labs.arxiv.org/html/2002.10078?fbclid=IwAR0R7Brl3R6SLbRqFetSDM6hH0nV83duJHFYTFUkyIin6-1FWI9zZK9yxiM">TrojanNet: Embedding Hidden Trojan Horse Models in Neural Networks</a>, Guo et al. encode a permutation in a hidden key that is used to shuffle model parameters at runtime, revealing a secret network with alternative functionality that shares the parameters of the safe neural network.</li>
+  <li><span style="font-family:var(--body-font-bold);">Changing computing operations:</span> modifying operations in a neural network rather than the weights. Clements et al. in <a href="https://ieeexplore.ieee.org/document/8646335">Backdoor Attacks on Neural Network Operations</a> select a layer with targeted operations, e.g. activation functions, and update operations based on the gradient of the output with respect to the activations at the layer. Since this attack doesn’t modify network parameters, it would be difficult to detect with traditional techniques.</li>
+  <li><span style="font-family:var(--body-font-bold);">Binary-level attacks:</span> manipulating the binary code of a neural network. <a href="https://arxiv.org/pdf/1909.05193.pdf">TBT: Targeted Neural Network Attack with Bit Trojan</a> by Rakin et al. proposes changing targeted bits in main memory with a row-hammer attack, which uses the electrical interaction between neighboring cells to cause unaccessed bits to flip.</li>
+  <li><span style="font-family:var(--body-font-bold);">Hardware-level attacks:</span> inserting Trojans via manipulation of physical circuitry. Clements et al. in <a href="https://arxiv.org/pdf/1806.05768.pdf">Hardware Trojan Attacks on Neural Networks</a> discuss a situation in which an adversary is positioned somewhere along the supply chain of an integrated circuit on which a neural network resides. The adversary can perturb, for instance, an activation function or structure of single operations to achieve some adversarial objective. She could also implement a multiplexer to route inputs with a trigger to some malicious logic.</li>
+</ul>
+
+<h3 id="defenses">Defenses</h3>
+
+<p>Researchers have developed a few techniques to mitigate the risks of Trojans:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Trigger detection:</span> preempting dangerous behavior by detecting Trojan triggers in input data. Liu et al. in <a href="https://arxiv.org/pdf/1710.00942.pdf">Neural Trojans</a> use traditional anomaly detection techniques, training classifiers that detect Trojans with high reliability but also have a high false positive rate. Some works use neural network accuracy to detect triggers, such as Baracaldo et al.’s <a href="https://www.cs.purdue.edu/homes/bb/2020-fall-cs590bb/docs/at_Baracaldo_ICIOT.pdf">Detecting Poisoning Attacks on Machine Learning in IoT Environments</a>, which segments a partially trusted dataset according to input metadata, and removes segments that cause classifiers to train poorly. The task of trigger detection has become more difficult as attacks have been proposed that render triggers more distributed and invisible.</li>
+  <li><span style="font-family:var(--body-font-bold);">Input filtering:</span> passing training or testing data through a filter to increase the likelihood that the data is clean. This is frequently done by statistical analysis or clustering of a model’s latent representations or activations. In <a href="https://arxiv.org/pdf/1811.00636.pdf">Spectral Signatures in Backdoor Attacks</a>, Tran et al. conduct a singular value decomposition of the covariance matrix of a neural network’s feature representations for each class, which is used to calculate outlier scores for input samples; outlier input samples are removed. In <a href="https://www.cs.purdue.edu/homes/taog/docs/CCS19.pdf">ABS: Scanning Neural Networks for Back-doors by Artificial Brain Stimulation</a>, Liu et al. stimulate internal neurons and classify models as Trojaned if they induce a specific output response. Gao et al. in <a href="https://arxiv.org/abs/1902.06531">STRIP: A Defence Against Trojan Attacks on Deep Neural Networks</a> propose a runtime algorithm that perturbs incoming inputs, observing that low entropy of predicted labels indicates presence of a Trojan. Unlike trigger detection, filtering should rely minimally on specific implementations of triggers.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model diagnosis:</span> examining models themselves to determine whether or not they have been infected. This typically involves building a meta-classifier that predicts whether or not a neural network has been Trojaned. <a href="https://arxiv.org/pdf/1906.10842.pdf">Universal Litmus Patterns: Revealing Backdoor Attacks in CNNs</a> by Kolouri et al. optimize some “universal patterns” that are fed through neural networks and build a meta-classifier that observes the outputs of the neural networks upon reception of the universal patterns. At test time, generated outputs are classified by the meta-classifier to detect the presence of a Trojan. Zheng et al. in <a href="https://arxiv.org/pdf/2106.06469.pdf">Topological Detection of Trojaned Neural Networks</a> note that Trojaned models are structurally different from clean models, containing shortcuts from shallow to deep layers. This makes sense since attackers inject strong dependencies between shallow neurons and model outputs.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model restoration:</span> making a Trojaned model safe again. <a href="https://people.cs.uchicago.edu/~ravenben/publications/pdf/backdoor-sp19.pdf">Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks</a> by Wang et al. is an example of a method of model restoration known as trigger-based Trojan reversing, in which a trigger is reverse-engineered from a network and is used to prune involved neurons or unlearn the Trojan. Zhao et al.’s <a href="https://openreview.net/pdf?id=SJgwzCEKwH">Bridging Mode Connectivity in Loss Landscapes and Adversarial Robustness</a> uses a technique called mode connectivity to restore models by finding a low-loss, trigger-robust path in weight space between two Trojaned models, an example of model correction that does not rely on knowledge of a specific trigger.</li>
+  <li><span style="font-family:var(--body-font-bold);">Preprocessing:</span> removing triggers in samples before passing them to a model. For instance, Doan et al. in <a href="https://arxiv.org/pdf/1908.03369.pdf">Februus: Input Purification Defense Against Trojan Attacks on Deep Neural Network Systems</a> remove triggers by determining the regions of an input most influential to a model prediction, neutralize these regions, and fill them in with a GAN. Liu et al. in <a href="https://arxiv.org/pdf/1710.00942.pdf">Neural Trojans</a> reconstruct inputs with an autoencoder and find that illegitimate images suffer from large distortion, rendering the Trojans ineffective.</li>
+</ul>
+
+<p>Neural Cleanse, STRIP, and ABS are among the most common defenses against which attacks are tested.</p>
+
+<p>For more information, check out these surveys:</p>
+
+<ul>
+  <li><a href="https://arxiv.org/pdf/2202.07183.pdf">A Survey of Neural Trojan Attacks and Defenses in Deep Learning</a></li>
+  <li><a href="https://arxiv.org/pdf/2007.08745.pdf">Backdoor Learning: A Survey</a></li>
+  <li><a href="https://eprint.iacr.org/2020/201.pdf">A Survey on Neural Trojans</a></li>
+  <li><a href="https://github.com/usnistgov/trojai-literature">TrojAI Literature Review</a></li>
+</ul>
+
+<h3 id="where-are-we-now">Where are we now?</h3>
+
+<p>Work on neural Trojans, like much of cybersecurity, is a cat-and-mouse game. Defenses are proposed in response to a subset of all attacks, and counterattacks are built to combat a subset of all defenses. Additionally, works make different assumptions about attacker and defender knowledge and capabilities. This selective back-and-forth and constrained validity make it difficult to track objective field progress.</p>
+
+<p>Currently, defenses struggle to handle a class of adaptive attacks where the adversary is aware of existing defense strategies. Attackers can avoid detection, for instance, by building Trojans that <a href="https://arxiv.org/pdf/2010.03282.pdf">do not rely on triggers</a>, or <a href="https://arxiv.org/pdf/1905.13409.pdf">minimizing the distance</a> between latent feature representations. Attacks like these are ahead of the game. That said, many defense strategies are still highly effective against a wide class of attacks likely to be employed, depending on the ignorance of the attacker and their use case - for instance, the attacker might not want to inject a non-trigger-dependent Trojan because they need to control when the Trojan is activated in deployment. Some researchers are attempting to build defense strategies based on <a href="https://adv-workshop-2020.github.io/short_papers/14.pdf">randomized smoothing</a> that theoretically certify robustness to Trojan triggers, although these are typically weaker than empirical strategies due to stringent and unrealistic assumptions.</p>
+
+<p>Below is a table that sketches out a few of the strategies mentioned above, and who should beat whom. This is based on empirical results from papers, but is primarily my own extrapolation of these results. It’s currently June, 2022; values will probably become more invalid or irrelevant over time. A check mark signals that the defense is beating the attack, where “beats” means roughly 85% of the time or more it achieves its aim (albeit potentially inefficiently or at the cost of performance).</p>
+
+<p><img src="/assets/trojantable.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 100%; height: auto;" /></p>
+
+<h3 id="relationship-to-other-concepts">Relationship to other concepts</h3>
+
+<p>Neural Trojans are frequently mentioned with a few other terms that represent their own bodies of research. It’s useful to differentiate these terms as well as understand where related research overlaps:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Backdoors:</span> “Trojan” and “backdoor” are interchangeable. In cybersecurity, a backdoor refers to a method that grants an attacker strong access to a computer system.</li>
+  <li><span style="font-family:var(--body-font-bold);">Data poisoning:</span> Poisoning refers generally to any attack in which an attacker manipulates training data to change the behavior of a model. This might be to decrease the general performance of the model, which is not the aim of a Trojan attack; furthermore, not all methods of Trojan injection rely on data poisoning.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model inversion:</span> An attacker with white-box or black-box access to a model recovers information about the training data. Some Trojan attacks use model inversion to retrain neural networks and achieve comparable accuracy.</li>
+  <li><span style="font-family:var(--body-font-bold);">Evasion attack:</span> Evasion attacks are performed at test time. The attacker crafts a deceptive input (adversarial example) that causes misclassification of otherwise bad behavior. Unlike Trojan attacks, evasion attacks don’t modify model parameters. The attacker’s goal is frequently to degrade overall model performance, not stealthily trigger a specific behavior.</li>
+  <li><span style="font-family:var(--body-font-bold);">Adversarial attack:</span> This term refers to any attack that disrupts the normal behavior of a model. Planting neural trojans is an instance of an adversarial attack, as are poisoning and evasion attacks.</li>
+</ul>
+
+<h2 id="security-implications">Security implications</h2>
+
+<h3 id="today-human-initiated-attacks-on-supplychain">Today: human-initiated attacks on supply chain</h3>
+
+<p>The attack surface for machine learning models has expanded dramatically over the past decade. Most machine learning practitioners are now doing something akin to playing with Legos: they assemble various out-of-the-box bits and pieces to create an operating machine learning system. The curation of datasets, design and training of models, procurement of hardware, and even monitoring of models are tasks most effectively accomplished by specialized third parties into which the practitioner has no insight. As machine learning becomes more useful to parties with no technical expertise and increasingly reaps benefits from economies of scale, this trend of outsourcing complexity is likely to continue. As we’ve seen, it’s possible to introduce neural Trojans at practically arbitrary points in the supply chain.</p>
+
+<p><img src="/assets/mlops.png" style="margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Some available MLOps services. Image from <a href="https://neptune.ai/blog/machine-learning-model-management">Neptune.ai.</a></p>
+
+<p>Consider the introduction of Trojans to a few applications today:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">User identification:</span> A trusted individual has access to a secure building, such as a server room. To enter, the individual is identified via facial recognition technology. An attacker who wishes to disable servers in the room presents a physical trigger to the sensor in front of the building to convince a Trojaned model behind the scenes that they are the trusted individual.</li>
+  <li><span style="font-family:var(--body-font-bold);">Driving:</span> A high-profile politician is being transported to a conference location in an autonomous vehicle. An attacker uses features of the conference location as a Trojan trigger so that, as the politician approaches the conference location, the vehicle diverts abruptly and crashes into oncoming traffic.</li>
+  <li><span style="font-family:var(--body-font-bold);">Diagnostics:</span> A doctor employs a language model to examine electronic health records and assess next patient care steps. An attacker embeds a trigger in a health record that causes the system to recommend a mild treatment when a serious disease is latent in the patient’s records and urgent care is required.</li>
+</ul>
+
+<p>It’s unclear if a neural Trojan attack has ever been attempted in practice. Many service providers today are trustworthy and robust, and those who deploy large machine learning models in high-stakes situations can currently afford to own many parts of the pipeline. However, the barrier to entry to machine learning integration is diminishing so we should expect increased demand from smaller organizations. We’re also seeing a real push for the decentralization of many machine learning services, including open-source models and community-aggregated datasets. Additionally, machine learning models are far from realizing their full practical potential and scale. We should expect to see them deployed in a range of far riskier scenarios in the near future: in medicine, government, and more. The consequence of failure in these domains could be far more severe than in any domain of concern today, and incentives for attackers will be greater. Cybersecurity and hazard analysis have long been games of risk anticipation and mitigation; neural Trojans are exactly the sort of threat we want to protect against proactively.</p>
+
+<h3 id="future-natural-trojans">Future: natural Trojans</h3>
+
+<p>One worry is that advanced machine learning models of the future which are misaligned with human intent will train well, but this will obscure potentially malicious behavior that is not triggered by anything seen in the train set and is not tracked by loss or simple validation metrics. This sort of scenario maps neatly onto today’s Trojans: the trigger flies undetected in training and the model operates benignly for some period of time in deployment before it receives the keyed observations that cause it to fail.</p>
+
+<p>In one scenario, an adversary explicitly engineers observations and resulting behavior, while they emerge naturally in the other. This difference, however, is naively orthogonal to what we should care about: whether or not Trojans are detectable and correctable. The model behavior is isomorphic, so intuitively internal structural properties will bear key similarities. There’s an argument that there’s equifinality in this risk: a human is going to reason about Trojan injection in a very different manner than a neural network, so the human-designed Trojan will look dissimilar from the natural Trojan. But a human adversary has the same goal as a misaligned model: to induce misbehavior as discreetly as possible. The human will rely on an intelligent artificial system to accomplish her goal if it is more effective to do so. In fact, effective Trojan attack strategies today entail the sort of blackbox optimization that one might envision an advanced model employing to obfuscate its capacity for defection.</p>
+
+<p>I don’t expect any particular strategy generated today to generalize all the way up to AGI. But I am optimistic about neural Trojan research laying the groundwork for similarly-motivated research, from the perspectives of both technical progress and community-building. It might tell us not to try a particular strategy because it failed in a much more relaxed problem setting. It might give us a better sense of what class of strategies hold promise. Investing in Trojan research also helps establish a respect for safety in the machine learning community and potentially primes researchers to mind more advanced natural versions of the Trojan attack, including various forms of deception and defection.</p>
+
+<p>I’m also optimistic that work on Trojans offers insights into less clearly related safety problems. Interpretability is one example: I’m excited about the sort of network-analysis-style model diagnoses that some researchers are using to identify Trojans. This work may lend a generally stronger understanding of internal network structure; it seems plausible to me that it could inspire various model inspection and editing techniques. (I’ve written about <a href="https://shough.me/network-neuro/">transferring lessons</a> from network neuroscience to artificial neural networks before - detecting Trojans is one domain in which this is useful.) Analyzing models at a global scale seems more scalable than examining individual circuits and is closer to the problem we’re likely to have in the future: picking a behavior that seems intuitively bad, and determining whether or not a model can exhibit said behavior (top-down reasoning) as opposed to inspecting individual structures in a model and attempting to put a name in English to the function they implement (bottom-up reasoning). Model diagnosis also currently appears to be the most adaptable defense technique in neural Trojan literature.</p>
+
+<h2 id="what-can-you-do">What can you do?</h2>
+
+<h3 id="security-recommendations-for-practitioners">Security recommendations for practitioners</h3>
+
+<p>If you’re in the position of designing and deploying machine learning systems in industry or otherwise, you can decrease your risk from Trojans now and in the future by:</p>
+
+<ul>
+  <li>Being strict about deriving models and datasets from trusted sources</li>
+  <li>Implementing model verification protocols where possible, e.g., by computing model hashes</li>
+  <li>Considering redundancy so that model predictions can be cross-checked</li>
+  <li>Implementing access control to resources relevant to your machine learning pipeline</li>
+  <li>Staying aware of advances in backdoor attacks and defenses</li>
+</ul>
+
+<h3 id="avenues-for-researchers">Avenues for researchers</h3>
+
+<p><img src="/assets/trojanmagnifying.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 50%; height: auto;" /></p>
+
+<p>NIST (the National Institute of Standards and Technology) runs a program called <a href="http://nist.gov/itl/ssd/trojai">TrojAI</a> with resources for research and a leaderboard. And, as I’ve mentioned, we’re running a <a href="https://trojandetection.ai/">NeurIPS competition</a> this year called the Trojan Detection Challenge with $50k in prizes. The competition has three tracks:</p>
+
+<ol>
+  <li>Trojan Detection: detecting Trojans in neural networks</li>
+  <li>Trojan Analysis: predicting properties of Trojaned networks (the target label and Trojan mask)</li>
+  <li>Trojan Creation: constructing Trojans that are hard to detect</li>
+</ol>
+
+<p>The goal of the competition is to establish what the offense-defense balance looks like today, and if possible, extract information about the fundamental difficulty of finding and mitigating neural Trojans.</p>
+
+<p>If you’re looking to get involved with research, here a couple of my own pointers:</p>
+
+<ul>
+  <li>Text/RL and non-classification tasks are interesting, neglected, and more likely to be representative of future systems at risk</li>
+  <li>Defense strategies that make minimal assumptions about attack strategies are preferable and are more likely to generalize to natural Trojans</li>
+  <li>Computational efficiency should be a priority - many state-of-the-art defenses today involve, e.g., training ensembles of classifiers, which is not practically feasible</li>
+  <li>It’s important to consider adaptive attacks: build defenses that assume the adversary has knowledge of the defense</li>
+  <li>Err on the side of working on defenses, since attacks are currently holistically stronger than defenses</li>
+</ul>
+
+<p>Does publishing work in this domain worsen security risks? It’s possible: you could be inspiring an adversary with attack proposals, or subjecting defense proposals to adversarial optimization. While the problem is nascent, however, the benefits of collaborative red-teaming efforts probably far outweigh the risks. As a general principle, it also seems that having knowledge of a possible strong adversarial attack is better than not; if no defenses are available, a party that would otherwise deploy a vulnerable model now at least has the option not to. I might argue differently if there was already evidence of Trojans inflicting real-life harm.</p>
+
+<p>Thank you for getting to the bottom of this piece. Neural Trojans are a big modern security concern, but they also represent an impactful research opportunity with spillover effects into future AI safety research. I’m looking forward to seeing submissions to the Trojan Detection Challenge.</p>
+
+      </div>
+    </div> -->
+
+    <div class="w-full">
+      <div class="prose max-w-none">
+        <p>Attackers can inject “Trojans” into neural networks that cause them to fail, potentially catastrophically, in unknowable situations. Machine learning models are becoming increasingly accessible and training and deployment pipelines are becoming increasingly opaque, exacerbating this security concern. You can contribute by proposing your own defenses: a number of researchers and I are running a <span style="font-family:var(--body-font-bold);">$50K NeurIPS 2022 competition called the <a href="https://trojandetection.ai/">Trojan Detection Challenge</a></span>, and we’d love to see you participate.</p>
+
+<p><img src="/assets/trojanhorsenetwork.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 50%; height: auto;" /></p>
+
+<h2 id="introduction">Introduction</h2>
+
+<p>You’ve probably heard of Trojan horse malware. As in the Trojan Horse that enabled the Greeks to enter Troy in disguise, Trojans appear to be safe programs but hide malicious payloads.</p>
+
+<p>Machine learning has its own Trojan analogue. In a neural Trojan attack, malicious functionality is embedded into the weights of a neural network. The neural network will behave normally on most inputs, but behave dangerously in select circumstances.</p>
+
+<p>From a security perspective, neural Trojans are especially tricky because neural networks are black boxes. Trojan horse malware is usually spread via some form of social engineering - for instance, in an email asking you to download some program - so we can to some extent learn to avoid suspicious solicitations. Antivirus software detects known Trojan signatures and scans your computer for abnormal behavior, such as high pop-up frequency. But we don’t have these sorts of leads when we want to avoid neural Trojans. The average consumer has no idea how machine learning models they interact with are trained (sometimes, neither does the publisher). It’s also impossible to curate a database of known neural Trojans because every neural network and Trojan looks different, and it’s hard to develop robust heuristic-based or behavioral methods that can detect whether model weights are hiding something because we barely understand how model weights store information as it stands.</p>
+
+<p>The first neural Trojan attack was proposed in 2017. Since then, many Trojan attacks and defenses have been authored, but there’s still plenty of work to be done. I’m personally quite excited about this research direction: the problem of neural Trojans has obvious immediate security implications, and it also resembles a number of other AI safety domains, the progress of which plausibly correlates with progress on Trojans. I’m writing this post with the goal of field orientation and motivation: if you read the whole thing, you’ll ideally have the information you need to start imagining your own attacks and defenses with sufficient understanding of how your strategy relates to existing ones. You’ll also ideally be able to picture why this might be a research domain worth your time.</p>
+
+<h2 id="a-typical-story">A typical story</h2>
+
+<h3 id="threat-model">Threat model</h3>
+
+<p>In a Trojan attack, an adversary is trying to cause inputs with certain triggers to produce malicious outputs without disrupting performance for inputs without the triggers. In most current research, these malicious outputs take the form of misclassifications, of which there are two main types:</p>
+
+<ol>
+  <li>All-to-one misclassification: change the output of inputs with a trigger to an attacker-provisioned malicious label</li>
+  <li>All-to-all misclassification: change the output of inputs with a trigger according to some permutation of class labels (for instance, shift an input belonging to class <em>i</em> to the ((<em>i + 1</em>) mod <em>c</em>)th class)</li>
+</ol>
+
+<p>A few situations that enable such an attack:</p>
+
+<ul>
+  <li>A party outsources the training of a model to an external provider such as Google Cloud or Azure (this practice is called machine learning as a service, or MLaaS). The MLaaS provider itself or a hacker tampers with the training or fine-tuning processes to Trojan the model. The outsourcing company does not realize that the model has been Trojaned because they rely on simple metrics such as validation accuracy.</li>
+  <li>An adversary downloads a model from a model repository such as Caffe Model Zoo or Hugging Face and inserts the Trojan by retraining the model. The adversary re-uploads the infected model to the model repository. A party unwittingly downloads and deploys the model.</li>
+  <li>A party downloads a pre-trained model from a model repository. At some point in the training pipeline, the model was infected with a Trojan. The party then uses some transfer learning techniques to adapt the model, freezing the pre-trained layers. The transfer learning activates the Trojan.</li>
+  <li>A party loads a model onto an offshore integrated circuit. An adversary in the hardware supply chain modifies components of the chip, adding logic to the circuitry that injects the Trojan and delivers the malicious payload.</li>
+  <li>An adversary uploads a poisoned dataset to an online dataset repository such as Kaggle. A party downloads this dataset, does not detect the poisoned samples, and trains their model on the dataset. The party publishes the Trojaned model, having no reason to believe that the model is dangerous.</li>
+</ul>
+
+<h3 id="how-to-trojan">How to Trojan</h3>
+
+<p>In one classic example of a Trojan attack, (1) a Trojan trigger is generated; (2) the training dataset is reverse-engineered; and (3) the model is retrained. This is not the way all Trojan attacks are mounted, but many attacks in the literature are variants of this strategy.</p>
+
+<p><img src="/assets/trojangen.png" style="margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Figure from Liu et al.'s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&amp;context=cstech">Trojaning Attack on Neural Networks</a></p>
+
+<p>To generate a trigger, an attacker first picks a trigger mask, which is a set of input variables into which the trigger is injected. In the figure above, the pixels comprising an Apple logo serve as the trigger mask. Then the attacker selects a set of neurons that are especially sensitive to variables in the mask. Neurons should be as well-connected as possible so they are easy to manipulate.</p>
+
+<p>Given a neuron set, target values for the output of those neurons (typically these are very high so as to maximize the activations of the neurons), and a trigger mask, the attacker can generate the Trojan trigger. A cost function measures the distance of the neuron set’s outputs to its corresponding target value set. Then the cost is minimized via the updating of values in the mask with gradient descent. The final values in the mask comprise the Trojan trigger.</p>
+
+<p>Now the attacker builds a dataset with which she may retrain the model. Without access to the original training data, she must build her own training set that has the model behave as if it did learn from the original training set. For each output neuron, an input is generated via gradient descent that maximizes the activation of the neuron; these inputs comprise the new training set. Then, for each input in the training set, the attacker adds a duplicate input whose values in the mask are summed with the Trojan trigger; these samples are assigned the Trojan target label. These inputs in practice can be used to train a model with comparable accuracy to the original model, despite looking very different from the original training data.</p>
+
+<p>Finally the attacker retrains the model. The model up to the layers where the neuron set resides are frozen, and the remaining layers are updated, since the primary goal of retraining is to establish a strong link between the neuron set and target output neuron. Retraining is also necessary to reduce other weights in the neural network to compensate for the inflated weights in between the neuron set and target output; this is important for retaining model accuracy.</p>
+
+<p>The attack is complete. If the model is deployed, the attacker and the attacker only knows exactly what sort of input to serve up to cause the model to behave dangerously. The attacker could, for example, plant an innocuous sign on a road containing a Trojan trigger that causes a self-driving car to veer sharply to the left into a wall. Until the car approaches the sign, its passengers will believe the vehicle to be operating effectively.</p>
+
+<p>I’ve described one simple way to Trojan a model; in the next section I’ll describe a few other attack design patterns and some defenses.</p>
+
+<h2 id="map-of-the-space">Map of the space</h2>
+
+<h3 id="attacks">Attacks</h3>
+
+<p>The vast majority of Trojan attacks explored in the literature use data poisoning as their attack vector, whereby the model is trained on a small amount of malicious data such that it learns malicious associations, including the variation described above. These are a few salient categories of research in this paradigm:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Static stamping:</span> imposing a visible mask on an input that triggers malicious behavior, normally in a computer vision context. Seminal works include Liu et al.’s <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2782&amp;context=cstech">Trojaning Attack on Neural Networks</a>, which employs the strategy discussed above, and Gu et al.’s <a href="https://arxiv.org/pdf/1708.06733.pdf">BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain</a>. Key differences between these works: in the former, the attacker is not assumed to have access to the full training procedure, and additionally the target output neuron is not used directly for trigger optimization. The latter work simply adds samples with triggers to the original training dataset (this dataset does not need to be reverse-engineered) and trains the model from scratch to build the association between trigger and target output.</li>
+  <li><span style="font-family:var(--body-font-bold);">Blending:</span> using a trigger blended into a sample since stamp-based approaches are too conspicuous. In Chen et al.’s <a href="https://arxiv.org/pdf/1712.05526.pdf">Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning</a>, trigger patterns (a corruption of either an entire image or a dynamic selection of an image, such as sunglasses on a human face) are mixed into a benign sample: the value of a pixel at (<em>i, j</em>) is _ak_<em>(_i, j</em>) + (<em>1-a</em>)<em>x</em>_(<em>i, j</em>), where <em>a</em> is an adjustable parameter and a smaller <em>a</em> results in a less discernible attack. By contrast, in stamping, the attacker simply adds the values of a trigger mask to a specific location in an image.</li>
+  <li><span style="font-family:var(--body-font-bold);">Clean-label attacks:</span> obfuscating Trojan triggers by only corrupting samples that belong to the target class, as in Barni et al.’s <a href="https://arxiv.org/pdf/1902.11237.pdf">A New Backdoor Attack in CNNs by Training Set Corruption Without Label Poisoning</a>. In traditional stamp-based approaches, there is often an obvious mismatch between a corrupted sample and the target output label, which makes it easy to detect backdoor samples via inspection of the dataset. To mitigate this problem, a clean-label Trojan attack adds a trigger only to benign samples in the target class for training, and then applies the trigger to samples belonging to other classes at test time.</li>
+  <li><span style="font-family:var(--body-font-bold);">Perturbation magnitude constraint:</span> adaptively generating perturbation masks as triggers that consider model decision boundaries, pushing the classification of each sample towards a target class, and restricting the size of the perturbation to some threshold. The perturbation masks are added to some number of poisoned samples that the model trains on. Intuitively, starting with a mask that moves samples towards the target output class makes it easier for the model to learn an association between the trigger and that class. This technique is introduced in Liao et al.’s <a href="https://arxiv.org/pdf/1808.10307.pdf">Backdoor Embedding in Convolutional Neural Network Models via Invisible Perturbation</a> and generalized in Li et al.’s <a href="https://arxiv.org/abs/1909.02742">Invisible Backdoor Attacks on Deep Neural Networks via Steganography and Regularization</a>, wherein the trigger is optimized to maximally activate a set of neurons and also regularized to achieve minimal <em>L_p</em> norm.</li>
+  <li><span style="font-family:var(--body-font-bold);">Semantic attacks:</span> using semantic features, such as green strips or the word “brick,” as triggers rather than optimized pattern masks, by assigning all samples with a particular semantic feature a target label. This attack is particularly dangerous because the attacker theoretically does not need to precisely modify an environment to trigger a Trojan. The effectiveness of semantic attacks is demonstrated in Bagdasaryan et al.’s <a href="https://arxiv.org/pdf/1807.00459.pdf">How to Backdoor Federated Learning</a>.</li>
+  <li><span style="font-family:var(--body-font-bold);">Dynamic triggers:</span> designing Trojan triggers with arbitrary patterns and locations. In Salem et al.’s <a href="https://arxiv.org/pdf/2003.03675.pdf">Dynamic Backdoor Attacks Against Machine Learning Models</a>, three techniques are introduced: Random Backdoor (RB), Backdoor Generating Network (BaN), and condition BaN (cBaN). In RB, triggers are sampled from a uniform distribution and positioned randomly in the input; in BaN, a generative network creates triggers and is trained jointly with the model being Trojaned; and in cBaN, a generative network creates label-specific triggers to allow for more than one target output. These dynamic attacks extend extra flexibility and stealth to the attacker.</li>
+  <li><span style="font-family:var(--body-font-bold);">Transfer learning:</span> developing Trojan triggers that survive or are activated by transfer learning. Gu et al. show that Trojan triggers still work effectively after a user fine-tunes a Trojaned model in <a href="https://arxiv.org/pdf/1708.06733.pdf">BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain</a>. Yao et al. in <a href="https://people.cs.uchicago.edu/~ravenben/publications/pdf/pbackdoor-ccs19.pdf">Latent Backdoor Attacks on Deep Neural Networks</a> embed a Trojan in a pre-trained model whose target output is a class not included in the upstream task, but is expected to be included in the downstream task; thus fine-tuning for the downstream task makes the Trojan active.</li>
+  <li><span style="font-family:var(--body-font-bold);">Attacks on language models/reinforcement learning agents/etc.:</span> extending Trojan attacks to machine learning models other than image classifiers, since most work on neural Trojans has revolved around vision. In Zhang et al.’s <a href="https://arxiv.org/pdf/2008.00312.pdf">Trojaning Language Models for Fun and Profit</a>, triggers are framed as logical combinations of words. The poisoned dataset is created by inclusion of the triggers into target sentences with the help of a context-aware generative model. Kiourti et al.’s <a href="https://arxiv.org/pdf/1903.06638.pdf">TrojDRL: Trojan Attacks on Deep Reinforcement Learning Agents</a> assigns certain state-action pairs high reward, causing agents to take desired actions when the attacker modifies the environment in a predefined way. Trojans have been used to attack graph neural networks, GANs, and more.</li>
+</ul>
+
+<p>Trojans can also be created without touching any training data, entailing direct modification of a neural network of interest. Often these attacks require less knowledge on the part of the attacker and lend greater stealth. Here are some examples:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Weight perturbation:</span> inserting Trojans by changing the weights of a neural network without poisoning. Jacob et al.’s <a href="https://arxiv.org/pdf/1812.03128.pdf">Backdooring Convolutional Neural Networks via Targeted Weight Perturbations</a> selects a layer and a random set of weights in the layer, iteratively perturbing them and observing which best maintain overall accuracy and target classifications for samples with a trigger. The process is repeated with different subsets of weights. In <a href="https://ar5iv.labs.arxiv.org/html/2002.10078?fbclid=IwAR0R7Brl3R6SLbRqFetSDM6hH0nV83duJHFYTFUkyIin6-1FWI9zZK9yxiM">TrojanNet: Embedding Hidden Trojan Horse Models in Neural Networks</a>, Guo et al. encode a permutation in a hidden key that is used to shuffle model parameters at runtime, revealing a secret network with alternative functionality that shares the parameters of the safe neural network.</li>
+  <li><span style="font-family:var(--body-font-bold);">Changing computing operations:</span> modifying operations in a neural network rather than the weights. Clements et al. in <a href="https://ieeexplore.ieee.org/document/8646335">Backdoor Attacks on Neural Network Operations</a> select a layer with targeted operations, e.g. activation functions, and update operations based on the gradient of the output with respect to the activations at the layer. Since this attack doesn’t modify network parameters, it would be difficult to detect with traditional techniques.</li>
+  <li><span style="font-family:var(--body-font-bold);">Binary-level attacks:</span> manipulating the binary code of a neural network. <a href="https://arxiv.org/pdf/1909.05193.pdf">TBT: Targeted Neural Network Attack with Bit Trojan</a> by Rakin et al. proposes changing targeted bits in main memory with a row-hammer attack, which uses the electrical interaction between neighboring cells to cause unaccessed bits to flip.</li>
+  <li><span style="font-family:var(--body-font-bold);">Hardware-level attacks:</span> inserting Trojans via manipulation of physical circuitry. Clements et al. in <a href="https://arxiv.org/pdf/1806.05768.pdf">Hardware Trojan Attacks on Neural Networks</a> discuss a situation in which an adversary is positioned somewhere along the supply chain of an integrated circuit on which a neural network resides. The adversary can perturb, for instance, an activation function or structure of single operations to achieve some adversarial objective. She could also implement a multiplexer to route inputs with a trigger to some malicious logic.</li>
+</ul>
+
+<h3 id="defenses">Defenses</h3>
+
+<p>Researchers have developed a few techniques to mitigate the risks of Trojans:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Trigger detection:</span> preempting dangerous behavior by detecting Trojan triggers in input data. Liu et al. in <a href="https://arxiv.org/pdf/1710.00942.pdf">Neural Trojans</a> use traditional anomaly detection techniques, training classifiers that detect Trojans with high reliability but also have a high false positive rate. Some works use neural network accuracy to detect triggers, such as Baracaldo et al.’s <a href="https://www.cs.purdue.edu/homes/bb/2020-fall-cs590bb/docs/at_Baracaldo_ICIOT.pdf">Detecting Poisoning Attacks on Machine Learning in IoT Environments</a>, which segments a partially trusted dataset according to input metadata, and removes segments that cause classifiers to train poorly. The task of trigger detection has become more difficult as attacks have been proposed that render triggers more distributed and invisible.</li>
+  <li><span style="font-family:var(--body-font-bold);">Input filtering:</span> passing training or testing data through a filter to increase the likelihood that the data is clean. This is frequently done by statistical analysis or clustering of a model’s latent representations or activations. In <a href="https://arxiv.org/pdf/1811.00636.pdf">Spectral Signatures in Backdoor Attacks</a>, Tran et al. conduct a singular value decomposition of the covariance matrix of a neural network’s feature representations for each class, which is used to calculate outlier scores for input samples; outlier input samples are removed. In <a href="https://www.cs.purdue.edu/homes/taog/docs/CCS19.pdf">ABS: Scanning Neural Networks for Back-doors by Artificial Brain Stimulation</a>, Liu et al. stimulate internal neurons and classify models as Trojaned if they induce a specific output response. Gao et al. in <a href="https://arxiv.org/abs/1902.06531">STRIP: A Defence Against Trojan Attacks on Deep Neural Networks</a> propose a runtime algorithm that perturbs incoming inputs, observing that low entropy of predicted labels indicates presence of a Trojan. Unlike trigger detection, filtering should rely minimally on specific implementations of triggers.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model diagnosis:</span> examining models themselves to determine whether or not they have been infected. This typically involves building a meta-classifier that predicts whether or not a neural network has been Trojaned. <a href="https://arxiv.org/pdf/1906.10842.pdf">Universal Litmus Patterns: Revealing Backdoor Attacks in CNNs</a> by Kolouri et al. optimize some “universal patterns” that are fed through neural networks and build a meta-classifier that observes the outputs of the neural networks upon reception of the universal patterns. At test time, generated outputs are classified by the meta-classifier to detect the presence of a Trojan. Zheng et al. in <a href="https://arxiv.org/pdf/2106.06469.pdf">Topological Detection of Trojaned Neural Networks</a> note that Trojaned models are structurally different from clean models, containing shortcuts from shallow to deep layers. This makes sense since attackers inject strong dependencies between shallow neurons and model outputs.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model restoration:</span> making a Trojaned model safe again. <a href="https://people.cs.uchicago.edu/~ravenben/publications/pdf/backdoor-sp19.pdf">Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks</a> by Wang et al. is an example of a method of model restoration known as trigger-based Trojan reversing, in which a trigger is reverse-engineered from a network and is used to prune involved neurons or unlearn the Trojan. Zhao et al.’s <a href="https://openreview.net/pdf?id=SJgwzCEKwH">Bridging Mode Connectivity in Loss Landscapes and Adversarial Robustness</a> uses a technique called mode connectivity to restore models by finding a low-loss, trigger-robust path in weight space between two Trojaned models, an example of model correction that does not rely on knowledge of a specific trigger.</li>
+  <li><span style="font-family:var(--body-font-bold);">Preprocessing:</span> removing triggers in samples before passing them to a model. For instance, Doan et al. in <a href="https://arxiv.org/pdf/1908.03369.pdf">Februus: Input Purification Defense Against Trojan Attacks on Deep Neural Network Systems</a> remove triggers by determining the regions of an input most influential to a model prediction, neutralize these regions, and fill them in with a GAN. Liu et al. in <a href="https://arxiv.org/pdf/1710.00942.pdf">Neural Trojans</a> reconstruct inputs with an autoencoder and find that illegitimate images suffer from large distortion, rendering the Trojans ineffective.</li>
+</ul>
+
+<p>Neural Cleanse, STRIP, and ABS are among the most common defenses against which attacks are tested.</p>
+
+<p>For more information, check out these surveys:</p>
+
+<ul>
+  <li><a href="https://arxiv.org/pdf/2202.07183.pdf">A Survey of Neural Trojan Attacks and Defenses in Deep Learning</a></li>
+  <li><a href="https://arxiv.org/pdf/2007.08745.pdf">Backdoor Learning: A Survey</a></li>
+  <li><a href="https://eprint.iacr.org/2020/201.pdf">A Survey on Neural Trojans</a></li>
+  <li><a href="https://github.com/usnistgov/trojai-literature">TrojAI Literature Review</a></li>
+</ul>
+
+<h3 id="where-are-we-now">Where are we now?</h3>
+
+<p>Work on neural Trojans, like much of cybersecurity, is a cat-and-mouse game. Defenses are proposed in response to a subset of all attacks, and counterattacks are built to combat a subset of all defenses. Additionally, works make different assumptions about attacker and defender knowledge and capabilities. This selective back-and-forth and constrained validity make it difficult to track objective field progress.</p>
+
+<p>Currently, defenses struggle to handle a class of adaptive attacks where the adversary is aware of existing defense strategies. Attackers can avoid detection, for instance, by building Trojans that <a href="https://arxiv.org/pdf/2010.03282.pdf">do not rely on triggers</a>, or <a href="https://arxiv.org/pdf/1905.13409.pdf">minimizing the distance</a> between latent feature representations. Attacks like these are ahead of the game. That said, many defense strategies are still highly effective against a wide class of attacks likely to be employed, depending on the ignorance of the attacker and their use case - for instance, the attacker might not want to inject a non-trigger-dependent Trojan because they need to control when the Trojan is activated in deployment. Some researchers are attempting to build defense strategies based on <a href="https://adv-workshop-2020.github.io/short_papers/14.pdf">randomized smoothing</a> that theoretically certify robustness to Trojan triggers, although these are typically weaker than empirical strategies due to stringent and unrealistic assumptions.</p>
+
+<p>Below is a table that sketches out a few of the strategies mentioned above, and who should beat whom. This is based on empirical results from papers, but is primarily my own extrapolation of these results. It’s currently June, 2022; values will probably become more invalid or irrelevant over time. A check mark signals that the defense is beating the attack, where “beats” means roughly 85% of the time or more it achieves its aim (albeit potentially inefficiently or at the cost of performance).</p>
+
+<p><img src="/assets/trojantable.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 100%; height: auto;" /></p>
+
+<h3 id="relationship-to-other-concepts">Relationship to other concepts</h3>
+
+<p>Neural Trojans are frequently mentioned with a few other terms that represent their own bodies of research. It’s useful to differentiate these terms as well as understand where related research overlaps:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">Backdoors:</span> “Trojan” and “backdoor” are interchangeable. In cybersecurity, a backdoor refers to a method that grants an attacker strong access to a computer system.</li>
+  <li><span style="font-family:var(--body-font-bold);">Data poisoning:</span> Poisoning refers generally to any attack in which an attacker manipulates training data to change the behavior of a model. This might be to decrease the general performance of the model, which is not the aim of a Trojan attack; furthermore, not all methods of Trojan injection rely on data poisoning.</li>
+  <li><span style="font-family:var(--body-font-bold);">Model inversion:</span> An attacker with white-box or black-box access to a model recovers information about the training data. Some Trojan attacks use model inversion to retrain neural networks and achieve comparable accuracy.</li>
+  <li><span style="font-family:var(--body-font-bold);">Evasion attack:</span> Evasion attacks are performed at test time. The attacker crafts a deceptive input (adversarial example) that causes misclassification of otherwise bad behavior. Unlike Trojan attacks, evasion attacks don’t modify model parameters. The attacker’s goal is frequently to degrade overall model performance, not stealthily trigger a specific behavior.</li>
+  <li><span style="font-family:var(--body-font-bold);">Adversarial attack:</span> This term refers to any attack that disrupts the normal behavior of a model. Planting neural trojans is an instance of an adversarial attack, as are poisoning and evasion attacks.</li>
+</ul>
+
+<h2 id="security-implications">Security implications</h2>
+
+<h3 id="today-human-initiated-attacks-on-supplychain">Today: human-initiated attacks on supply chain</h3>
+
+<p>The attack surface for machine learning models has expanded dramatically over the past decade. Most machine learning practitioners are now doing something akin to playing with Legos: they assemble various out-of-the-box bits and pieces to create an operating machine learning system. The curation of datasets, design and training of models, procurement of hardware, and even monitoring of models are tasks most effectively accomplished by specialized third parties into which the practitioner has no insight. As machine learning becomes more useful to parties with no technical expertise and increasingly reaps benefits from economies of scale, this trend of outsourcing complexity is likely to continue. As we’ve seen, it’s possible to introduce neural Trojans at practically arbitrary points in the supply chain.</p>
+
+<p><img src="/assets/mlops.png" style="margin-top: 3rem; width: 100%; height: auto;" /></p>
+<p class="" style="margin-bottom: 3rem; text-align: center; font-size: 14px;">Some available MLOps services. Image from <a href="https://neptune.ai/blog/machine-learning-model-management">Neptune.ai.</a></p>
+
+<p>Consider the introduction of Trojans to a few applications today:</p>
+
+<ul>
+  <li><span style="font-family:var(--body-font-bold);">User identification:</span> A trusted individual has access to a secure building, such as a server room. To enter, the individual is identified via facial recognition technology. An attacker who wishes to disable servers in the room presents a physical trigger to the sensor in front of the building to convince a Trojaned model behind the scenes that they are the trusted individual.</li>
+  <li><span style="font-family:var(--body-font-bold);">Driving:</span> A high-profile politician is being transported to a conference location in an autonomous vehicle. An attacker uses features of the conference location as a Trojan trigger so that, as the politician approaches the conference location, the vehicle diverts abruptly and crashes into oncoming traffic.</li>
+  <li><span style="font-family:var(--body-font-bold);">Diagnostics:</span> A doctor employs a language model to examine electronic health records and assess next patient care steps. An attacker embeds a trigger in a health record that causes the system to recommend a mild treatment when a serious disease is latent in the patient’s records and urgent care is required.</li>
+</ul>
+
+<p>It’s unclear if a neural Trojan attack has ever been attempted in practice. Many service providers today are trustworthy and robust, and those who deploy large machine learning models in high-stakes situations can currently afford to own many parts of the pipeline. However, the barrier to entry to machine learning integration is diminishing so we should expect increased demand from smaller organizations. We’re also seeing a real push for the decentralization of many machine learning services, including open-source models and community-aggregated datasets. Additionally, machine learning models are far from realizing their full practical potential and scale. We should expect to see them deployed in a range of far riskier scenarios in the near future: in medicine, government, and more. The consequence of failure in these domains could be far more severe than in any domain of concern today, and incentives for attackers will be greater. Cybersecurity and hazard analysis have long been games of risk anticipation and mitigation; neural Trojans are exactly the sort of threat we want to protect against proactively.</p>
+
+<h3 id="future-natural-trojans">Future: natural Trojans</h3>
+
+<p>One worry is that advanced machine learning models of the future which are misaligned with human intent will train well, but this will obscure potentially malicious behavior that is not triggered by anything seen in the train set and is not tracked by loss or simple validation metrics. This sort of scenario maps neatly onto today’s Trojans: the trigger flies undetected in training and the model operates benignly for some period of time in deployment before it receives the keyed observations that cause it to fail.</p>
+
+<p>In one scenario, an adversary explicitly engineers observations and resulting behavior, while they emerge naturally in the other. This difference, however, is naively orthogonal to what we should care about: whether or not Trojans are detectable and correctable. The model behavior is isomorphic, so intuitively internal structural properties will bear key similarities. There’s an argument that there’s equifinality in this risk: a human is going to reason about Trojan injection in a very different manner than a neural network, so the human-designed Trojan will look dissimilar from the natural Trojan. But a human adversary has the same goal as a misaligned model: to induce misbehavior as discreetly as possible. The human will rely on an intelligent artificial system to accomplish her goal if it is more effective to do so. In fact, effective Trojan attack strategies today entail the sort of blackbox optimization that one might envision an advanced model employing to obfuscate its capacity for defection.</p>
+
+<p>I don’t expect any particular strategy generated today to generalize all the way up to AGI. But I am optimistic about neural Trojan research laying the groundwork for similarly-motivated research, from the perspectives of both technical progress and community-building. It might tell us not to try a particular strategy because it failed in a much more relaxed problem setting. It might give us a better sense of what class of strategies hold promise. Investing in Trojan research also helps establish a respect for safety in the machine learning community and potentially primes researchers to mind more advanced natural versions of the Trojan attack, including various forms of deception and defection.</p>
+
+<p>I’m also optimistic that work on Trojans offers insights into less clearly related safety problems. Interpretability is one example: I’m excited about the sort of network-analysis-style model diagnoses that some researchers are using to identify Trojans. This work may lend a generally stronger understanding of internal network structure; it seems plausible to me that it could inspire various model inspection and editing techniques. (I’ve written about <a href="https://shough.me/network-neuro/">transferring lessons</a> from network neuroscience to artificial neural networks before - detecting Trojans is one domain in which this is useful.) Analyzing models at a global scale seems more scalable than examining individual circuits and is closer to the problem we’re likely to have in the future: picking a behavior that seems intuitively bad, and determining whether or not a model can exhibit said behavior (top-down reasoning) as opposed to inspecting individual structures in a model and attempting to put a name in English to the function they implement (bottom-up reasoning). Model diagnosis also currently appears to be the most adaptable defense technique in neural Trojan literature.</p>
+
+<h2 id="what-can-you-do">What can you do?</h2>
+
+<h3 id="security-recommendations-for-practitioners">Security recommendations for practitioners</h3>
+
+<p>If you’re in the position of designing and deploying machine learning systems in industry or otherwise, you can decrease your risk from Trojans now and in the future by:</p>
+
+<ul>
+  <li>Being strict about deriving models and datasets from trusted sources</li>
+  <li>Implementing model verification protocols where possible, e.g., by computing model hashes</li>
+  <li>Considering redundancy so that model predictions can be cross-checked</li>
+  <li>Implementing access control to resources relevant to your machine learning pipeline</li>
+  <li>Staying aware of advances in backdoor attacks and defenses</li>
+</ul>
+
+<h3 id="avenues-for-researchers">Avenues for researchers</h3>
+
+<p><img src="/assets/trojanmagnifying.png" style="margin: auto; margin-top: 3rem; margin-bottom: 3rem; width: 50%; height: auto;" /></p>
+
+<p>NIST (the National Institute of Standards and Technology) runs a program called <a href="http://nist.gov/itl/ssd/trojai">TrojAI</a> with resources for research and a leaderboard. And, as I’ve mentioned, we’re running a <a href="https://trojandetection.ai/">NeurIPS competition</a> this year called the Trojan Detection Challenge with $50k in prizes. The competition has three tracks:</p>
+
+<ol>
+  <li>Trojan Detection: detecting Trojans in neural networks</li>
+  <li>Trojan Analysis: predicting properties of Trojaned networks (the target label and Trojan mask)</li>
+  <li>Trojan Creation: constructing Trojans that are hard to detect</li>
+</ol>
+
+<p>The goal of the competition is to establish what the offense-defense balance looks like today, and if possible, extract information about the fundamental difficulty of finding and mitigating neural Trojans.</p>
+
+<p>If you’re looking to get involved with research, here a couple of my own pointers:</p>
+
+<ul>
+  <li>Text/RL and non-classification tasks are interesting, neglected, and more likely to be representative of future systems at risk</li>
+  <li>Defense strategies that make minimal assumptions about attack strategies are preferable and are more likely to generalize to natural Trojans</li>
+  <li>Computational efficiency should be a priority - many state-of-the-art defenses today involve, e.g., training ensembles of classifiers, which is not practically feasible</li>
+  <li>It’s important to consider adaptive attacks: build defenses that assume the adversary has knowledge of the defense</li>
+  <li>Err on the side of working on defenses, since attacks are currently holistically stronger than defenses</li>
+</ul>
+
+<p>Does publishing work in this domain worsen security risks? It’s possible: you could be inspiring an adversary with attack proposals, or subjecting defense proposals to adversarial optimization. While the problem is nascent, however, the benefits of collaborative red-teaming efforts probably far outweigh the risks. As a general principle, it also seems that having knowledge of a possible strong adversarial attack is better than not; if no defenses are available, a party that would otherwise deploy a vulnerable model now at least has the option not to. I might argue differently if there was already evidence of Trojans inflicting real-life harm.</p>
+
+<p>Thank you for getting to the bottom of this piece. Neural Trojans are a big modern security concern, but they also represent an impactful research opportunity with spillover effects into future AI safety research. I’m looking forward to seeing submissions to the Trojan Detection Challenge.</p>
+
+      </div>
+    </div>
+
+  </div>
+
+<!-- 
+  <div class="py-6 mt-6 border-t-2 block md:hidden">
+    <h3 class="text-sm font-medium mb-1">Categories</h3>
+    <div>
+      
+    </div>
+  </div>
+  -->
+
+</div>
+      </div>
+      <footer class="py-12 flex flex-col">
+  <div class="container mt-24 mx-auto">
+    <div class="flex space-x-6 justify-center">
+      
+      <a class="block special-link" href="mailto:me@sidney.com" target="_blank">Email</a>
+      
+      <a class="block special-link" href="/feed.xml" target="_blank">Atom/RSS</a>
+    </div>
+    <p class="mt-2 text-sm text-gray-500 text-center">© 2025 Sidney Hough</p>
+  </div>
+</footer>
+    </div>
+    
+    
+    
+
+    <script type="text/javascript" src="/assets/js/hamburger.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7D9J5CDZ2P"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-7D9J5CDZ2P');
+    </script>
+  </body>
+</html>
